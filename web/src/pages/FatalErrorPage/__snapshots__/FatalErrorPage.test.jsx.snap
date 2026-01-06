@@ -1,0 +1,46 @@
+// Jest Snapshot v1, https://goo.gl/fbAQLP
+
+exports[`FatalErrorPage - @testing-library/react Snapshots snapshot: base render: fatal-error-page-initial 1`] = `
+<div
+  data-described-by="fatal-error-dialog-desc"
+  data-labelled-by="fatal-error-dialog-title"
+  data-open="true"
+  data-testid="dialog"
+>
+  <div
+    data-sx="{"textAlign":"center"}"
+    data-testid="mui-box"
+  >
+    <span
+      data-sx="{"fontSize":80,"mb":2}"
+      data-testid="error-outline-icon"
+    />
+    <p
+      data-sx="{"mb":3}"
+      data-testid="mui-typography"
+      data-variant="h2"
+      id="fatal-error-dialog-title"
+    >
+      Something went wrong
+    </p>
+    <p
+      data-sx="{"mb":4}"
+      data-testid="mui-typography"
+      data-variant="body1"
+      id="fatal-error-dialog-desc"
+    >
+      An unexpected error occurred. Please try reloading the page.
+    </p>
+    <div
+      data-sx="{"display":"flex","justifyContent":"center"}"
+      data-testid="mui-box"
+    >
+      <button
+        data-testid="ui-button"
+      >
+        Reload Page
+      </button>
+    </div>
+  </div>
+</div>
+`;

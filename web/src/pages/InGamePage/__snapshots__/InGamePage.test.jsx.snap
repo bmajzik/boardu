@@ -1,0 +1,89 @@
+// Jest Snapshot v1, https://goo.gl/fbAQLP
+
+exports[`InGamePage - @testing-library/react Edge cases edge: path mismatch / invalid game id is caught by error boundary: unknown-game-fallback 1`] = `
+<div
+  data-fallback="true"
+>
+  Router-EB
+</div>
+`;
+
+exports[`InGamePage - @testing-library/react Snapshots snapshot: error boundary fallback when game component throws: error-boundary-fallback 1`] = `
+<div
+  data-fallback="true"
+>
+  EB-Fallback
+</div>
+`;
+
+exports[`InGamePage - @testing-library/react Snapshots snapshot: in-game state renders game.Component with props: in-game-component-view 1`] = `
+<div
+  data-sx="{}"
+  data-testid="mui-box"
+>
+  <div
+    data-is-host="true"
+    data-player-id="p1"
+    data-session-id="INROUND"
+    data-status="IN_ROUND"
+    data-testid="game-component"
+    data-winner="p2"
+  >
+    <span>
+      Game Component
+    </span>
+  </div>
+</div>
+`;
+
+exports[`InGamePage - @testing-library/react Snapshots snapshot: lobby state for joined player with lobby component: lobby-with-host 1`] = `
+<div
+  data-info-content="[t]startGameInfo"
+  data-meta-title="[t]game.impostor.title"
+  data-show-info="true"
+  data-testid="game-top-section"
+>
+  <div
+    data-sx="{}"
+    data-testid="mui-box"
+  >
+    <div
+      data-is-host="true"
+      data-payload="http://localhost/game/impostor?s=EXISTING"
+      data-player-id="p1"
+      data-players-count="2"
+      data-session-id="EXISTING"
+      data-testid="lobby-component"
+      data-title="[t]game.impostor.title"
+    >
+      <span>
+        Lobby Component
+      </span>
+    </div>
+  </div>
+</div>
+`;
+
+exports[`InGamePage - @testing-library/react Snapshots snapshot: lobby state with join panel (no player yet, new session): lobby-join-panel 1`] = `
+<div
+  data-info-content="[t]enterNameInfo"
+  data-meta-title="[t]game.impostor.title"
+  data-show-info="true"
+  data-testid="game-top-section"
+>
+  <div
+    data-sx="{}"
+    data-testid="mui-box"
+  >
+    <div
+      data-error-text=""
+      data-joining="false"
+      data-name=""
+      data-testid="game-join-panel"
+      data-title="[t]game.impostor.title"
+    >
+      GameJoinPanel
+    </div>
+  </div>
+</div>
+`;

@@ -1,0 +1,345 @@
+// Jest Snapshot v1, https://goo.gl/fbAQLP
+
+exports[`GameCard — Snapshots snapshot: compact=true: compact-true 1`] = `
+<div
+  data-compact="true"
+  data-sx="[{"height":50},null]"
+  data-testid="styled-game-card-container"
+>
+  <div>
+    Compact
+  </div>
+</div>
+`;
+
+exports[`GameCard — Snapshots snapshot: error boundary fallback when child throws: error-boundary-fallback 1`] = `
+<div
+  data-fallback="true"
+>
+  EB-Fallback
+</div>
+`;
+
+exports[`GameCard — Snapshots snapshot: happy path (default compact=false): happy-default 1`] = `
+<div
+  data-compact="false"
+  data-sx="[{"height":"100%"},null]"
+  data-testid="styled-game-card-container"
+>
+  <div
+    data-testid="card-interior"
+  >
+    <div
+      data-position="top-left"
+      data-testid="corner-indicator"
+    >
+      <span
+        data-testid="corner-letter"
+      >
+        B
+      </span>
+      <span
+        data-testid="corner-suit"
+      >
+        ✦
+      </span>
+    </div>
+    <div
+      data-position="top-right"
+      data-testid="corner-indicator"
+    >
+      <span
+        data-testid="corner-letter"
+      >
+        B
+      </span>
+      <span
+        data-testid="corner-suit"
+      >
+        ✦
+      </span>
+    </div>
+    <div>
+      Content
+    </div>
+    <div
+      data-position="bottom-left"
+      data-testid="corner-indicator"
+    >
+      <span
+        data-testid="corner-letter"
+      >
+        B
+      </span>
+      <span
+        data-testid="corner-suit"
+      >
+        ✦
+      </span>
+    </div>
+    <div
+      data-position="bottom-right"
+      data-testid="corner-indicator"
+    >
+      <span
+        data-testid="corner-letter"
+      >
+        B
+      </span>
+      <span
+        data-testid="corner-suit"
+      >
+        ✦
+      </span>
+    </div>
+  </div>
+</div>
+`;
+
+exports[`GameCard — Snapshots snapshot: prop matrix variants: variant-0 1`] = `
+<div
+  data-compact="false"
+  data-sx="[{"height":"100%"},{"m":1}]"
+  data-testid="styled-game-card-container"
+>
+  <div
+    data-testid="card-interior"
+  >
+    <div
+      data-position="top-left"
+      data-testid="corner-indicator"
+    >
+      <span
+        data-testid="corner-letter"
+      >
+        B
+      </span>
+      <span
+        data-testid="corner-suit"
+      >
+        ✦
+      </span>
+    </div>
+    <div
+      data-position="top-right"
+      data-testid="corner-indicator"
+    >
+      <span
+        data-testid="corner-letter"
+      >
+        B
+      </span>
+      <span
+        data-testid="corner-suit"
+      >
+        ✦
+      </span>
+    </div>
+    V
+    0
+    <div
+      data-position="bottom-left"
+      data-testid="corner-indicator"
+    >
+      <span
+        data-testid="corner-letter"
+      >
+        B
+      </span>
+      <span
+        data-testid="corner-suit"
+      >
+        ✦
+      </span>
+    </div>
+    <div
+      data-position="bottom-right"
+      data-testid="corner-indicator"
+    >
+      <span
+        data-testid="corner-letter"
+      >
+        B
+      </span>
+      <span
+        data-testid="corner-suit"
+      >
+        ✦
+      </span>
+    </div>
+  </div>
+</div>
+`;
+
+exports[`GameCard — Snapshots snapshot: prop matrix variants: variant-1 1`] = `
+<div
+  data-compact="true"
+  data-sx="[{"height":50},{"p":3}]"
+  data-testid="styled-game-card-container"
+>
+  V
+  1
+</div>
+`;
+
+exports[`GameCard — Snapshots snapshot: prop matrix variants: variant-2 1`] = `
+<div
+  data-compact="false"
+  data-sx="[{"height":"100%"},[{"m":2},{"px":1}]]"
+  data-testid="styled-game-card-container"
+>
+  <div
+    data-testid="card-interior"
+  >
+    <div
+      data-position="top-left"
+      data-testid="corner-indicator"
+    >
+      <span
+        data-testid="corner-letter"
+      >
+        B
+      </span>
+      <span
+        data-testid="corner-suit"
+      >
+        ✦
+      </span>
+    </div>
+    <div
+      data-position="top-right"
+      data-testid="corner-indicator"
+    >
+      <span
+        data-testid="corner-letter"
+      >
+        B
+      </span>
+      <span
+        data-testid="corner-suit"
+      >
+        ✦
+      </span>
+    </div>
+    V
+    2
+    <div
+      data-position="bottom-left"
+      data-testid="corner-indicator"
+    >
+      <span
+        data-testid="corner-letter"
+      >
+        B
+      </span>
+      <span
+        data-testid="corner-suit"
+      >
+        ✦
+      </span>
+    </div>
+    <div
+      data-position="bottom-right"
+      data-testid="corner-indicator"
+    >
+      <span
+        data-testid="corner-letter"
+      >
+        B
+      </span>
+      <span
+        data-testid="corner-suit"
+      >
+        ✦
+      </span>
+    </div>
+  </div>
+</div>
+`;
+
+exports[`GameCard — Snapshots snapshot: prop matrix variants: variant-3 1`] = `
+<div
+  data-compact="true"
+  data-sx="[{"height":50},[{"height":88},{"boxShadow":2}]]"
+  data-testid="styled-game-card-container"
+>
+  V
+  3
+</div>
+`;
+
+exports[`GameCard — Snapshots snapshot: with custom sx object: sx-object 1`] = `
+<div
+  data-compact="false"
+  data-sx="[{"height":"100%"},{"border":1,"height":123}]"
+  data-testid="styled-game-card-container"
+>
+  <div
+    data-testid="card-interior"
+  >
+    <div
+      data-position="top-left"
+      data-testid="corner-indicator"
+    >
+      <span
+        data-testid="corner-letter"
+      >
+        B
+      </span>
+      <span
+        data-testid="corner-suit"
+      >
+        ✦
+      </span>
+    </div>
+    <div
+      data-position="top-right"
+      data-testid="corner-indicator"
+    >
+      <span
+        data-testid="corner-letter"
+      >
+        B
+      </span>
+      <span
+        data-testid="corner-suit"
+      >
+        ✦
+      </span>
+    </div>
+    <div>
+      Styled
+    </div>
+    <div
+      data-position="bottom-left"
+      data-testid="corner-indicator"
+    >
+      <span
+        data-testid="corner-letter"
+      >
+        B
+      </span>
+      <span
+        data-testid="corner-suit"
+      >
+        ✦
+      </span>
+    </div>
+    <div
+      data-position="bottom-right"
+      data-testid="corner-indicator"
+    >
+      <span
+        data-testid="corner-letter"
+      >
+        B
+      </span>
+      <span
+        data-testid="corner-suit"
+      >
+        ✦
+      </span>
+    </div>
+  </div>
+</div>
+`;

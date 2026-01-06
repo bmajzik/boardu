@@ -1,0 +1,256 @@
+// Jest Snapshot v1, https://goo.gl/fbAQLP
+
+exports[`PlayerVoteCard — Snapshots snapshot: different index values: index-0 1`] = `
+<div
+  data-anchor-horizontal="right"
+  data-anchor-vertical="middle"
+  data-color="default"
+  data-index="0"
+  data-invisible="true"
+  data-testid="mui-badge"
+>
+  <div
+    data-compact="true"
+    data-styled="{"cursor":"pointer","width":"100%","borderWidth":2,"borderStyle":"solid","borderColor":"#000","backgroundColor":"#fff","transition":"all 0.2s ease","opacity":1,"height":"auto","display":"flex","alignItems":"center"}"
+    data-testid="game-card"
+    role="button"
+    tabindex="0"
+  >
+    <div
+      data-sx="{"ml":"27px","mr":"27px","pr":"12px","wordBreak":"break-word"}"
+      data-testid="mui-typography"
+      data-variant="body1"
+    >
+      Player
+    </div>
+  </div>
+</div>
+`;
+
+exports[`PlayerVoteCard — Snapshots snapshot: different index values: index-1 1`] = `
+<div
+  data-anchor-horizontal="right"
+  data-anchor-vertical="middle"
+  data-color="default"
+  data-index="1"
+  data-invisible="true"
+  data-testid="mui-badge"
+>
+  <div
+    data-compact="true"
+    data-styled="{"cursor":"pointer","width":"100%","borderWidth":2,"borderStyle":"solid","borderColor":"#000","backgroundColor":"#fff","transition":"all 0.2s ease","opacity":1,"height":"auto","display":"flex","alignItems":"center"}"
+    data-testid="game-card"
+    role="button"
+    tabindex="0"
+  >
+    <div
+      data-sx="{"ml":"27px","mr":"27px","pr":"12px","wordBreak":"break-word"}"
+      data-testid="mui-typography"
+      data-variant="body1"
+    >
+      Player
+    </div>
+  </div>
+</div>
+`;
+
+exports[`PlayerVoteCard — Snapshots snapshot: different index values: index-5 1`] = `
+<div
+  data-anchor-horizontal="right"
+  data-anchor-vertical="middle"
+  data-color="default"
+  data-index="5"
+  data-invisible="true"
+  data-testid="mui-badge"
+>
+  <div
+    data-compact="true"
+    data-styled="{"cursor":"pointer","width":"100%","borderWidth":2,"borderStyle":"solid","borderColor":"#000","backgroundColor":"#fff","transition":"all 0.2s ease","opacity":1,"height":"auto","display":"flex","alignItems":"center"}"
+    data-testid="game-card"
+    role="button"
+    tabindex="0"
+  >
+    <div
+      data-sx="{"ml":"27px","mr":"27px","pr":"12px","wordBreak":"break-word"}"
+      data-testid="mui-typography"
+      data-variant="body1"
+    >
+      Player
+    </div>
+  </div>
+</div>
+`;
+
+exports[`PlayerVoteCard — Snapshots snapshot: different index values: index-10 1`] = `
+<div
+  data-anchor-horizontal="right"
+  data-anchor-vertical="middle"
+  data-color="default"
+  data-index="10"
+  data-invisible="true"
+  data-testid="mui-badge"
+>
+  <div
+    data-compact="true"
+    data-styled="{"cursor":"pointer","width":"100%","borderWidth":2,"borderStyle":"solid","borderColor":"#000","backgroundColor":"#fff","transition":"all 0.2s ease","opacity":1,"height":"auto","display":"flex","alignItems":"center"}"
+    data-testid="game-card"
+    role="button"
+    tabindex="0"
+  >
+    <div
+      data-sx="{"ml":"27px","mr":"27px","pr":"12px","wordBreak":"break-word"}"
+      data-testid="mui-typography"
+      data-variant="body1"
+    >
+      Player
+    </div>
+  </div>
+</div>
+`;
+
+exports[`PlayerVoteCard — Snapshots snapshot: error boundary fallback when child throws: error-boundary-fallback 1`] = `
+<div
+  data-fallback="true"
+>
+  EB-Fallback
+</div>
+`;
+
+exports[`PlayerVoteCard — Snapshots snapshot: happy path (not selected, no votes, not submitted): happy-path 1`] = `
+<div
+  data-anchor-horizontal="right"
+  data-anchor-vertical="middle"
+  data-color="default"
+  data-index="0"
+  data-invisible="true"
+  data-testid="mui-badge"
+>
+  <div
+    data-compact="true"
+    data-styled="{"cursor":"pointer","width":"100%","borderWidth":2,"borderStyle":"solid","borderColor":"#000","backgroundColor":"#fff","transition":"all 0.2s ease","opacity":1,"height":"auto","display":"flex","alignItems":"center"}"
+    data-testid="game-card"
+    role="button"
+    tabindex="0"
+  >
+    <div
+      data-sx="{"ml":"27px","mr":"27px","pr":"12px","wordBreak":"break-word"}"
+      data-testid="mui-typography"
+      data-variant="body1"
+    >
+      Alice
+    </div>
+  </div>
+</div>
+`;
+
+exports[`PlayerVoteCard — Snapshots snapshot: has submitted vote (not selected): submitted-not-selected 1`] = `
+<div
+  data-anchor-horizontal="right"
+  data-anchor-vertical="middle"
+  data-badge-content="1"
+  data-color="primary"
+  data-index="0"
+  data-invisible="true"
+  data-testid="mui-badge"
+>
+  <div
+    data-compact="true"
+    data-styled="{"cursor":"default","width":"100%","borderWidth":2,"borderStyle":"solid","borderColor":"#000","backgroundColor":"#fff","transition":"all 0.2s ease","opacity":0.7,"height":"auto","display":"flex","alignItems":"center"}"
+    data-testid="game-card"
+    role="button"
+    tabindex="0"
+  >
+    <div
+      data-sx="{"ml":"27px","mr":"27px","pr":"12px","wordBreak":"break-word"}"
+      data-testid="mui-typography"
+      data-variant="body1"
+    >
+      Charlie
+    </div>
+  </div>
+</div>
+`;
+
+exports[`PlayerVoteCard — Snapshots snapshot: has submitted vote (selected): submitted-selected 1`] = `
+<div
+  data-anchor-horizontal="right"
+  data-anchor-vertical="middle"
+  data-badge-content="3"
+  data-color="primary"
+  data-index="0"
+  data-invisible="true"
+  data-testid="mui-badge"
+>
+  <div
+    data-compact="true"
+    data-styled="{"cursor":"default","width":"100%","borderWidth":2,"borderStyle":"solid","borderColor":"#1976d2","backgroundColor":"rgba(25, 118, 210, 0.08)","transition":"all 0.2s ease","opacity":1,"height":"auto","display":"flex","alignItems":"center"}"
+    data-testid="game-card"
+    role="button"
+    tabindex="0"
+  >
+    <div
+      data-sx="{"ml":"27px","mr":"27px","pr":"12px","wordBreak":"break-word"}"
+      data-testid="mui-typography"
+      data-variant="body1"
+    >
+      Dave
+    </div>
+  </div>
+</div>
+`;
+
+exports[`PlayerVoteCard — Snapshots snapshot: selected state: selected-state 1`] = `
+<div
+  data-anchor-horizontal="right"
+  data-anchor-vertical="middle"
+  data-badge-content="2"
+  data-color="primary"
+  data-index="0"
+  data-invisible="true"
+  data-testid="mui-badge"
+>
+  <div
+    data-compact="true"
+    data-styled="{"cursor":"pointer","width":"100%","borderWidth":2,"borderStyle":"solid","borderColor":"#1976d2","backgroundColor":"rgba(25, 118, 210, 0.08)","transition":"all 0.2s ease","opacity":1,"height":"auto","display":"flex","alignItems":"center"}"
+    data-testid="game-card"
+    role="button"
+    tabindex="0"
+  >
+    <div
+      data-sx="{"ml":"27px","mr":"27px","pr":"12px","wordBreak":"break-word"}"
+      data-testid="mui-typography"
+      data-variant="body1"
+    >
+      Bob
+    </div>
+  </div>
+</div>
+`;
+
+exports[`PlayerVoteCard — Snapshots snapshot: with vote count: with-vote-count 1`] = `
+<div
+  data-anchor-horizontal="right"
+  data-anchor-vertical="middle"
+  data-badge-content="5"
+  data-color="primary"
+  data-index="0"
+  data-invisible="true"
+  data-testid="mui-badge"
+>
+  <div
+    data-compact="true"
+    data-styled="{"cursor":"pointer","width":"100%","borderWidth":2,"borderStyle":"solid","borderColor":"#000","backgroundColor":"#fff","transition":"all 0.2s ease","opacity":1,"height":"auto","display":"flex","alignItems":"center"}"
+    data-testid="game-card"
+    role="button"
+    tabindex="0"
+  >
+    <div
+      data-sx="{"ml":"27px","mr":"27px","pr":"12px","wordBreak":"break-word"}"
+      data-testid="mui-typography"
+      data-variant="body1"
+    >
+      Eve
+    </div>
+  </div>
+</div>
+`;

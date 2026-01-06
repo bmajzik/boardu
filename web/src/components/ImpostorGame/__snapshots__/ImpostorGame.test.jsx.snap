@@ -1,0 +1,128 @@
+// Jest Snapshot v1, https://goo.gl/fbAQLP
+
+exports[`ImpostorGame - @testing-library/react Snapshots snapshot: error boundary fallback when InGame child throws: error-boundary-fallback 1`] = `
+<div
+  data-fallback="true"
+>
+  EB-Fallback
+</div>
+`;
+
+exports[`ImpostorGame - @testing-library/react Snapshots snapshot: happy path - assignment present, in-game view: happy-in-game-view 1`] = `
+<div
+  data-sx="{}"
+  data-testid="mui-box"
+>
+  <div
+    data-player-id="P1"
+    data-session-id="S1"
+    data-testid="in-game"
+    data-title="[t]impostor.title"
+    data-word="SecretWord"
+  >
+    ImpostorGameInGame
+  </div>
+</div>
+`;
+
+exports[`ImpostorGame - @testing-library/react Snapshots snapshot: loading state when assignment missing: loading-state 1`] = `
+<div
+  data-sx="{}"
+  data-testid="mui-box"
+>
+  <div
+    data-player-id="P1"
+    data-session-id="S1"
+    data-testid="in-game"
+    data-title="[t]impostor.title"
+    data-word="[t]loading"
+  >
+    ImpostorGameInGame
+  </div>
+</div>
+`;
+
+exports[`ImpostorGame - @testing-library/react Snapshots snapshot: prop variants matrix: prop-variant-0 1`] = `
+<div
+  data-sx="{}"
+  data-testid="mui-box"
+>
+  <div
+    data-player-id="P1"
+    data-session-id="S1"
+    data-testid="in-game"
+    data-title="[t]impostor.title"
+    data-word="MatrixWord"
+  >
+    ImpostorGameInGame
+  </div>
+</div>
+`;
+
+exports[`ImpostorGame - @testing-library/react Snapshots snapshot: prop variants matrix: prop-variant-1 1`] = `
+<div
+  data-sx="{}"
+  data-testid="mui-box"
+>
+  <div
+    data-player-id="P2"
+    data-session-id="S2"
+    data-testid="in-game"
+    data-title="[t]impostor.title"
+    data-word="MatrixWord"
+  >
+    ImpostorGameInGame
+  </div>
+</div>
+`;
+
+exports[`ImpostorGame - @testing-library/react Snapshots snapshot: prop variants matrix: prop-variant-2 1`] = `
+<div
+  data-sx="{}"
+  data-testid="mui-box"
+>
+  <div
+    data-player-id="P3"
+    data-session-id="S3"
+    data-testid="in-game"
+    data-title="[t]impostor.title"
+    data-word="MatrixWord"
+  >
+    ImpostorGameInGame
+  </div>
+</div>
+`;
+
+exports[`ImpostorGame - @testing-library/react Snapshots snapshot: query skipped when sessionId or playerId missing: no-session-or-player 1`] = `
+<div
+  data-sx="{}"
+  data-testid="mui-box"
+>
+  <div
+    data-player-id=""
+    data-session-id=""
+    data-testid="in-game"
+    data-title="[t]impostor.title"
+    data-word="[t]loading"
+  >
+    ImpostorGameInGame
+  </div>
+</div>
+`;
+
+exports[`ImpostorGame - @testing-library/react Snapshots snapshot: round players list view after round end: round-players-view 1`] = `
+<div
+  data-sx="{}"
+  data-testid="mui-box"
+>
+  <div
+    data-player-id="P1"
+    data-players="[{"id":"p1","name":"Alice"},{"id":"p2","name":"Bob"}]"
+    data-session-id="S1"
+    data-testid="round-players"
+    data-title="[t]impostor.title"
+  >
+    ImpostorGameRoundPlayersList
+  </div>
+</div>
+`;

@@ -1,0 +1,49 @@
+// Jest Snapshot v1, https://goo.gl/fbAQLP
+
+exports[`NotFoundPage - @testing-library/react Snapshots snapshot: base render: not-found-page-initial 1`] = `
+<div
+  data-described-by="not-found-dialog-desc"
+  data-labelled-by="not-found-dialog-title"
+  data-open="true"
+  data-testid="dialog"
+>
+  <div
+    data-sx="{"textAlign":"center"}"
+    data-testid="mui-box"
+  >
+    <p
+      data-sx="{"mb":2}"
+      data-testid="mui-typography"
+      data-variant="h1"
+      id="not-found-dialog-title"
+    >
+      404
+    </p>
+    <p
+      data-sx="{"mb":3}"
+      data-testid="mui-typography"
+      data-variant="h3"
+    >
+      Page Not Found
+    </p>
+    <p
+      data-sx="{"mb":4}"
+      data-testid="mui-typography"
+      data-variant="body1"
+      id="not-found-dialog-desc"
+    >
+      The page you are looking for does not exist or has been moved.
+    </p>
+    <div
+      data-sx="{"display":"flex","justifyContent":"center"}"
+      data-testid="mui-box"
+    >
+      <button
+        data-testid="ui-button"
+      >
+        Back to Home
+      </button>
+    </div>
+  </div>
+</div>
+`;

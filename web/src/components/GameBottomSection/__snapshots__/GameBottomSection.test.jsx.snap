@@ -1,0 +1,129 @@
+// Jest Snapshot v1, https://goo.gl/fbAQLP
+
+exports[`GameBottomSection — Snapshots snapshot: disabled button: disabled 1`] = `
+<div
+  data-sx="{"mt":"auto","mb":"clamp(56px, 25vh, 160px)","display":"flex","flexDirection":"column","alignItems":"center","gap":1.5}"
+  data-testid="mui-box"
+>
+  <button
+    data-testid="button"
+    disabled=""
+  >
+    Disabled
+  </button>
+</div>
+`;
+
+exports[`GameBottomSection — Snapshots snapshot: error boundary fallback (child throws via startLabel): error-boundary-fallback 1`] = `
+<div
+  data-fallback="true"
+>
+  EB-Fallback
+</div>
+`;
+
+exports[`GameBottomSection — Snapshots snapshot: happy path with label and infoText: happy-path 1`] = `
+<div
+  data-sx="{"mt":"auto","mb":"clamp(56px, 25vh, 160px)","display":"flex","flexDirection":"column","alignItems":"center","gap":1.5}"
+  data-testid="mui-box"
+>
+  <button
+    data-testid="button"
+  >
+    Start Game
+  </button>
+  <div
+    data-sx="{"mt":"12px"}"
+    data-testid="mui-typography"
+    data-variant="body2"
+  >
+    Scan the code to join
+  </div>
+</div>
+`;
+
+exports[`GameBottomSection — Snapshots snapshot: loading state: loading 1`] = `
+<div
+  data-sx="{"mt":"auto","mb":"clamp(56px, 25vh, 160px)","display":"flex","flexDirection":"column","alignItems":"center","gap":1.5}"
+  data-testid="mui-box"
+>
+  <button
+    data-testid="button"
+    disabled=""
+  >
+    <div
+      data-size="20"
+      data-testid="mui-circular-progress"
+    >
+      Loading...
+    </div>
+  </button>
+</div>
+`;
+
+exports[`GameBottomSection — Snapshots snapshot: prop variants matrix: variant-0 1`] = `
+<div
+  data-sx="{"mt":"auto","mb":"clamp(56px, 25vh, 160px)","display":"flex","flexDirection":"column","alignItems":"center","gap":1.5}"
+  data-testid="mui-box"
+>
+  <button
+    data-testid="button"
+  >
+    Play
+  </button>
+  <div
+    data-sx="{"mt":"12px"}"
+    data-testid="mui-typography"
+    data-variant="body2"
+  >
+    Welcome
+  </div>
+</div>
+`;
+
+exports[`GameBottomSection — Snapshots snapshot: prop variants matrix: variant-1 1`] = `
+<div
+  data-sx="{"mt":"auto","mb":"clamp(56px, 25vh, 160px)","display":"flex","flexDirection":"column","alignItems":"center","gap":1.5}"
+  data-testid="mui-box"
+>
+  <button
+    data-testid="button"
+  >
+    Begin
+  </button>
+</div>
+`;
+
+exports[`GameBottomSection — Snapshots snapshot: prop variants matrix: variant-2 1`] = `
+<div
+  data-sx="{"mt":"auto","mb":"clamp(56px, 25vh, 160px)","display":"flex","flexDirection":"column","alignItems":"center","gap":1.5}"
+  data-testid="mui-box"
+>
+  <button
+    data-testid="button"
+    disabled=""
+  >
+    Go
+  </button>
+  <div
+    data-sx="{"mt":"12px"}"
+    data-testid="mui-typography"
+    data-variant="body2"
+  >
+    Rules apply
+  </div>
+</div>
+`;
+
+exports[`GameBottomSection — Snapshots snapshot: without infoText: no-info-text 1`] = `
+<div
+  data-sx="{"mt":"auto","mb":"clamp(56px, 25vh, 160px)","display":"flex","flexDirection":"column","alignItems":"center","gap":1.5}"
+  data-testid="mui-box"
+>
+  <button
+    data-testid="button"
+  >
+    Start Only
+  </button>
+</div>
+`;

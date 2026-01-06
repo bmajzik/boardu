@@ -1,0 +1,84 @@
+// Jest Snapshot v1, https://goo.gl/fbAQLP
+
+exports[`ImpostorGameInGame - @testing-library/react snapshot: renders basic in-game view: impostor-in-game-basic 1`] = `
+<div
+  class="MuiBox-root css-s7nbl8"
+>
+  <div
+    data-testid="button-bar"
+  >
+    <div
+      data-testid="button-bar-left"
+    />
+    <div
+      data-testid="button-bar-right"
+    >
+      <button
+        aria-label="[t]close"
+        color="primary"
+        data-testid="icon-button"
+        icon="[object Object]"
+        type="icon"
+      />
+    </div>
+  </div>
+  <div
+    class="MuiBox-root css-1vh0rw2"
+  >
+    <div
+      class="MuiBox-root css-1trv35u"
+    >
+      <h1
+        class="MuiTypography-root MuiTypography-h1 MuiTypography-alignCenter css-pckslw-MuiTypography-root"
+        style="--Typography-textAlign: center;"
+      >
+        My Game Title
+      </h1>
+    </div>
+    <div
+      class="MuiBox-root css-13exj05"
+    >
+      <div
+        aria-label="[t]receivedWord"
+        data-sx="{"width":"100%","display":"flex","alignItems":"center","justifyContent":"center"}"
+        data-testid="game-card"
+        role="button"
+      >
+        <div
+          aria-label="[t]tapToReveal [t]receivedWord"
+          aria-pressed="false"
+          class="MuiBox-root css-1ldp4b7"
+          role="button"
+          tabindex="0"
+        >
+          <h2
+            class="MuiTypography-root MuiTypography-h2 css-g6npx8-MuiTypography-root"
+          >
+            My Secret Word
+          </h2>
+          <div
+            class="MuiBox-root css-10h12j"
+          >
+            <p
+              class="MuiTypography-root MuiTypography-body1 css-19chcse-MuiTypography-root"
+            >
+              [t]tapToReveal
+            </p>
+          </div>
+        </div>
+      </div>
+    </div>
+    <div
+      class="MuiBox-root css-1fn6kew"
+    >
+      <button
+        data-testid="ui-button"
+        disabled=""
+        type="button"
+      >
+        [t]roundEnd
+      </button>
+    </div>
+  </div>
+</div>
+`;

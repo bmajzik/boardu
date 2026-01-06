@@ -1,0 +1,169 @@
+// Jest Snapshot v1, https://goo.gl/fbAQLP
+
+exports[`SettingsListItem - @testing-library/react Snapshots snapshot: error boundary fallback when wrapped component throws: error-boundary-fallback 1`] = `
+<div
+  data-fallback="true"
+>
+  EB Fallback
+</div>
+`;
+
+exports[`SettingsListItem - @testing-library/react Snapshots snapshot: happy path with label and click handler: happy-path 1`] = `
+<button
+  data-sx="{"px":0,"minHeight":56,"& .row":{"display":"flex","alignItems":"center","width":"100%"},"&:hover":{"backgroundColor":"transparent"}}"
+  data-testid="mui-listitembutton"
+  type="button"
+>
+  <div
+    class="row"
+    data-testid="mui-box"
+  >
+    <div
+      data-sx="{"fontWeight":600,"textAlign":"left","flex":1}"
+      data-testid="mui-typography"
+      data-variant="subtitle1"
+    >
+      Settings item
+    </div>
+    <span
+      data-testid="icon-chevron-right"
+      sx="[object Object]"
+    >
+      ChevronRight
+    </span>
+  </div>
+</button>
+`;
+
+exports[`SettingsListItem - @testing-library/react Snapshots snapshot: long label text: long-label 1`] = `
+<button
+  data-sx="{"px":0,"minHeight":56,"& .row":{"display":"flex","alignItems":"center","width":"100%"},"&:hover":{"backgroundColor":"transparent"}}"
+  data-testid="mui-listitembutton"
+  type="button"
+>
+  <div
+    class="row"
+    data-testid="mui-box"
+  >
+    <div
+      data-sx="{"fontWeight":600,"textAlign":"left","flex":1}"
+      data-testid="mui-typography"
+      data-variant="subtitle1"
+    >
+      Very long label text used for snapshot testing purpose
+    </div>
+    <span
+      data-testid="icon-chevron-right"
+      sx="[object Object]"
+    >
+      ChevronRight
+    </span>
+  </div>
+</button>
+`;
+
+exports[`SettingsListItem - @testing-library/react Snapshots snapshot: prop variants matrix: prop-variant-0 1`] = `
+<button
+  data-sx="{"px":0,"minHeight":56,"& .row":{"display":"flex","alignItems":"center","width":"100%"},"&:hover":{"backgroundColor":"transparent"}}"
+  data-testid="mui-listitembutton"
+  type="button"
+>
+  <div
+    class="row"
+    data-testid="mui-box"
+  >
+    <div
+      data-sx="{"fontWeight":600,"textAlign":"left","flex":1}"
+      data-testid="mui-typography"
+      data-variant="subtitle1"
+    >
+      Variant 1
+    </div>
+    <span
+      data-testid="icon-chevron-right"
+      sx="[object Object]"
+    >
+      ChevronRight
+    </span>
+  </div>
+</button>
+`;
+
+exports[`SettingsListItem - @testing-library/react Snapshots snapshot: prop variants matrix: prop-variant-1 1`] = `
+<button
+  data-sx="{"px":0,"minHeight":56,"& .row":{"display":"flex","alignItems":"center","width":"100%"},"&:hover":{"backgroundColor":"transparent"}}"
+  data-testid="mui-listitembutton"
+  type="button"
+>
+  <div
+    class="row"
+    data-testid="mui-box"
+  >
+    <div
+      data-sx="{"fontWeight":600,"textAlign":"left","flex":1}"
+      data-testid="mui-typography"
+      data-variant="subtitle1"
+    >
+      Variant 2
+    </div>
+    <span
+      data-testid="icon-chevron-right"
+      sx="[object Object]"
+    >
+      ChevronRight
+    </span>
+  </div>
+</button>
+`;
+
+exports[`SettingsListItem - @testing-library/react Snapshots snapshot: prop variants matrix: prop-variant-2 1`] = `
+<button
+  data-sx="{"px":0,"minHeight":56,"& .row":{"display":"flex","alignItems":"center","width":"100%"},"&:hover":{"backgroundColor":"transparent"}}"
+  data-testid="mui-listitembutton"
+  type="button"
+>
+  <div
+    class="row"
+    data-testid="mui-box"
+  >
+    <div
+      data-sx="{"fontWeight":600,"textAlign":"left","flex":1}"
+      data-testid="mui-typography"
+      data-variant="subtitle1"
+    />
+    <span
+      data-testid="icon-chevron-right"
+      sx="[object Object]"
+    >
+      ChevronRight
+    </span>
+  </div>
+</button>
+`;
+
+exports[`SettingsListItem - @testing-library/react Snapshots snapshot: without onClick handler: no-onclick 1`] = `
+<button
+  data-sx="{"px":0,"minHeight":56,"& .row":{"display":"flex","alignItems":"center","width":"100%"},"&:hover":{"backgroundColor":"transparent"}}"
+  data-testid="mui-listitembutton"
+  type="button"
+>
+  <div
+    class="row"
+    data-testid="mui-box"
+  >
+    <div
+      data-sx="{"fontWeight":600,"textAlign":"left","flex":1}"
+      data-testid="mui-typography"
+      data-variant="subtitle1"
+    >
+      No handler
+    </div>
+    <span
+      data-testid="icon-chevron-right"
+      sx="[object Object]"
+    >
+      ChevronRight
+    </span>
+  </div>
+</button>
+`;

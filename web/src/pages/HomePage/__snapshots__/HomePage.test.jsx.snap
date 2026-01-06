@@ -1,0 +1,9 @@
+// Jest Snapshot v1, https://goo.gl/fbAQLP
+
+exports[`HomePage - @testing-library/react Snapshots snapshot: base render: home-page-initial 1`] = `
+<div
+  data-description="Home page"
+  data-testid="metadata"
+  data-title="Home"
+/>
+`;

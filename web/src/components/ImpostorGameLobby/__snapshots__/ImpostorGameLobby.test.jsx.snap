@@ -1,0 +1,20 @@
+// Jest Snapshot v1, https://goo.gl/fbAQLP
+
+exports[`ImpostorGameLobby - @testing-library/react snapshot: renders basic lobby view: basic-lobby-view 1`] = `
+<div
+  data-is-host="true"
+  data-number-of-players="4"
+  data-payload="{"mode":"standard"}"
+  data-session-id="S1"
+  data-starting-game="false"
+  data-testid="game-session-lobby"
+  data-title="Lobby Title"
+>
+  <button
+    data-testid="start-game-button"
+    type="button"
+  >
+    Start
+  </button>
+</div>
+`;

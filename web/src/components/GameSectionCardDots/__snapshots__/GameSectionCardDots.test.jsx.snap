@@ -1,0 +1,268 @@
+// Jest Snapshot v1, https://goo.gl/fbAQLP
+
+exports[`GameSectionCardDots - @testing-library/react Snapshots snapshot: custom size and spacing, middle active: custom-size-spacing-middle-active 1`] = `
+<div
+  aria-label="pagination"
+  data-sx="{"display":"flex","justifyContent":"center","gap":"12px","mt":"24px"}"
+  data-testid="mui-box"
+  role="tablist"
+>
+  <button
+    aria-label="1"
+    data-index="0"
+    data-sx="{"appearance":"none","border":0,"p":0,"m":0,"background":"none","width":16,"height":16,"borderRadius":"50%","bgcolor":"text.secondary","opacity":0.4,"cursor":"pointer"}"
+    data-testid="mui-box"
+    role="tab"
+    type="button"
+  />
+  <button
+    aria-label="2"
+    data-index="1"
+    data-sx="{"appearance":"none","border":0,"p":0,"m":0,"background":"none","width":16,"height":16,"borderRadius":"50%","bgcolor":"text.secondary","opacity":0.4,"cursor":"pointer"}"
+    data-testid="mui-box"
+    role="tab"
+    type="button"
+  />
+  <button
+    aria-current="true"
+    aria-label="3"
+    data-index="2"
+    data-sx="{"appearance":"none","border":0,"p":0,"m":0,"background":"none","width":16,"height":16,"borderRadius":"50%","bgcolor":"text.primary","opacity":1,"cursor":"pointer"}"
+    data-testid="mui-box"
+    role="tab"
+    type="button"
+  />
+  <button
+    aria-label="4"
+    data-index="3"
+    data-sx="{"appearance":"none","border":0,"p":0,"m":0,"background":"none","width":16,"height":16,"borderRadius":"50%","bgcolor":"text.secondary","opacity":0.4,"cursor":"pointer"}"
+    data-testid="mui-box"
+    role="tab"
+    type="button"
+  />
+  <button
+    aria-label="5"
+    data-index="4"
+    data-sx="{"appearance":"none","border":0,"p":0,"m":0,"background":"none","width":16,"height":16,"borderRadius":"50%","bgcolor":"text.secondary","opacity":0.4,"cursor":"pointer"}"
+    data-testid="mui-box"
+    role="tab"
+    type="button"
+  />
+</div>
+`;
+
+exports[`GameSectionCardDots - @testing-library/react Snapshots snapshot: default props (no dots): default-props 1`] = `
+<div
+  aria-label="pagination"
+  data-sx="{"display":"flex","justifyContent":"center","gap":"8px","mt":"15px"}"
+  data-testid="mui-box"
+  role="tablist"
+/>
+`;
+
+exports[`GameSectionCardDots - @testing-library/react Snapshots snapshot: error boundary fallback when wrapped component throws: error-boundary-fallback 1`] = `
+<div
+  data-fallback="true"
+>
+  EB Fallback
+</div>
+`;
+
+exports[`GameSectionCardDots - @testing-library/react Snapshots snapshot: prop variants matrix: prop-variant-0 1`] = `
+<div
+  aria-label="pagination"
+  data-sx="{"display":"flex","justifyContent":"center","gap":"8px","mt":"15px"}"
+  data-testid="mui-box"
+  role="tablist"
+>
+  <button
+    aria-current="true"
+    aria-label="1"
+    data-index="0"
+    data-sx="{"appearance":"none","border":0,"p":0,"m":0,"background":"none","width":8,"height":8,"borderRadius":"50%","bgcolor":"text.primary","opacity":1,"cursor":"pointer"}"
+    data-testid="mui-box"
+    role="tab"
+    type="button"
+  />
+</div>
+`;
+
+exports[`GameSectionCardDots - @testing-library/react Snapshots snapshot: prop variants matrix: prop-variant-1 1`] = `
+<div
+  aria-label="pagination"
+  data-sx="{"display":"flex","justifyContent":"center","gap":"8px","mt":"15px"}"
+  data-testid="mui-box"
+  role="tablist"
+>
+  <button
+    aria-label="1"
+    data-index="0"
+    data-sx="{"appearance":"none","border":0,"p":0,"m":0,"background":"none","width":10,"height":10,"borderRadius":"50%","bgcolor":"text.secondary","opacity":0.4,"cursor":"pointer"}"
+    data-testid="mui-box"
+    role="tab"
+    type="button"
+  />
+  <button
+    aria-label="2"
+    data-index="1"
+    data-sx="{"appearance":"none","border":0,"p":0,"m":0,"background":"none","width":10,"height":10,"borderRadius":"50%","bgcolor":"text.secondary","opacity":0.4,"cursor":"pointer"}"
+    data-testid="mui-box"
+    role="tab"
+    type="button"
+  />
+  <button
+    aria-label="3"
+    data-index="2"
+    data-sx="{"appearance":"none","border":0,"p":0,"m":0,"background":"none","width":10,"height":10,"borderRadius":"50%","bgcolor":"text.secondary","opacity":0.4,"cursor":"pointer"}"
+    data-testid="mui-box"
+    role="tab"
+    type="button"
+  />
+  <button
+    aria-current="true"
+    aria-label="4"
+    data-index="3"
+    data-sx="{"appearance":"none","border":0,"p":0,"m":0,"background":"none","width":10,"height":10,"borderRadius":"50%","bgcolor":"text.primary","opacity":1,"cursor":"pointer"}"
+    data-testid="mui-box"
+    role="tab"
+    type="button"
+  />
+</div>
+`;
+
+exports[`GameSectionCardDots - @testing-library/react Snapshots snapshot: prop variants matrix: prop-variant-2 1`] = `
+<div
+  aria-label="pagination"
+  data-sx="{"display":"flex","justifyContent":"center","gap":"4px","mt":"15px"}"
+  data-testid="mui-box"
+  role="tablist"
+>
+  <button
+    aria-label="1"
+    data-index="0"
+    data-sx="{"appearance":"none","border":0,"p":0,"m":0,"background":"none","width":8,"height":8,"borderRadius":"50%","bgcolor":"text.secondary","opacity":0.4,"cursor":"pointer"}"
+    data-testid="mui-box"
+    role="tab"
+    type="button"
+  />
+  <button
+    aria-current="true"
+    aria-label="2"
+    data-index="1"
+    data-sx="{"appearance":"none","border":0,"p":0,"m":0,"background":"none","width":8,"height":8,"borderRadius":"50%","bgcolor":"text.primary","opacity":1,"cursor":"pointer"}"
+    data-testid="mui-box"
+    role="tab"
+    type="button"
+  />
+  <button
+    aria-label="3"
+    data-index="2"
+    data-sx="{"appearance":"none","border":0,"p":0,"m":0,"background":"none","width":8,"height":8,"borderRadius":"50%","bgcolor":"text.secondary","opacity":0.4,"cursor":"pointer"}"
+    data-testid="mui-box"
+    role="tab"
+    type="button"
+  />
+  <button
+    aria-label="4"
+    data-index="3"
+    data-sx="{"appearance":"none","border":0,"p":0,"m":0,"background":"none","width":8,"height":8,"borderRadius":"50%","bgcolor":"text.secondary","opacity":0.4,"cursor":"pointer"}"
+    data-testid="mui-box"
+    role="tab"
+    type="button"
+  />
+  <button
+    aria-label="5"
+    data-index="4"
+    data-sx="{"appearance":"none","border":0,"p":0,"m":0,"background":"none","width":8,"height":8,"borderRadius":"50%","bgcolor":"text.secondary","opacity":0.4,"cursor":"pointer"}"
+    data-testid="mui-box"
+    role="tab"
+    type="button"
+  />
+  <button
+    aria-label="6"
+    data-index="5"
+    data-sx="{"appearance":"none","border":0,"p":0,"m":0,"background":"none","width":8,"height":8,"borderRadius":"50%","bgcolor":"text.secondary","opacity":0.4,"cursor":"pointer"}"
+    data-testid="mui-box"
+    role="tab"
+    type="button"
+  />
+</div>
+`;
+
+exports[`GameSectionCardDots - @testing-library/react Snapshots snapshot: prop variants matrix: prop-variant-3 1`] = `
+<div
+  aria-label="pagination"
+  data-sx="{"display":"flex","justifyContent":"center","gap":"8px","mt":"15px"}"
+  data-testid="mui-box"
+  role="tablist"
+>
+  <button
+    aria-label="1"
+    data-index="0"
+    data-sx="{"appearance":"none","border":0,"p":0,"m":0,"background":"none","width":8,"height":8,"borderRadius":"50%","bgcolor":"text.secondary","opacity":0.4,"cursor":"pointer"}"
+    data-testid="mui-box"
+    role="tab"
+    type="button"
+  />
+  <button
+    aria-label="2"
+    data-index="1"
+    data-sx="{"appearance":"none","border":0,"p":0,"m":0,"background":"none","width":8,"height":8,"borderRadius":"50%","bgcolor":"text.secondary","opacity":0.4,"cursor":"pointer"}"
+    data-testid="mui-box"
+    role="tab"
+    type="button"
+  />
+  <button
+    aria-label="3"
+    data-index="2"
+    data-sx="{"appearance":"none","border":0,"p":0,"m":0,"background":"none","width":8,"height":8,"borderRadius":"50%","bgcolor":"text.secondary","opacity":0.4,"cursor":"pointer"}"
+    data-testid="mui-box"
+    role="tab"
+    type="button"
+  />
+</div>
+`;
+
+exports[`GameSectionCardDots - @testing-library/react Snapshots snapshot: three dots, first active: three-dots-first-active 1`] = `
+<div
+  aria-label="pagination"
+  data-sx="{"display":"flex","justifyContent":"center","gap":"8px","mt":"15px"}"
+  data-testid="mui-box"
+  role="tablist"
+>
+  <button
+    aria-current="true"
+    aria-label="1"
+    data-index="0"
+    data-sx="{"appearance":"none","border":0,"p":0,"m":0,"background":"none","width":8,"height":8,"borderRadius":"50%","bgcolor":"text.primary","opacity":1,"cursor":"pointer"}"
+    data-testid="mui-box"
+    role="tab"
+    type="button"
+  />
+  <button
+    aria-label="2"
+    data-index="1"
+    data-sx="{"appearance":"none","border":0,"p":0,"m":0,"background":"none","width":8,"height":8,"borderRadius":"50%","bgcolor":"text.secondary","opacity":0.4,"cursor":"pointer"}"
+    data-testid="mui-box"
+    role="tab"
+    type="button"
+  />
+  <button
+    aria-label="3"
+    data-index="2"
+    data-sx="{"appearance":"none","border":0,"p":0,"m":0,"background":"none","width":8,"height":8,"borderRadius":"50%","bgcolor":"text.secondary","opacity":0.4,"cursor":"pointer"}"
+    data-testid="mui-box"
+    role="tab"
+    type="button"
+  />
+</div>
+`;
+
+exports[`GameSectionCardDots - @testing-library/react Snapshots snapshot: zero count explicitly: zero-count 1`] = `
+<div
+  aria-label="pagination"
+  data-sx="{"display":"flex","justifyContent":"center","gap":"8px","mt":"15px"}"
+  data-testid="mui-box"
+  role="tablist"
+/>
+`;

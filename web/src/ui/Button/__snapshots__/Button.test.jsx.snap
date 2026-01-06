@@ -1,0 +1,75 @@
+// Jest Snapshot v1, https://goo.gl/fbAQLP
+
+exports[`Button - @testing-library/react Snapshots snapshot: button with Link (to prop): button-with-link 1`] = `
+<a
+  data-color="secondary"
+  data-mock="Link"
+  data-testid="mui-button"
+  href="/dashboard"
+  sx="[object Object]"
+  to="/dashboard"
+>
+  Go to Dashboard
+</a>
+`;
+
+exports[`Button - @testing-library/react Snapshots snapshot: disabled state: disabled 1`] = `
+<button
+  data-color="primary"
+  data-testid="mui-button"
+  disabled=""
+  sx="[object Object]"
+>
+  Disabled
+</button>
+`;
+
+exports[`Button - @testing-library/react Snapshots snapshot: happy path - standard button with text: happy-path-standard 1`] = `
+<button
+  data-color="primary"
+  data-testid="mui-button"
+  sx="[object Object]"
+>
+  Click Me
+</button>
+`;
+
+exports[`Button - @testing-library/react Snapshots snapshot: icon button variant: icon-button 1`] = `
+<button
+  aria-label="Settings"
+  data-color="primary"
+  data-testid="mui-icon-button"
+  sx="[object Object]"
+/>
+`;
+
+exports[`Button - @testing-library/react Snapshots snapshot: prop variants matrix: prop-variant-0 1`] = `
+<button
+  data-color="primary"
+  data-testid="mui-button"
+  data-variant="contained"
+  sx="[object Object]"
+>
+  Primary
+</button>
+`;
+
+exports[`Button - @testing-library/react Snapshots snapshot: prop variants matrix: prop-variant-1 1`] = `
+<button
+  data-color="secondary"
+  data-testid="mui-button"
+  data-variant="outlined"
+  sx="[object Object]"
+>
+  Secondary
+</button>
+`;
+
+exports[`Button - @testing-library/react Snapshots snapshot: prop variants matrix: prop-variant-2 1`] = `
+<button
+  aria-label="Delete"
+  data-color="primary"
+  data-testid="mui-icon-button"
+  sx="[object Object]"
+/>
+`;

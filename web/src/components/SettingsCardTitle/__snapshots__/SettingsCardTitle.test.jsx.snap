@@ -1,0 +1,187 @@
+// Jest Snapshot v1, https://goo.gl/fbAQLP
+
+exports[`SettingsCardTitle - @testing-library/react Snapshots snapshot: error boundary fallback when wrapped component throws: error-boundary-fallback 1`] = `
+<div
+  data-fallback="true"
+>
+  EB Fallback
+</div>
+`;
+
+exports[`SettingsCardTitle - @testing-library/react Snapshots snapshot: happy path with title and back button: happy-with-back 1`] = `
+<div
+  data-sx="{"width":"100%","display":"grid","gridTemplateColumns":"40px 1fr 40px","alignItems":"center","mb":1}"
+  data-testid="mui-box"
+>
+  <div
+    data-testid="mui-box"
+  >
+    <button
+      aria-label="t:back"
+      data-testid="button"
+      data-type="icon"
+    >
+      <span
+        data-testid="icon-back"
+      >
+        ArrowBack
+      </span>
+    </button>
+  </div>
+  <div
+    data-sx="{"fontWeight":700,"textAlign":"center"}"
+    data-testid="mui-typography"
+    data-variant="h2"
+    id="settings-title"
+  >
+    Settings Title
+  </div>
+  <div
+    data-testid="mui-box"
+  />
+</div>
+`;
+
+exports[`SettingsCardTitle - @testing-library/react Snapshots snapshot: long title text: long-title 1`] = `
+<div
+  data-sx="{"width":"100%","display":"grid","gridTemplateColumns":"40px 1fr 40px","alignItems":"center","mb":1}"
+  data-testid="mui-box"
+>
+  <div
+    data-testid="mui-box"
+  >
+    <button
+      aria-label="t:back"
+      data-testid="button"
+      data-type="icon"
+    >
+      <span
+        data-testid="icon-back"
+      >
+        ArrowBack
+      </span>
+    </button>
+  </div>
+  <div
+    data-sx="{"fontWeight":700,"textAlign":"center"}"
+    data-testid="mui-typography"
+    data-variant="h2"
+    id="settings-title"
+  >
+    Very long settings title for snapshot testing
+  </div>
+  <div
+    data-testid="mui-box"
+  />
+</div>
+`;
+
+exports[`SettingsCardTitle - @testing-library/react Snapshots snapshot: prop variants matrix: prop-variant-0 1`] = `
+<div
+  data-sx="{"width":"100%","display":"grid","gridTemplateColumns":"40px 1fr 40px","alignItems":"center","mb":1}"
+  data-testid="mui-box"
+>
+  <div
+    data-testid="mui-box"
+  >
+    <button
+      aria-label="t:back"
+      data-testid="button"
+      data-type="icon"
+    >
+      <span
+        data-testid="icon-back"
+      >
+        ArrowBack
+      </span>
+    </button>
+  </div>
+  <div
+    data-sx="{"fontWeight":700,"textAlign":"center"}"
+    data-testid="mui-typography"
+    data-variant="h2"
+    id="settings-title"
+  >
+    Variant 1
+  </div>
+  <div
+    data-testid="mui-box"
+  />
+</div>
+`;
+
+exports[`SettingsCardTitle - @testing-library/react Snapshots snapshot: prop variants matrix: prop-variant-1 1`] = `
+<div
+  data-sx="{"width":"100%","display":"grid","gridTemplateColumns":"40px 1fr 40px","alignItems":"center","mb":1}"
+  data-testid="mui-box"
+>
+  <div
+    data-testid="mui-box"
+  />
+  <div
+    data-sx="{"fontWeight":700,"textAlign":"center"}"
+    data-testid="mui-typography"
+    data-variant="h2"
+    id="settings-title"
+  >
+    Variant 2
+  </div>
+  <div
+    data-testid="mui-box"
+  />
+</div>
+`;
+
+exports[`SettingsCardTitle - @testing-library/react Snapshots snapshot: prop variants matrix: prop-variant-2 1`] = `
+<div
+  data-sx="{"width":"100%","display":"grid","gridTemplateColumns":"40px 1fr 40px","alignItems":"center","mb":1}"
+  data-testid="mui-box"
+>
+  <div
+    data-testid="mui-box"
+  >
+    <button
+      aria-label="t:back"
+      data-testid="button"
+      data-type="icon"
+    >
+      <span
+        data-testid="icon-back"
+      >
+        ArrowBack
+      </span>
+    </button>
+  </div>
+  <div
+    data-sx="{"fontWeight":700,"textAlign":"center"}"
+    data-testid="mui-typography"
+    data-variant="h2"
+    id="settings-title"
+  />
+  <div
+    data-testid="mui-box"
+  />
+</div>
+`;
+
+exports[`SettingsCardTitle - @testing-library/react Snapshots snapshot: without back button (showBack=false): no-back-button 1`] = `
+<div
+  data-sx="{"width":"100%","display":"grid","gridTemplateColumns":"40px 1fr 40px","alignItems":"center","mb":1}"
+  data-testid="mui-box"
+>
+  <div
+    data-testid="mui-box"
+  />
+  <div
+    data-sx="{"fontWeight":700,"textAlign":"center"}"
+    data-testid="mui-typography"
+    data-variant="h2"
+    id="settings-title"
+  >
+    No Back
+  </div>
+  <div
+    data-testid="mui-box"
+  />
+</div>
+`;

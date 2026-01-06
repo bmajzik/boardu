@@ -1,0 +1,160 @@
+// Jest Snapshot v1, https://goo.gl/fbAQLP
+
+exports[`CountdownDisplay — Snapshots snapshot: countdown number (1): countdown-1 1`] = `
+<div
+  data-in="true"
+  data-testid="mui-zoom"
+  data-timeout="300"
+>
+  <div
+    data-sx="{"color":"primary.main","animation":"keyframes-\\n    0%, 100% { transform: scale(0.8); opacity: 0.7; }\\n    50% { transform: scale(1.3); opacity: 1; }\\n   1s ease-in-out"}"
+    data-testid="mui-typography"
+    data-variant="h1"
+  >
+    1
+  </div>
+</div>
+`;
+
+exports[`CountdownDisplay — Snapshots snapshot: countdown number (3): countdown-3 1`] = `
+<div
+  data-in="true"
+  data-testid="mui-zoom"
+  data-timeout="300"
+>
+  <div
+    data-sx="{"color":"primary.main","animation":"keyframes-\\n    0%, 100% { transform: scale(0.8); opacity: 0.7; }\\n    50% { transform: scale(1.3); opacity: 1; }\\n   1s ease-in-out"}"
+    data-testid="mui-typography"
+    data-variant="h1"
+  >
+    3
+  </div>
+</div>
+`;
+
+exports[`CountdownDisplay — Snapshots snapshot: countdown zero, no message (empty Box): countdown-0-no-message 1`] = `
+<div
+  data-testid="mui-box"
+/>
+`;
+
+exports[`CountdownDisplay — Snapshots snapshot: error boundary fallback when child throws: error-boundary-fallback 1`] = `
+<div
+  data-in="true"
+  data-testid="mui-zoom"
+  data-timeout="300"
+>
+  <div
+    data-sx="{"color":"primary.main","animation":"keyframes-\\n    0%, 100% { transform: scale(0.8); opacity: 0.7; }\\n    50% { transform: scale(1.3); opacity: 1; }\\n   1s ease-in-out"}"
+    data-testid="mui-typography"
+    data-variant="h1"
+  >
+    3
+  </div>
+</div>
+`;
+
+exports[`CountdownDisplay — Snapshots snapshot: long message text: long-message 1`] = `
+<div
+  data-in="true"
+  data-style="{"transformOrigin":"center"}"
+  data-testid="mui-grow"
+  data-timeout="1500"
+>
+  <div
+    data-sx="{"fontWeight":700}"
+    data-testid="mui-typography"
+    data-variant="h7"
+  >
+    This is a very long message that should still render correctly
+  </div>
+</div>
+`;
+
+exports[`CountdownDisplay — Snapshots snapshot: prop matrix variants: variant-0 1`] = `
+<div
+  data-in="true"
+  data-testid="mui-zoom"
+  data-timeout="300"
+>
+  <div
+    data-sx="{"color":"primary.main","animation":"keyframes-\\n    0%, 100% { transform: scale(0.8); opacity: 0.7; }\\n    50% { transform: scale(1.3); opacity: 1; }\\n   1s ease-in-out"}"
+    data-testid="mui-typography"
+    data-variant="h1"
+  >
+    3
+  </div>
+</div>
+`;
+
+exports[`CountdownDisplay — Snapshots snapshot: prop matrix variants: variant-1 1`] = `
+<div
+  data-in="true"
+  data-testid="mui-zoom"
+  data-timeout="300"
+>
+  <div
+    data-sx="{"color":"primary.main","animation":"keyframes-\\n    0%, 100% { transform: scale(0.8); opacity: 0.7; }\\n    50% { transform: scale(1.3); opacity: 1; }\\n   1s ease-in-out"}"
+    data-testid="mui-typography"
+    data-variant="h1"
+  >
+    2
+  </div>
+</div>
+`;
+
+exports[`CountdownDisplay — Snapshots snapshot: prop matrix variants: variant-2 1`] = `
+<div
+  data-in="true"
+  data-testid="mui-zoom"
+  data-timeout="300"
+>
+  <div
+    data-sx="{"color":"primary.main","animation":"keyframes-\\n    0%, 100% { transform: scale(0.8); opacity: 0.7; }\\n    50% { transform: scale(1.3); opacity: 1; }\\n   1s ease-in-out"}"
+    data-testid="mui-typography"
+    data-variant="h1"
+  >
+    1
+  </div>
+</div>
+`;
+
+exports[`CountdownDisplay — Snapshots snapshot: prop matrix variants: variant-3 1`] = `
+<div
+  data-testid="mui-box"
+/>
+`;
+
+exports[`CountdownDisplay — Snapshots snapshot: prop matrix variants: variant-4 1`] = `
+<div
+  data-in="true"
+  data-style="{"transformOrigin":"center"}"
+  data-testid="mui-grow"
+  data-timeout="1500"
+>
+  <div
+    data-sx="{"fontWeight":700}"
+    data-testid="mui-typography"
+    data-variant="h7"
+  >
+    E
+  </div>
+</div>
+`;
+
+exports[`CountdownDisplay — Snapshots snapshot: showMessage true (Grow animation): show-message 1`] = `
+<div
+  data-in="true"
+  data-style="{"transformOrigin":"center"}"
+  data-testid="mui-grow"
+  data-timeout="1500"
+>
+  <div
+    data-sx="{"fontWeight":700}"
+    data-testid="mui-typography"
+    data-variant="h7"
+  >
+    Game Over!
+  </div>
+</div>
+`;

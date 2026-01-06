@@ -1,5 +1,6 @@
 import dns from 'dns'
 
+import { visualizer } from 'rollup-plugin-visualizer'
 import { defineConfig } from 'vite'
 
 import redwood from '@redwoodjs/vite'
@@ -9,7 +10,16 @@ import redwood from '@redwoodjs/vite'
 dns.setDefaultResultOrder('verbatim')
 
 const viteConfig = {
-  plugins: [redwood()],
+  plugins: [
+    redwood(),
+    // Bundle size visualizer - generates stats.html
+    visualizer({
+      filename: './dist/stats.html',
+      open: false,
+      gzipSize: true,
+      brotliSize: true,
+    }),
+  ],
 }
 
 export default defineConfig(viteConfig)

@@ -1,0 +1,584 @@
+// Jest Snapshot v1, https://goo.gl/fbAQLP
+
+exports[`VotingResultDialog — Snapshots snapshot: closed dialog (open=false): closed-dialog 1`] = `null`;
+
+exports[`VotingResultDialog — Snapshots snapshot: crew member eliminated: crew-eliminated 1`] = `
+<div
+  data-close-on-backdrop="false"
+  data-described-by="voting-result-desc"
+  data-disable-escape="true"
+  data-labelled-by="voting-result-title"
+  data-open="true"
+  data-testid="dialog"
+>
+  <div
+    data-sx="{"minWidth":320,"maxWidth":400}"
+    data-testid="mui-box"
+  >
+    <div
+      data-align="center"
+      data-sx="{"mb":3,"fontWeight":600}"
+      data-testid="mui-typography"
+      data-variant="h2"
+      id="voting-result-title"
+    >
+      [t]votingResults
+    </div>
+    <ul
+      data-sx="{"mb":2}"
+      data-testid="mui-list"
+    >
+      <li
+        data-index="0"
+        data-is-last="false"
+        data-player-id="p2"
+        data-player-name="Bob"
+        data-testid="vote-list-item"
+        data-votes="4"
+      >
+        Bob: 4
+      </li>
+      <li
+        data-index="1"
+        data-is-last="true"
+        data-player-id="p1"
+        data-player-name="Alice"
+        data-testid="vote-list-item"
+        data-votes="2"
+      >
+        Alice: 2
+      </li>
+    </ul>
+    <div
+      data-testid="mui-box"
+    >
+      <div
+        data-countdown="3"
+        data-message="[t]crewMemberEliminated:{"name":"Bob"}"
+        data-show-message="false"
+        data-testid="countdown-display"
+      >
+        3
+      </div>
+    </div>
+    <div
+      data-sx="{"display":"flex","justifyContent":"center"}"
+      data-testid="mui-box"
+    >
+      <button
+        data-testid="button"
+        sx="[object Object]"
+      >
+        [t]continue
+      </button>
+    </div>
+  </div>
+</div>
+`;
+
+exports[`VotingResultDialog — Snapshots snapshot: error boundary fallback when child throws: error-boundary-fallback 1`] = `
+<div
+  data-close-on-backdrop="false"
+  data-described-by="voting-result-desc"
+  data-disable-escape="true"
+  data-labelled-by="voting-result-title"
+  data-open="true"
+  data-testid="dialog"
+>
+  <div
+    data-sx="{"minWidth":320,"maxWidth":400}"
+    data-testid="mui-box"
+  >
+    <div
+      data-align="center"
+      data-sx="{"mb":3,"fontWeight":600}"
+      data-testid="mui-typography"
+      data-variant="h2"
+      id="voting-result-title"
+    >
+      [t]votingResults
+    </div>
+    <ul
+      data-sx="{"mb":2}"
+      data-testid="mui-list"
+    />
+    <div
+      data-testid="mui-box"
+    >
+      <div
+        data-countdown="3"
+        data-message="[t]impostorEliminated:{"name":"Alice"}"
+        data-show-message="false"
+        data-testid="countdown-display"
+      >
+        3
+      </div>
+    </div>
+    <div
+      data-sx="{"display":"flex","justifyContent":"center"}"
+      data-testid="mui-box"
+    >
+      <button
+        data-testid="button"
+        sx="[object Object]"
+      >
+        [t]continue
+      </button>
+    </div>
+  </div>
+</div>
+`;
+
+exports[`VotingResultDialog — Snapshots snapshot: game over: game-over 1`] = `
+<div
+  data-close-on-backdrop="false"
+  data-described-by="voting-result-desc"
+  data-disable-escape="true"
+  data-labelled-by="voting-result-title"
+  data-open="true"
+  data-testid="dialog"
+>
+  <div
+    data-sx="{"minWidth":320,"maxWidth":400}"
+    data-testid="mui-box"
+  >
+    <div
+      data-align="center"
+      data-sx="{"mb":3,"fontWeight":600}"
+      data-testid="mui-typography"
+      data-variant="h2"
+      id="voting-result-title"
+    >
+      [t]votingResults
+    </div>
+    <ul
+      data-sx="{"mb":2}"
+      data-testid="mui-list"
+    >
+      <li
+        data-index="0"
+        data-is-last="true"
+        data-player-id="p1"
+        data-player-name="Alice"
+        data-testid="vote-list-item"
+        data-votes="5"
+      >
+        Alice: 5
+      </li>
+    </ul>
+    <div
+      data-testid="mui-box"
+    >
+      <div
+        data-countdown="3"
+        data-message="[t]impostorEliminated:{"name":"Alice"}"
+        data-show-message="false"
+        data-testid="countdown-display"
+      >
+        3
+      </div>
+    </div>
+    <div
+      data-sx="{"display":"flex","justifyContent":"center"}"
+      data-testid="mui-box"
+    >
+      <button
+        data-testid="button"
+        sx="[object Object]"
+      >
+        [t]backToHome
+      </button>
+    </div>
+  </div>
+</div>
+`;
+
+exports[`VotingResultDialog — Snapshots snapshot: happy path (impostor eliminated): impostor-eliminated 1`] = `
+<div
+  data-close-on-backdrop="false"
+  data-described-by="voting-result-desc"
+  data-disable-escape="true"
+  data-labelled-by="voting-result-title"
+  data-open="true"
+  data-testid="dialog"
+>
+  <div
+    data-sx="{"minWidth":320,"maxWidth":400}"
+    data-testid="mui-box"
+  >
+    <div
+      data-align="center"
+      data-sx="{"mb":3,"fontWeight":600}"
+      data-testid="mui-typography"
+      data-variant="h2"
+      id="voting-result-title"
+    >
+      [t]votingResults
+    </div>
+    <ul
+      data-sx="{"mb":2}"
+      data-testid="mui-list"
+    >
+      <li
+        data-index="0"
+        data-is-last="false"
+        data-player-id="p1"
+        data-player-name="Alice"
+        data-testid="vote-list-item"
+        data-votes="3"
+      >
+        Alice: 3
+      </li>
+      <li
+        data-index="1"
+        data-is-last="true"
+        data-player-id="p2"
+        data-player-name="Bob"
+        data-testid="vote-list-item"
+        data-votes="2"
+      >
+        Bob: 2
+      </li>
+    </ul>
+    <div
+      data-testid="mui-box"
+    >
+      <div
+        data-countdown="3"
+        data-message="[t]impostorEliminated:{"name":"Alice"}"
+        data-show-message="false"
+        data-testid="countdown-display"
+      >
+        3
+      </div>
+    </div>
+    <div
+      data-sx="{"display":"flex","justifyContent":"center"}"
+      data-testid="mui-box"
+    >
+      <button
+        data-testid="button"
+        sx="[object Object]"
+      >
+        [t]continue
+      </button>
+    </div>
+  </div>
+</div>
+`;
+
+exports[`VotingResultDialog — Snapshots snapshot: no elimination (tie): no-elimination-tie 1`] = `
+<div
+  data-close-on-backdrop="false"
+  data-described-by="voting-result-desc"
+  data-disable-escape="true"
+  data-labelled-by="voting-result-title"
+  data-open="true"
+  data-testid="dialog"
+>
+  <div
+    data-sx="{"minWidth":320,"maxWidth":400}"
+    data-testid="mui-box"
+  >
+    <div
+      data-align="center"
+      data-sx="{"mb":3,"fontWeight":600}"
+      data-testid="mui-typography"
+      data-variant="h2"
+      id="voting-result-title"
+    >
+      [t]votingResults
+    </div>
+    <ul
+      data-sx="{"mb":2}"
+      data-testid="mui-list"
+    >
+      <li
+        data-index="0"
+        data-is-last="false"
+        data-player-id="p1"
+        data-player-name="Alice"
+        data-testid="vote-list-item"
+        data-votes="2"
+      >
+        Alice: 2
+      </li>
+      <li
+        data-index="1"
+        data-is-last="true"
+        data-player-id="p2"
+        data-player-name="Bob"
+        data-testid="vote-list-item"
+        data-votes="2"
+      >
+        Bob: 2
+      </li>
+    </ul>
+    <div
+      data-sx="{"display":"flex","justifyContent":"center"}"
+      data-testid="mui-box"
+    >
+      <button
+        data-testid="button"
+        sx="[object Object]"
+      >
+        [t]continue
+      </button>
+    </div>
+  </div>
+</div>
+`;
+
+exports[`VotingResultDialog — Snapshots snapshot: prop matrix variants: variant-0 1`] = `
+<div
+  data-close-on-backdrop="false"
+  data-described-by="voting-result-desc"
+  data-disable-escape="true"
+  data-labelled-by="voting-result-title"
+  data-open="true"
+  data-testid="dialog"
+>
+  <div
+    data-sx="{"minWidth":320,"maxWidth":400}"
+    data-testid="mui-box"
+  >
+    <div
+      data-align="center"
+      data-sx="{"mb":3,"fontWeight":600}"
+      data-testid="mui-typography"
+      data-variant="h2"
+      id="voting-result-title"
+    >
+      [t]votingResults
+    </div>
+    <ul
+      data-sx="{"mb":2}"
+      data-testid="mui-list"
+    >
+      <li
+        data-index="0"
+        data-is-last="true"
+        data-player-id="p1"
+        data-player-name="A"
+        data-testid="vote-list-item"
+        data-votes="1"
+      >
+        A: 1
+      </li>
+    </ul>
+    <div
+      data-testid="mui-box"
+    >
+      <div
+        data-countdown="3"
+        data-message="[t]impostorEliminated:{"name":"A"}"
+        data-show-message="false"
+        data-testid="countdown-display"
+      >
+        3
+      </div>
+    </div>
+    <div
+      data-sx="{"display":"flex","justifyContent":"center"}"
+      data-testid="mui-box"
+    >
+      <button
+        data-testid="button"
+        sx="[object Object]"
+      >
+        [t]continue
+      </button>
+    </div>
+  </div>
+</div>
+`;
+
+exports[`VotingResultDialog — Snapshots snapshot: prop matrix variants: variant-1 1`] = `
+<div
+  data-close-on-backdrop="false"
+  data-described-by="voting-result-desc"
+  data-disable-escape="true"
+  data-labelled-by="voting-result-title"
+  data-open="true"
+  data-testid="dialog"
+>
+  <div
+    data-sx="{"minWidth":320,"maxWidth":400}"
+    data-testid="mui-box"
+  >
+    <div
+      data-align="center"
+      data-sx="{"mb":3,"fontWeight":600}"
+      data-testid="mui-typography"
+      data-variant="h2"
+      id="voting-result-title"
+    >
+      [t]votingResults
+    </div>
+    <ul
+      data-sx="{"mb":2}"
+      data-testid="mui-list"
+    >
+      <li
+        data-index="0"
+        data-is-last="true"
+        data-player-id="p2"
+        data-player-name="B"
+        data-testid="vote-list-item"
+        data-votes="2"
+      >
+        B: 2
+      </li>
+    </ul>
+    <div
+      data-testid="mui-box"
+    >
+      <div
+        data-countdown="3"
+        data-message="[t]crewMemberEliminated:{"name":"B"}"
+        data-show-message="false"
+        data-testid="countdown-display"
+      >
+        3
+      </div>
+    </div>
+    <div
+      data-sx="{"display":"flex","justifyContent":"center"}"
+      data-testid="mui-box"
+    >
+      <button
+        data-testid="button"
+        sx="[object Object]"
+      >
+        [t]continue
+      </button>
+    </div>
+  </div>
+</div>
+`;
+
+exports[`VotingResultDialog — Snapshots snapshot: prop matrix variants: variant-2 1`] = `
+<div
+  data-close-on-backdrop="false"
+  data-described-by="voting-result-desc"
+  data-disable-escape="true"
+  data-labelled-by="voting-result-title"
+  data-open="true"
+  data-testid="dialog"
+>
+  <div
+    data-sx="{"minWidth":320,"maxWidth":400}"
+    data-testid="mui-box"
+  >
+    <div
+      data-align="center"
+      data-sx="{"mb":3,"fontWeight":600}"
+      data-testid="mui-typography"
+      data-variant="h2"
+      id="voting-result-title"
+    >
+      [t]votingResults
+    </div>
+    <ul
+      data-sx="{"mb":2}"
+      data-testid="mui-list"
+    >
+      <li
+        data-index="0"
+        data-is-last="false"
+        data-player-id="p1"
+        data-player-name="C"
+        data-testid="vote-list-item"
+        data-votes="1"
+      >
+        C: 1
+      </li>
+      <li
+        data-index="1"
+        data-is-last="true"
+        data-player-id="p2"
+        data-player-name="D"
+        data-testid="vote-list-item"
+        data-votes="1"
+      >
+        D: 1
+      </li>
+    </ul>
+    <div
+      data-sx="{"display":"flex","justifyContent":"center"}"
+      data-testid="mui-box"
+    >
+      <button
+        data-testid="button"
+        sx="[object Object]"
+      >
+        [t]continue
+      </button>
+    </div>
+  </div>
+</div>
+`;
+
+exports[`VotingResultDialog — Snapshots snapshot: prop matrix variants: variant-3 1`] = `
+<div
+  data-close-on-backdrop="false"
+  data-described-by="voting-result-desc"
+  data-disable-escape="true"
+  data-labelled-by="voting-result-title"
+  data-open="true"
+  data-testid="dialog"
+>
+  <div
+    data-sx="{"minWidth":320,"maxWidth":400}"
+    data-testid="mui-box"
+  >
+    <div
+      data-align="center"
+      data-sx="{"mb":3,"fontWeight":600}"
+      data-testid="mui-typography"
+      data-variant="h2"
+      id="voting-result-title"
+    >
+      [t]votingResults
+    </div>
+    <ul
+      data-sx="{"mb":2}"
+      data-testid="mui-list"
+    >
+      <li
+        data-index="0"
+        data-is-last="true"
+        data-player-id="p3"
+        data-player-name="E"
+        data-testid="vote-list-item"
+        data-votes="3"
+      >
+        E: 3
+      </li>
+    </ul>
+    <div
+      data-testid="mui-box"
+    >
+      <div
+        data-countdown="3"
+        data-message="[t]impostorEliminated:{"name":"E"}"
+        data-show-message="false"
+        data-testid="countdown-display"
+      >
+        3
+      </div>
+    </div>
+    <div
+      data-sx="{"display":"flex","justifyContent":"center"}"
+      data-testid="mui-box"
+    >
+      <button
+        data-testid="button"
+        sx="[object Object]"
+      >
+        [t]backToHome
+      </button>
+    </div>
+  </div>
+</div>
+`;

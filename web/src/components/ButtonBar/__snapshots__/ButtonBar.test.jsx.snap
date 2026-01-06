@@ -1,0 +1,171 @@
+// Jest Snapshot v1, https://goo.gl/fbAQLP
+
+exports[`ButtonBar - @testing-library/react Snapshots snapshot: complex children structure: complex-children 1`] = `
+<div
+  data-sx="{"display":"flex","alignItems":"center","justifyContent":"space-between","minHeight":36,"gap":1}"
+  data-testid="mui-box"
+>
+  <div
+    data-sx="{"display":"flex","alignItems":"center","gap":1}"
+    data-testid="mui-box"
+  >
+    <div>
+      <button>
+        Button 1
+      </button>
+      <button>
+        Button 2
+      </button>
+    </div>
+  </div>
+  <div
+    data-sx="{"display":"flex","alignItems":"center","gap":1}"
+    data-testid="mui-box"
+  >
+    <div>
+      <span>
+        Text
+      </span>
+      <button>
+        Action
+      </button>
+    </div>
+  </div>
+</div>
+`;
+
+exports[`ButtonBar - @testing-library/react Snapshots snapshot: error boundary fallback when child throws: error-boundary-fallback 1`] = `
+<div
+  data-fallback="true"
+>
+  EB Fallback
+</div>
+`;
+
+exports[`ButtonBar - @testing-library/react Snapshots snapshot: happy path - both left and right content: happy-path-both-sides 1`] = `
+<div
+  data-sx="{"display":"flex","alignItems":"center","justifyContent":"space-between","minHeight":36,"gap":1}"
+  data-testid="mui-box"
+>
+  <div
+    data-sx="{"display":"flex","alignItems":"center","gap":1}"
+    data-testid="mui-box"
+  >
+    <button>
+      Left
+    </button>
+  </div>
+  <div
+    data-sx="{"display":"flex","alignItems":"center","gap":1}"
+    data-testid="mui-box"
+  >
+    <button>
+      Right
+    </button>
+  </div>
+</div>
+`;
+
+exports[`ButtonBar - @testing-library/react Snapshots snapshot: only right content (no left): right-only 1`] = `
+<div
+  data-sx="{"display":"flex","alignItems":"center","justifyContent":"flex-end","minHeight":36,"gap":1}"
+  data-testid="mui-box"
+>
+  <div
+    data-sx="{"display":"flex","alignItems":"center","gap":1}"
+    data-testid="mui-box"
+  >
+    <button>
+      Right Only
+    </button>
+  </div>
+</div>
+`;
+
+exports[`ButtonBar - @testing-library/react Snapshots snapshot: prop variants matrix: prop-variant-0 1`] = `
+<div
+  data-sx="{"display":"flex","alignItems":"center","justifyContent":"space-between","minHeight":36,"gap":1}"
+  data-testid="mui-box"
+>
+  <div
+    data-sx="{"display":"flex","alignItems":"center","gap":1}"
+    data-testid="mui-box"
+  >
+    <button>
+      L1
+    </button>
+  </div>
+  <div
+    data-sx="{"display":"flex","alignItems":"center","gap":1}"
+    data-testid="mui-box"
+  >
+    <button>
+      R1
+    </button>
+  </div>
+</div>
+`;
+
+exports[`ButtonBar - @testing-library/react Snapshots snapshot: prop variants matrix: prop-variant-1 1`] = `
+<div
+  data-sx="{"display":"flex","alignItems":"center","justifyContent":"flex-end","minHeight":36,"gap":1}"
+  data-testid="mui-box"
+>
+  <div
+    data-sx="{"display":"flex","alignItems":"center","gap":1}"
+    data-testid="mui-box"
+  >
+    <span>
+      Only Right
+    </span>
+  </div>
+</div>
+`;
+
+exports[`ButtonBar - @testing-library/react Snapshots snapshot: prop variants matrix: prop-variant-2 1`] = `
+<div
+  data-sx="{"display":"flex","alignItems":"center","justifyContent":"space-between","minHeight":36,"gap":2}"
+  data-testid="mui-box"
+>
+  <div
+    data-sx="{"display":"flex","alignItems":"center","gap":1}"
+    data-testid="mui-box"
+  >
+    <div>
+      Complex Left
+    </div>
+  </div>
+  <div
+    data-sx="{"display":"flex","alignItems":"center","gap":1}"
+    data-testid="mui-box"
+  >
+    <div>
+      Complex Right
+    </div>
+  </div>
+</div>
+`;
+
+exports[`ButtonBar - @testing-library/react Snapshots snapshot: with custom sx prop: custom-sx 1`] = `
+<div
+  data-sx="{"display":"flex","alignItems":"center","justifyContent":"space-between","minHeight":36,"gap":1,"padding":"20px","backgroundColor":"red"}"
+  data-testid="mui-box"
+>
+  <div
+    data-sx="{"display":"flex","alignItems":"center","gap":1}"
+    data-testid="mui-box"
+  >
+    <span>
+      Left
+    </span>
+  </div>
+  <div
+    data-sx="{"display":"flex","alignItems":"center","gap":1}"
+    data-testid="mui-box"
+  >
+    <span>
+      Right
+    </span>
+  </div>
+</div>
+`;

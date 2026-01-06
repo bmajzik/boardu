@@ -1,0 +1,327 @@
+// Jest Snapshot v1, https://goo.gl/fbAQLP
+
+exports[`GameSectionCard - @testing-library/react Snapshots snapshot: default props with no items -> placeholder slide: default-placeholder-slide 1`] = `
+<div
+  data-sx="{"position":"relative","height":"100%","touchAction":"pan-y","userSelect":"none","WebkitUserSelect":"none","cursor":"grab","outline":"none"}"
+  data-testid="mui-box"
+  tabindex="0"
+>
+  <div
+    data-sx="{"display":"flex","gap":"32px","willChange":"transform","transform":"translateX(0px)","transition":"transform 260ms ease","height":"100%"}"
+    data-testid="mui-box"
+  >
+    <div
+      data-sx="{"flex":"0 0 auto","width":"100%","display":"flex","alignItems":"center"}"
+      data-testid="mui-box"
+    >
+      <button
+        data-sx="{"flex":1,"display":"flex","alignItems":"center","maxHeight":"500px","cursor":"default","opacity":1,"pointerEvents":"auto"}"
+        data-testid="game-card"
+        role="button"
+        tabindex="0"
+      >
+        <div
+          data-sx="{"textAlign":"center"}"
+          data-testid="mui-typography"
+          data-variant="h2"
+        />
+      </button>
+    </div>
+  </div>
+</div>
+`;
+
+exports[`GameSectionCard - @testing-library/react Snapshots snapshot: error boundary fallback when wrapped component throws: error-boundary-fallback 1`] = `
+<div
+  data-fallback="true"
+>
+  EB Fallback
+</div>
+`;
+
+exports[`GameSectionCard - @testing-library/react Snapshots snapshot: multiple items: multiple-items 1`] = `
+<div
+  data-sx="{"position":"relative","height":"100%","touchAction":"pan-y","userSelect":"none","WebkitUserSelect":"none","cursor":"grab","outline":"none"}"
+  data-testid="mui-box"
+  tabindex="0"
+>
+  <div
+    data-sx="{"display":"flex","gap":"32px","willChange":"transform","transform":"translateX(0px)","transition":"transform 260ms ease","height":"100%"}"
+    data-testid="mui-box"
+  >
+    <div
+      data-sx="{"flex":"0 0 auto","width":"100%","display":"flex","alignItems":"center"}"
+      data-testid="mui-box"
+    >
+      <button
+        data-sx="{"flex":1,"display":"flex","alignItems":"center","maxHeight":"500px","cursor":"pointer","opacity":1,"pointerEvents":"auto"}"
+        data-testid="game-card"
+        role="button"
+        tabindex="0"
+      >
+        <div
+          data-sx="{"textAlign":"center"}"
+          data-testid="mui-typography"
+          data-variant="h2"
+        >
+          Game 1
+        </div>
+      </button>
+    </div>
+    <div
+      data-sx="{"flex":"0 0 auto","width":"100%","display":"flex","alignItems":"center"}"
+      data-testid="mui-box"
+    >
+      <button
+        data-sx="{"flex":1,"display":"flex","alignItems":"center","maxHeight":"500px","cursor":"pointer","opacity":1,"pointerEvents":"auto"}"
+        data-testid="game-card"
+        role="button"
+        tabindex="0"
+      >
+        <div
+          data-sx="{"textAlign":"center"}"
+          data-testid="mui-typography"
+          data-variant="h2"
+        >
+          Game 2
+        </div>
+      </button>
+    </div>
+  </div>
+</div>
+`;
+
+exports[`GameSectionCard - @testing-library/react Snapshots snapshot: overscroll indicator visible on end side (snapshot only): overscroll-end 1`] = `
+<div
+  data-sx="{"position":"relative","height":"100%","touchAction":"pan-y","userSelect":"none","WebkitUserSelect":"none","cursor":"grab","outline":"none"}"
+  data-testid="mui-box"
+  tabindex="0"
+>
+  <div
+    data-sx="{"display":"flex","gap":"32px","willChange":"transform","transform":"translateX(0px)","transition":"transform 260ms ease","height":"100%"}"
+    data-testid="mui-box"
+  >
+    <div
+      data-sx="{"flex":"0 0 auto","width":"100%","display":"flex","alignItems":"center"}"
+      data-testid="mui-box"
+    >
+      <button
+        data-sx="{"flex":1,"display":"flex","alignItems":"center","maxHeight":"500px","cursor":"pointer","opacity":1,"pointerEvents":"auto"}"
+        data-testid="game-card"
+        role="button"
+        tabindex="0"
+      >
+        <div
+          data-sx="{"textAlign":"center"}"
+          data-testid="mui-typography"
+          data-variant="h2"
+        >
+          Game 1
+        </div>
+      </button>
+    </div>
+  </div>
+  <div
+    aria-label="easterEgg"
+    component="span"
+    data-sx="{"position":"absolute","top":"50%","transform":"translateY(-50%)","right":0,"zIndex":10,"pointerEvents":"none","fontSize":40}"
+    data-testid="mui-box"
+    overscrollside="end"
+    role="img"
+  >
+    🙄
+  </div>
+</div>
+`;
+
+exports[`GameSectionCard - @testing-library/react Snapshots snapshot: overscroll indicator visible on start side (snapshot only): overscroll-start 1`] = `
+<div
+  data-sx="{"position":"relative","height":"100%","touchAction":"pan-y","userSelect":"none","WebkitUserSelect":"none","cursor":"grab","outline":"none"}"
+  data-testid="mui-box"
+  tabindex="0"
+>
+  <div
+    data-sx="{"display":"flex","gap":"32px","willChange":"transform","transform":"translateX(0px)","transition":"transform 260ms ease","height":"100%"}"
+    data-testid="mui-box"
+  >
+    <div
+      data-sx="{"flex":"0 0 auto","width":"100%","display":"flex","alignItems":"center"}"
+      data-testid="mui-box"
+    >
+      <button
+        data-sx="{"flex":1,"display":"flex","alignItems":"center","maxHeight":"500px","cursor":"pointer","opacity":1,"pointerEvents":"auto"}"
+        data-testid="game-card"
+        role="button"
+        tabindex="0"
+      >
+        <div
+          data-sx="{"textAlign":"center"}"
+          data-testid="mui-typography"
+          data-variant="h2"
+        >
+          Game 1
+        </div>
+      </button>
+    </div>
+  </div>
+  <div
+    aria-label="easterEgg"
+    component="span"
+    data-sx="{"position":"absolute","top":"50%","transform":"translateY(-50%)","left":0,"zIndex":10,"pointerEvents":"none","fontSize":40}"
+    data-testid="mui-box"
+    overscrollside="start"
+    role="img"
+  >
+    🙄
+  </div>
+</div>
+`;
+
+exports[`GameSectionCard - @testing-library/react Snapshots snapshot: prop variants matrix: prop-variant-0 1`] = `
+<div
+  data-sx="{"position":"relative","height":"100%","touchAction":"pan-y","userSelect":"none","WebkitUserSelect":"none","cursor":"grab","outline":"none"}"
+  data-testid="mui-box"
+  tabindex="0"
+>
+  <div
+    data-sx="{"display":"flex","gap":"32px","willChange":"transform","transform":"translateX(0px)","transition":"transform 260ms ease","height":"100%"}"
+    data-testid="mui-box"
+  >
+    <div
+      data-sx="{"flex":"0 0 auto","width":"100%","display":"flex","alignItems":"center"}"
+      data-testid="mui-box"
+    >
+      <button
+        data-sx="{"flex":1,"display":"flex","alignItems":"center","maxHeight":"500px","cursor":"default","opacity":1,"pointerEvents":"auto"}"
+        data-testid="game-card"
+        role="button"
+        tabindex="0"
+      >
+        <div
+          data-sx="{"textAlign":"center"}"
+          data-testid="mui-typography"
+          data-variant="h2"
+        />
+      </button>
+    </div>
+  </div>
+</div>
+`;
+
+exports[`GameSectionCard - @testing-library/react Snapshots snapshot: prop variants matrix: prop-variant-1 1`] = `
+<div
+  data-sx="{"position":"relative","height":"100%","touchAction":"pan-y","userSelect":"none","WebkitUserSelect":"none","cursor":"grab","outline":"none"}"
+  data-testid="mui-box"
+  tabindex="0"
+>
+  <div
+    data-sx="{"display":"flex","gap":"32px","willChange":"transform","transform":"translateX(0px)","transition":"transform 260ms ease","height":"100%"}"
+    data-testid="mui-box"
+  >
+    <div
+      data-sx="{"flex":"0 0 auto","width":"100%","display":"flex","alignItems":"center"}"
+      data-testid="mui-box"
+    >
+      <button
+        data-sx="{"flex":1,"display":"flex","alignItems":"center","maxHeight":"500px","cursor":"pointer","opacity":1,"pointerEvents":"auto"}"
+        data-testid="game-card"
+        role="button"
+        tabindex="0"
+      >
+        <div
+          data-sx="{"textAlign":"center"}"
+          data-testid="mui-typography"
+          data-variant="h2"
+        >
+          A1
+        </div>
+      </button>
+    </div>
+  </div>
+</div>
+`;
+
+exports[`GameSectionCard - @testing-library/react Snapshots snapshot: prop variants matrix: prop-variant-2 1`] = `
+<div
+  data-sx="{"position":"relative","height":"100%","touchAction":"pan-y","userSelect":"none","WebkitUserSelect":"none","cursor":"grab","outline":"none"}"
+  data-testid="mui-box"
+  tabindex="0"
+>
+  <div
+    data-sx="{"display":"flex","gap":"32px","willChange":"transform","transform":"translateX(0px)","transition":"transform 260ms ease","height":"100%"}"
+    data-testid="mui-box"
+  >
+    <div
+      data-sx="{"flex":"0 0 auto","width":"100%","display":"flex","alignItems":"center"}"
+      data-testid="mui-box"
+    >
+      <button
+        data-sx="{"flex":1,"display":"flex","alignItems":"center","maxHeight":"500px","cursor":"pointer","opacity":1,"pointerEvents":"auto"}"
+        data-testid="game-card"
+        role="button"
+        tabindex="0"
+      >
+        <div
+          data-sx="{"textAlign":"center"}"
+          data-testid="mui-typography"
+          data-variant="h2"
+        >
+          B1
+        </div>
+      </button>
+    </div>
+    <div
+      data-sx="{"flex":"0 0 auto","width":"100%","display":"flex","alignItems":"center"}"
+      data-testid="mui-box"
+    >
+      <button
+        data-sx="{"flex":1,"display":"flex","alignItems":"center","maxHeight":"500px","cursor":"pointer","opacity":1,"pointerEvents":"auto"}"
+        data-testid="game-card"
+        role="button"
+        tabindex="0"
+      >
+        <div
+          data-sx="{"textAlign":"center"}"
+          data-testid="mui-typography"
+          data-variant="h2"
+        >
+          B2
+        </div>
+      </button>
+    </div>
+  </div>
+</div>
+`;
+
+exports[`GameSectionCard - @testing-library/react Snapshots snapshot: single real item: single-item 1`] = `
+<div
+  data-sx="{"position":"relative","height":"100%","touchAction":"pan-y","userSelect":"none","WebkitUserSelect":"none","cursor":"grab","outline":"none"}"
+  data-testid="mui-box"
+  tabindex="0"
+>
+  <div
+    data-sx="{"display":"flex","gap":"32px","willChange":"transform","transform":"translateX(0px)","transition":"transform 260ms ease","height":"100%"}"
+    data-testid="mui-box"
+  >
+    <div
+      data-sx="{"flex":"0 0 auto","width":"100%","display":"flex","alignItems":"center"}"
+      data-testid="mui-box"
+    >
+      <button
+        data-sx="{"flex":1,"display":"flex","alignItems":"center","maxHeight":"500px","cursor":"pointer","opacity":1,"pointerEvents":"auto"}"
+        data-testid="game-card"
+        role="button"
+        tabindex="0"
+      >
+        <div
+          data-sx="{"textAlign":"center"}"
+          data-testid="mui-typography"
+          data-variant="h2"
+        >
+          Game 1
+        </div>
+      </button>
+    </div>
+  </div>
+</div>
+`;

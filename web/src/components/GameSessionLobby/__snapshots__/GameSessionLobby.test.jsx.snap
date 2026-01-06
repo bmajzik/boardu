@@ -1,0 +1,546 @@
+// Jest Snapshot v1, https://goo.gl/fbAQLP
+
+exports[`GameSessionLobby - @testing-library/react Snapshots snapshot: error boundary fallback when wrapped component throws: error-boundary-fallback 1`] = `
+<div
+  data-fallback="true"
+>
+  EB Fallback
+</div>
+`;
+
+exports[`GameSessionLobby - @testing-library/react Snapshots snapshot: host view, enough players, start enabled, default startLabel (t("startGame")): host-enough-players-default-label 1`] = `
+<div
+  data-sx="{"minHeight":"calc(var(--vh, 1vh) * 100)","display":"flex","flexDirection":"column","gap":2}"
+  data-testid="mui-box"
+>
+  <div
+    data-sx="{"display":"grid","placeItems":"center","textAlign":"center","gap":2}"
+    data-testid="mui-box"
+  >
+    <div
+      data-align="center"
+      data-sx="{"mb":4}"
+      data-testid="mui-typography"
+      data-variant="h1"
+    >
+      Lobby Title
+    </div>
+    <div
+      data-sx="{"p":2,"borderRadius":2,"bgcolor":"white","boxShadow":"0 6px 24px rgba(0,0,0,0.12)"}"
+      data-testid="mui-box"
+    >
+      <div
+        data-bgcolor="transparent"
+        data-level="H"
+        data-style="{"width":240,"height":240}"
+        data-testid="qr-code"
+        data-value="qr-value-123"
+      />
+    </div>
+  </div>
+  <div
+    data-sx="{"mt":2}"
+    data-testid="mui-box"
+  >
+    <div
+      data-sx="{"mt":1.5}"
+      data-testid="mui-typography"
+      data-variant="body1"
+    >
+      T:gameId
+       
+      <code>
+        SESSION123
+      </code>
+    </div>
+    <div
+      data-sx="{"mt":3}"
+      data-testid="mui-typography"
+      data-variant="h3"
+    >
+      T:numberOfPlayers
+       
+      5
+    </div>
+  </div>
+  <div
+    data-sx="{"mt":"auto"}"
+    data-testid="mui-box"
+  >
+    <div
+      data-disabled="false"
+      data-startlabel="T:startGame"
+      data-testid="game-bottom-section"
+    >
+      <button
+        data-testid="bottom-start"
+      >
+        T:startGame
+      </button>
+      <span
+        data-testid="bottom-info"
+      >
+        T:minPlayers
+      </span>
+    </div>
+  </div>
+</div>
+`;
+
+exports[`GameSessionLobby - @testing-library/react Snapshots snapshot: host with custom startButtonLabel and startingGame=true (disabled): host-custom-label-startingGame-true 1`] = `
+<div
+  data-sx="{"minHeight":"calc(var(--vh, 1vh) * 100)","display":"flex","flexDirection":"column","gap":2}"
+  data-testid="mui-box"
+>
+  <div
+    data-sx="{"display":"grid","placeItems":"center","textAlign":"center","gap":2}"
+    data-testid="mui-box"
+  >
+    <div
+      data-align="center"
+      data-sx="{"mb":4}"
+      data-testid="mui-typography"
+      data-variant="h1"
+    >
+      Custom Host
+    </div>
+    <div
+      data-sx="{"p":2,"borderRadius":2,"bgcolor":"white","boxShadow":"0 6px 24px rgba(0,0,0,0.12)"}"
+      data-testid="mui-box"
+    >
+      <div
+        data-bgcolor="transparent"
+        data-level="H"
+        data-style="{"width":240,"height":240}"
+        data-testid="qr-code"
+        data-value="qr-value-789"
+      />
+    </div>
+  </div>
+  <div
+    data-sx="{"mt":2}"
+    data-testid="mui-box"
+  >
+    <div
+      data-sx="{"mt":1.5}"
+      data-testid="mui-typography"
+      data-variant="body1"
+    >
+      T:gameId
+       
+      <code>
+        SESSION789
+      </code>
+    </div>
+    <div
+      data-sx="{"mt":3}"
+      data-testid="mui-typography"
+      data-variant="h3"
+    >
+      T:numberOfPlayers
+       
+      6
+    </div>
+  </div>
+  <div
+    data-sx="{"mt":"auto"}"
+    data-testid="mui-box"
+  >
+    <div
+      data-disabled="true"
+      data-startlabel="Custom Start"
+      data-testid="game-bottom-section"
+    >
+      <button
+        data-testid="bottom-start"
+      >
+        Custom Start
+      </button>
+      <span
+        data-testid="bottom-info"
+      >
+        T:minPlayers
+      </span>
+    </div>
+  </div>
+</div>
+`;
+
+exports[`GameSessionLobby - @testing-library/react Snapshots snapshot: host with insufficient players (<3) disables bottom section: host-insufficient-players-disabled 1`] = `
+<div
+  data-sx="{"minHeight":"calc(var(--vh, 1vh) * 100)","display":"flex","flexDirection":"column","gap":2}"
+  data-testid="mui-box"
+>
+  <div
+    data-sx="{"display":"grid","placeItems":"center","textAlign":"center","gap":2}"
+    data-testid="mui-box"
+  >
+    <div
+      data-align="center"
+      data-sx="{"mb":4}"
+      data-testid="mui-typography"
+      data-variant="h1"
+    >
+      Few Players
+    </div>
+    <div
+      data-sx="{"p":2,"borderRadius":2,"bgcolor":"white","boxShadow":"0 6px 24px rgba(0,0,0,0.12)"}"
+      data-testid="mui-box"
+    >
+      <div
+        data-bgcolor="transparent"
+        data-level="H"
+        data-style="{"width":240,"height":240}"
+        data-testid="qr-code"
+        data-value="qr-value-000"
+      />
+    </div>
+  </div>
+  <div
+    data-sx="{"mt":2}"
+    data-testid="mui-box"
+  >
+    <div
+      data-sx="{"mt":1.5}"
+      data-testid="mui-typography"
+      data-variant="body1"
+    >
+      T:gameId
+       
+      <code>
+        SESSION000
+      </code>
+    </div>
+    <div
+      data-sx="{"mt":3}"
+      data-testid="mui-typography"
+      data-variant="h3"
+    >
+      T:numberOfPlayers
+       
+      2
+    </div>
+  </div>
+  <div
+    data-sx="{"mt":"auto"}"
+    data-testid="mui-box"
+  >
+    <div
+      data-disabled="true"
+      data-startlabel="T:startGame"
+      data-testid="game-bottom-section"
+    >
+      <button
+        data-testid="bottom-start"
+      >
+        T:startGame
+      </button>
+      <span
+        data-testid="bottom-info"
+      >
+        T:minPlayers
+      </span>
+    </div>
+  </div>
+</div>
+`;
+
+exports[`GameSessionLobby - @testing-library/react Snapshots snapshot: non-host view (no GameBottomSection): non-host-view 1`] = `
+<div
+  data-sx="{"minHeight":"calc(var(--vh, 1vh) * 100)","display":"flex","flexDirection":"column","gap":2}"
+  data-testid="mui-box"
+>
+  <div
+    data-sx="{"display":"grid","placeItems":"center","textAlign":"center","gap":2}"
+    data-testid="mui-box"
+  >
+    <div
+      data-align="center"
+      data-sx="{"mb":4}"
+      data-testid="mui-typography"
+      data-variant="h1"
+    >
+      Non-host Lobby
+    </div>
+    <div
+      data-sx="{"p":2,"borderRadius":2,"bgcolor":"white","boxShadow":"0 6px 24px rgba(0,0,0,0.12)"}"
+      data-testid="mui-box"
+    >
+      <div
+        data-bgcolor="transparent"
+        data-level="H"
+        data-style="{"width":240,"height":240}"
+        data-testid="qr-code"
+        data-value="qr-value-456"
+      />
+    </div>
+  </div>
+  <div
+    data-sx="{"mt":2}"
+    data-testid="mui-box"
+  >
+    <div
+      data-sx="{"mt":1.5}"
+      data-testid="mui-typography"
+      data-variant="body1"
+    >
+      T:gameId
+       
+      <code>
+        SESSION456
+      </code>
+    </div>
+    <div
+      data-sx="{"mt":3}"
+      data-testid="mui-typography"
+      data-variant="h3"
+    >
+      T:numberOfPlayers
+       
+      5
+    </div>
+  </div>
+  <div
+    data-sx="{"mt":"auto","mb":"clamp(56px, 25vh, 160px)"}"
+    data-testid="mui-box"
+  >
+    <div
+      color="textSecondary"
+      data-align="center"
+      data-testid="mui-typography"
+      data-variant="body2"
+    >
+      T:waitForTheGameStart
+    </div>
+  </div>
+</div>
+`;
+
+exports[`GameSessionLobby - @testing-library/react Snapshots snapshot: prop variants matrix: prop-variant-0 1`] = `
+<div
+  data-sx="{"minHeight":"calc(var(--vh, 1vh) * 100)","display":"flex","flexDirection":"column","gap":2}"
+  data-testid="mui-box"
+>
+  <div
+    data-sx="{"display":"grid","placeItems":"center","textAlign":"center","gap":2}"
+    data-testid="mui-box"
+  >
+    <div
+      data-align="center"
+      data-sx="{"mb":4}"
+      data-testid="mui-typography"
+      data-variant="h1"
+    >
+      Lobby1
+    </div>
+    <div
+      data-sx="{"p":2,"borderRadius":2,"bgcolor":"white","boxShadow":"0 6px 24px rgba(0,0,0,0.12)"}"
+      data-testid="mui-box"
+    >
+      <div
+        data-bgcolor="transparent"
+        data-level="H"
+        data-style="{"width":240,"height":240}"
+        data-testid="qr-code"
+        data-value="p1"
+      />
+    </div>
+  </div>
+  <div
+    data-sx="{"mt":2}"
+    data-testid="mui-box"
+  >
+    <div
+      data-sx="{"mt":1.5}"
+      data-testid="mui-typography"
+      data-variant="body1"
+    >
+      T:gameId
+       
+      <code>
+        S1
+      </code>
+    </div>
+    <div
+      data-sx="{"mt":3}"
+      data-testid="mui-typography"
+      data-variant="h3"
+    >
+      T:numberOfPlayers
+       
+      1
+    </div>
+  </div>
+  <div
+    data-sx="{"mt":"auto"}"
+    data-testid="mui-box"
+  >
+    <div
+      data-disabled="true"
+      data-startlabel="T:startGame"
+      data-testid="game-bottom-section"
+    >
+      <button
+        data-testid="bottom-start"
+      >
+        T:startGame
+      </button>
+      <span
+        data-testid="bottom-info"
+      >
+        T:minPlayers
+      </span>
+    </div>
+  </div>
+</div>
+`;
+
+exports[`GameSessionLobby - @testing-library/react Snapshots snapshot: prop variants matrix: prop-variant-1 1`] = `
+<div
+  data-sx="{"minHeight":"calc(var(--vh, 1vh) * 100)","display":"flex","flexDirection":"column","gap":2}"
+  data-testid="mui-box"
+>
+  <div
+    data-sx="{"display":"grid","placeItems":"center","textAlign":"center","gap":2}"
+    data-testid="mui-box"
+  >
+    <div
+      data-align="center"
+      data-sx="{"mb":4}"
+      data-testid="mui-typography"
+      data-variant="h1"
+    >
+      Lobby2
+    </div>
+    <div
+      data-sx="{"p":2,"borderRadius":2,"bgcolor":"white","boxShadow":"0 6px 24px rgba(0,0,0,0.12)"}"
+      data-testid="mui-box"
+    >
+      <div
+        data-bgcolor="transparent"
+        data-level="H"
+        data-style="{"width":240,"height":240}"
+        data-testid="qr-code"
+        data-value="p2"
+      />
+    </div>
+  </div>
+  <div
+    data-sx="{"mt":2}"
+    data-testid="mui-box"
+  >
+    <div
+      data-sx="{"mt":1.5}"
+      data-testid="mui-typography"
+      data-variant="body1"
+    >
+      T:gameId
+       
+      <code>
+        S2
+      </code>
+    </div>
+    <div
+      data-sx="{"mt":3}"
+      data-testid="mui-typography"
+      data-variant="h3"
+    >
+      T:numberOfPlayers
+       
+      3
+    </div>
+  </div>
+  <div
+    data-sx="{"mt":"auto"}"
+    data-testid="mui-box"
+  >
+    <div
+      data-disabled="true"
+      data-startlabel="Launch"
+      data-testid="game-bottom-section"
+    >
+      <button
+        data-testid="bottom-start"
+      >
+        Launch
+      </button>
+      <span
+        data-testid="bottom-info"
+      >
+        T:minPlayers
+      </span>
+    </div>
+  </div>
+</div>
+`;
+
+exports[`GameSessionLobby - @testing-library/react Snapshots snapshot: prop variants matrix: prop-variant-2 1`] = `
+<div
+  data-sx="{"minHeight":"calc(var(--vh, 1vh) * 100)","display":"flex","flexDirection":"column","gap":2}"
+  data-testid="mui-box"
+>
+  <div
+    data-sx="{"display":"grid","placeItems":"center","textAlign":"center","gap":2}"
+    data-testid="mui-box"
+  >
+    <div
+      data-align="center"
+      data-sx="{"mb":4}"
+      data-testid="mui-typography"
+      data-variant="h1"
+    >
+      Lobby3
+    </div>
+    <div
+      data-sx="{"p":2,"borderRadius":2,"bgcolor":"white","boxShadow":"0 6px 24px rgba(0,0,0,0.12)"}"
+      data-testid="mui-box"
+    >
+      <div
+        data-bgcolor="transparent"
+        data-level="H"
+        data-style="{"width":240,"height":240}"
+        data-testid="qr-code"
+        data-value="p3"
+      />
+    </div>
+  </div>
+  <div
+    data-sx="{"mt":2}"
+    data-testid="mui-box"
+  >
+    <div
+      data-sx="{"mt":1.5}"
+      data-testid="mui-typography"
+      data-variant="body1"
+    >
+      T:gameId
+       
+      <code>
+        S3
+      </code>
+    </div>
+    <div
+      data-sx="{"mt":3}"
+      data-testid="mui-typography"
+      data-variant="h3"
+    >
+      T:numberOfPlayers
+       
+      4
+    </div>
+  </div>
+  <div
+    data-sx="{"mt":"auto","mb":"clamp(56px, 25vh, 160px)"}"
+    data-testid="mui-box"
+  >
+    <div
+      color="textSecondary"
+      data-align="center"
+      data-testid="mui-typography"
+      data-variant="body2"
+    >
+      T:waitForTheGameStart
+    </div>
+  </div>
+</div>
+`;

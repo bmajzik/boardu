@@ -1,0 +1,280 @@
+// Jest Snapshot v1, https://goo.gl/fbAQLP
+
+exports[`VoteListItem — Snapshots snapshot: error boundary fallback when child throws: error-boundary-fallback 1`] = `
+<li
+  data-testid="mui-list-item"
+>
+  <div
+    data-testid="mui-list-item-text"
+  >
+    <div
+      data-sx="{"display":"flex","justifyContent":"space-between","alignItems":"center","wordBreak":"break-word"}"
+      data-testid="mui-box"
+    >
+      <div
+        data-testid="mui-typography"
+        data-variant="body1"
+      >
+        Alice
+      </div>
+      <span
+        data-color="primary"
+        data-label="3"
+        data-size="small"
+        data-sx="{"ml":2}"
+        data-testid="mui-chip"
+      >
+        3
+      </span>
+    </div>
+  </div>
+</li>
+`;
+
+exports[`VoteListItem — Snapshots snapshot: happy path (not last item): happy-not-last 1`] = `
+<li
+  data-testid="mui-list-item"
+>
+  <div
+    data-testid="mui-list-item-text"
+  >
+    <div
+      data-sx="{"display":"flex","justifyContent":"space-between","alignItems":"center","wordBreak":"break-word"}"
+      data-testid="mui-box"
+    >
+      <div
+        data-testid="mui-typography"
+        data-variant="body1"
+      >
+        Alice
+      </div>
+      <span
+        data-color="primary"
+        data-label="3"
+        data-size="small"
+        data-sx="{"ml":2}"
+        data-testid="mui-chip"
+      >
+        3
+      </span>
+    </div>
+  </div>
+</li>
+`;
+
+exports[`VoteListItem — Snapshots snapshot: large vote count: large-vote-count 1`] = `
+<li
+  data-testid="mui-list-item"
+>
+  <div
+    data-testid="mui-list-item-text"
+  >
+    <div
+      data-sx="{"display":"flex","justifyContent":"space-between","alignItems":"center","wordBreak":"break-word"}"
+      data-testid="mui-box"
+    >
+      <div
+        data-testid="mui-typography"
+        data-variant="body1"
+      >
+        Dave
+      </div>
+      <span
+        data-color="primary"
+        data-label="99"
+        data-size="small"
+        data-sx="{"ml":2}"
+        data-testid="mui-chip"
+      >
+        99
+      </span>
+    </div>
+  </div>
+</li>
+`;
+
+exports[`VoteListItem — Snapshots snapshot: last item (no divider): last-item 1`] = `
+<li
+  data-testid="mui-list-item"
+>
+  <div
+    data-testid="mui-list-item-text"
+  >
+    <div
+      data-sx="{"display":"flex","justifyContent":"space-between","alignItems":"center","wordBreak":"break-word"}"
+      data-testid="mui-box"
+    >
+      <div
+        data-testid="mui-typography"
+        data-variant="body1"
+      >
+        Bob
+      </div>
+      <span
+        data-color="primary"
+        data-label="5"
+        data-size="small"
+        data-sx="{"ml":2}"
+        data-testid="mui-chip"
+      >
+        5
+      </span>
+    </div>
+  </div>
+</li>
+`;
+
+exports[`VoteListItem — Snapshots snapshot: prop matrix variants: variant-0 1`] = `
+<li
+  data-testid="mui-list-item"
+>
+  <div
+    data-testid="mui-list-item-text"
+  >
+    <div
+      data-sx="{"display":"flex","justifyContent":"space-between","alignItems":"center","wordBreak":"break-word"}"
+      data-testid="mui-box"
+    >
+      <div
+        data-testid="mui-typography"
+        data-variant="body1"
+      >
+        A
+      </div>
+      <span
+        data-color="primary"
+        data-label="1"
+        data-size="small"
+        data-sx="{"ml":2}"
+        data-testid="mui-chip"
+      >
+        1
+      </span>
+    </div>
+  </div>
+</li>
+`;
+
+exports[`VoteListItem — Snapshots snapshot: prop matrix variants: variant-1 1`] = `
+<li
+  data-testid="mui-list-item"
+>
+  <div
+    data-testid="mui-list-item-text"
+  >
+    <div
+      data-sx="{"display":"flex","justifyContent":"space-between","alignItems":"center","wordBreak":"break-word"}"
+      data-testid="mui-box"
+    >
+      <div
+        data-testid="mui-typography"
+        data-variant="body1"
+      >
+        B
+      </div>
+      <span
+        data-color="primary"
+        data-label="2"
+        data-size="small"
+        data-sx="{"ml":2}"
+        data-testid="mui-chip"
+      >
+        2
+      </span>
+    </div>
+  </div>
+</li>
+`;
+
+exports[`VoteListItem — Snapshots snapshot: prop matrix variants: variant-2 1`] = `
+<li
+  data-testid="mui-list-item"
+>
+  <div
+    data-testid="mui-list-item-text"
+  >
+    <div
+      data-sx="{"display":"flex","justifyContent":"space-between","alignItems":"center","wordBreak":"break-word"}"
+      data-testid="mui-box"
+    >
+      <div
+        data-testid="mui-typography"
+        data-variant="body1"
+      >
+        Very Long Name
+      </div>
+      <span
+        data-color="primary"
+        data-label="10"
+        data-size="small"
+        data-sx="{"ml":2}"
+        data-testid="mui-chip"
+      >
+        10
+      </span>
+    </div>
+  </div>
+</li>
+`;
+
+exports[`VoteListItem — Snapshots snapshot: prop matrix variants: variant-3 1`] = `
+<li
+  data-testid="mui-list-item"
+>
+  <div
+    data-testid="mui-list-item-text"
+  >
+    <div
+      data-sx="{"display":"flex","justifyContent":"space-between","alignItems":"center","wordBreak":"break-word"}"
+      data-testid="mui-box"
+    >
+      <div
+        data-testid="mui-typography"
+        data-variant="body1"
+      >
+        X
+      </div>
+      <span
+        data-color="primary"
+        data-label="0"
+        data-size="small"
+        data-sx="{"ml":2}"
+        data-testid="mui-chip"
+      >
+        0
+      </span>
+    </div>
+  </div>
+</li>
+`;
+
+exports[`VoteListItem — Snapshots snapshot: zero votes: zero-votes 1`] = `
+<li
+  data-testid="mui-list-item"
+>
+  <div
+    data-testid="mui-list-item-text"
+  >
+    <div
+      data-sx="{"display":"flex","justifyContent":"space-between","alignItems":"center","wordBreak":"break-word"}"
+      data-testid="mui-box"
+    >
+      <div
+        data-testid="mui-typography"
+        data-variant="body1"
+      >
+        Charlie
+      </div>
+      <span
+        data-color="primary"
+        data-label="0"
+        data-size="small"
+        data-sx="{"ml":2}"
+        data-testid="mui-chip"
+      >
+        0
+      </span>
+    </div>
+  </div>
+</li>
+`;

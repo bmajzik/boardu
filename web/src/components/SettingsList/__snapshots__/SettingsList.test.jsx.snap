@@ -1,0 +1,139 @@
+// Jest Snapshot v1, https://goo.gl/fbAQLP
+
+exports[`SettingsList - @testing-library/react Snapshots snapshot: error boundary fallback when wrapped component throws: error-boundary-fallback 1`] = `
+<div
+  data-fallback="true"
+>
+  EB Fallback
+</div>
+`;
+
+exports[`SettingsList - @testing-library/react Snapshots snapshot: prop variants matrix: prop-variant-0 1`] = `
+<ul
+  data-sx="{"width":"100%","bgcolor":"transparent","p":0,"& .MuiListItem-root":{"px":0}}"
+  data-testid="mui-list"
+>
+  <li
+    data-label="EN:settingsLanguage"
+    data-testid="settings-list-item"
+  >
+    EN:settingsLanguage
+  </li>
+  <li
+    data-label="EN:settingsTheme"
+    data-testid="settings-list-item"
+  >
+    EN:settingsTheme
+  </li>
+  <li
+    data-label="EN:settingsContact"
+    data-testid="settings-list-item"
+  >
+    EN:settingsContact
+  </li>
+</ul>
+`;
+
+exports[`SettingsList - @testing-library/react Snapshots snapshot: prop variants matrix: prop-variant-1 1`] = `
+<ul
+  data-sx="{"width":"100%","bgcolor":"transparent","p":0,"& .MuiListItem-root":{"px":0}}"
+  data-testid="mui-list"
+>
+  <li
+    data-label="HU:settingsLanguage"
+    data-testid="settings-list-item"
+  >
+    HU:settingsLanguage
+  </li>
+  <li
+    data-label="HU:settingsTheme"
+    data-testid="settings-list-item"
+  >
+    HU:settingsTheme
+  </li>
+  <li
+    data-label="HU:settingsContact"
+    data-testid="settings-list-item"
+  >
+    HU:settingsContact
+  </li>
+</ul>
+`;
+
+exports[`SettingsList - @testing-library/react Snapshots snapshot: prop variants matrix: prop-variant-2 1`] = `
+<ul
+  data-sx="{"width":"100%","bgcolor":"transparent","p":0,"& .MuiListItem-root":{"px":0}}"
+  data-testid="mui-list"
+>
+  <li
+    data-label="SETTINGSLANGUAGE"
+    data-testid="settings-list-item"
+  >
+    SETTINGSLANGUAGE
+  </li>
+  <li
+    data-label="SETTINGSTHEME"
+    data-testid="settings-list-item"
+  >
+    SETTINGSTHEME
+  </li>
+  <li
+    data-label="SETTINGSCONTACT"
+    data-testid="settings-list-item"
+  >
+    SETTINGSCONTACT
+  </li>
+</ul>
+`;
+
+exports[`SettingsList - @testing-library/react Snapshots snapshot: standard render with t function and callbacks: standard-render 1`] = `
+<ul
+  data-sx="{"width":"100%","bgcolor":"transparent","p":0,"& .MuiListItem-root":{"px":0}}"
+  data-testid="mui-list"
+>
+  <li
+    data-label="T:settingsLanguage"
+    data-testid="settings-list-item"
+  >
+    T:settingsLanguage
+  </li>
+  <li
+    data-label="T:settingsTheme"
+    data-testid="settings-list-item"
+  >
+    T:settingsTheme
+  </li>
+  <li
+    data-label="T:settingsContact"
+    data-testid="settings-list-item"
+  >
+    T:settingsContact
+  </li>
+</ul>
+`;
+
+exports[`SettingsList - @testing-library/react Snapshots snapshot: with different translation outputs: different-translations 1`] = `
+<ul
+  data-sx="{"width":"100%","bgcolor":"transparent","p":0,"& .MuiListItem-root":{"px":0}}"
+  data-testid="mui-list"
+>
+  <li
+    data-label="Nyelv"
+    data-testid="settings-list-item"
+  >
+    Nyelv
+  </li>
+  <li
+    data-label="Téma"
+    data-testid="settings-list-item"
+  >
+    Téma
+  </li>
+  <li
+    data-label="settingsContact"
+    data-testid="settings-list-item"
+  >
+    settingsContact
+  </li>
+</ul>
+`;

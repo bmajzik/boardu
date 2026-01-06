@@ -1,0 +1,242 @@
+// Jest Snapshot v1, https://goo.gl/fbAQLP
+
+exports[`SettingsLanguageSelector - @testing-library/react Snapshots snapshot: default state with supported languages from i18n: default-languages 1`] = `
+<div
+  data-sx="{"alignItems":"center"}"
+  data-testid="mui-listitem"
+>
+  <div
+    data-testid="mui-listitemtext"
+  >
+    <div
+      data-testid="mui-typography"
+      data-variant="h7"
+    >
+      t:settingsLanguage
+    </div>
+  </div>
+  <div
+    data-testid="mui-box"
+  >
+    <select
+      data-size="small"
+      data-sx="{"width":"150px","bgcolor":"background.default","& .MuiSelect-select":{"py":0.75}}"
+      data-testid="mui-select"
+    >
+      <option
+        data-testid="mui-menuitem"
+        value="hu"
+      >
+        L:hu:HU
+      </option>
+      <option
+        data-testid="mui-menuitem"
+        value="en"
+      >
+        L:en:EN
+      </option>
+      <option
+        data-testid="mui-menuitem"
+        value="de"
+      >
+        L:de:DE
+      </option>
+    </select>
+  </div>
+</div>
+`;
+
+exports[`SettingsLanguageSelector - @testing-library/react Snapshots snapshot: error boundary fallback when wrapped component throws: error-boundary-fallback 1`] = `
+<div
+  data-fallback="true"
+>
+  EB Fallback
+</div>
+`;
+
+exports[`SettingsLanguageSelector - @testing-library/react Snapshots snapshot: no supportedLngs defined (fallback empty list): no-supported-languages 1`] = `
+<div
+  data-sx="{"alignItems":"center"}"
+  data-testid="mui-listitem"
+>
+  <div
+    data-testid="mui-listitemtext"
+  >
+    <div
+      data-testid="mui-typography"
+      data-variant="h7"
+    >
+      t:settingsLanguage
+    </div>
+  </div>
+  <div
+    data-testid="mui-box"
+  >
+    <select
+      data-size="small"
+      data-sx="{"width":"150px","bgcolor":"background.default","& .MuiSelect-select":{"py":0.75}}"
+      data-testid="mui-select"
+    />
+  </div>
+</div>
+`;
+
+exports[`SettingsLanguageSelector - @testing-library/react Snapshots snapshot: only one supported language: single-language 1`] = `
+<div
+  data-sx="{"alignItems":"center"}"
+  data-testid="mui-listitem"
+>
+  <div
+    data-testid="mui-listitemtext"
+  >
+    <div
+      data-testid="mui-typography"
+      data-variant="h7"
+    >
+      t:settingsLanguage
+    </div>
+  </div>
+  <div
+    data-testid="mui-box"
+  >
+    <select
+      data-size="small"
+      data-sx="{"width":"150px","bgcolor":"background.default","& .MuiSelect-select":{"py":0.75}}"
+      data-testid="mui-select"
+    >
+      <option
+        data-testid="mui-menuitem"
+        value="hu"
+      >
+        L:hu:HU
+      </option>
+    </select>
+  </div>
+</div>
+`;
+
+exports[`SettingsLanguageSelector - @testing-library/react Snapshots snapshot: prop variants matrix via different i18n states: prop-variant-0 1`] = `
+<div
+  data-sx="{"alignItems":"center"}"
+  data-testid="mui-listitem"
+>
+  <div
+    data-testid="mui-listitemtext"
+  >
+    <div
+      data-testid="mui-typography"
+      data-variant="h7"
+    >
+      t:settingsLanguage
+    </div>
+  </div>
+  <div
+    data-testid="mui-box"
+  >
+    <select
+      data-size="small"
+      data-sx="{"width":"150px","bgcolor":"background.default","& .MuiSelect-select":{"py":0.75}}"
+      data-testid="mui-select"
+    >
+      <option
+        data-testid="mui-menuitem"
+        value="hu"
+      >
+        L:hu:HU
+      </option>
+      <option
+        data-testid="mui-menuitem"
+        value="en"
+      >
+        L:en:EN
+      </option>
+    </select>
+  </div>
+</div>
+`;
+
+exports[`SettingsLanguageSelector - @testing-library/react Snapshots snapshot: prop variants matrix via different i18n states: prop-variant-1 1`] = `
+<div
+  data-sx="{"alignItems":"center"}"
+  data-testid="mui-listitem"
+>
+  <div
+    data-testid="mui-listitemtext"
+  >
+    <div
+      data-testid="mui-typography"
+      data-variant="h7"
+    >
+      t:settingsLanguage
+    </div>
+  </div>
+  <div
+    data-testid="mui-box"
+  >
+    <select
+      data-size="small"
+      data-sx="{"width":"150px","bgcolor":"background.default","& .MuiSelect-select":{"py":0.75}}"
+      data-testid="mui-select"
+    >
+      <option
+        data-testid="mui-menuitem"
+        value="en"
+      >
+        L:en:EN
+      </option>
+      <option
+        data-testid="mui-menuitem"
+        value="de"
+      >
+        L:de:DE
+      </option>
+    </select>
+  </div>
+</div>
+`;
+
+exports[`SettingsLanguageSelector - @testing-library/react Snapshots snapshot: prop variants matrix via different i18n states: prop-variant-2 1`] = `
+<div
+  data-sx="{"alignItems":"center"}"
+  data-testid="mui-listitem"
+>
+  <div
+    data-testid="mui-listitemtext"
+  >
+    <div
+      data-testid="mui-typography"
+      data-variant="h7"
+    >
+      t:settingsLanguage
+    </div>
+  </div>
+  <div
+    data-testid="mui-box"
+  >
+    <select
+      data-size="small"
+      data-sx="{"width":"150px","bgcolor":"background.default","& .MuiSelect-select":{"py":0.75}}"
+      data-testid="mui-select"
+    >
+      <option
+        data-testid="mui-menuitem"
+        value="hu"
+      >
+        L:hu:HU
+      </option>
+      <option
+        data-testid="mui-menuitem"
+        value="en"
+      >
+        L:en:EN
+      </option>
+      <option
+        data-testid="mui-menuitem"
+        value="de"
+      >
+        L:de:DE
+      </option>
+    </select>
+  </div>
+</div>
+`;

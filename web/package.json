@@ -11,11 +11,27 @@
     ]
   },
   "dependencies": {
+    "@capacitor/android": "^7.4.4",
+    "@capacitor/cli": "^7.4.4",
+    "@capacitor/core": "^7.4.4",
+    "@capacitor/ios": "^7.4.4",
+    "@capacitor/preferences": "^7.0.2",
+    "@emotion/react": "^11.14.0",
+    "@emotion/styled": "^11.14.1",
+    "@fontsource/fredoka": "^5.2.10",
+    "@mui/icons-material": "^7.3.2",
+    "@mui/material": "^7.3.2",
     "@redwoodjs/forms": "8.9.0",
     "@redwoodjs/router": "8.9.0",
     "@redwoodjs/web": "8.9.0",
+    "i18next": "^25.5.2",
+    "i18next-browser-languagedetector": "^8.2.0",
+    "nanoid": "^5.1.6",
     "react": "18.3.1",
-    "react-dom": "18.3.1"
+    "react-dom": "18.3.1",
+    "react-i18next": "^15.7.3",
+    "react-qr-code": "^2.0.18",
+    "uuid": "^13.0.0"
   },
   "devDependencies": {
     "@redwoodjs/vite": "8.9.0",

@@ -1,0 +1,70 @@
+// Jest Snapshot v1, https://goo.gl/fbAQLP
+
+exports[`JoinGameDialog - @testing-library/react Snapshots snapshot: open=false -> dialog not rendered: dialog-closed 1`] = `null`;
+
+exports[`JoinGameDialog - @testing-library/react Snapshots snapshot: open=true -> basic view: dialog-open-initial 1`] = `
+<div
+  aria-describedby="join-dialog-desc"
+  aria-labelledby="join-dialog-title"
+  data-testid="mui-modal"
+>
+  <div
+    data-testid="mui-box"
+    role="dialog"
+    sx="[object Object]"
+    tabindex="-1"
+  >
+    <div
+      data-testid="mui-box"
+    >
+      <p
+        align="center"
+        data-testid="mui-typography"
+        id="join-dialog-title"
+        sx="[object Object]"
+        variant="h4"
+      >
+        T:joinGame
+      </p>
+      <p
+        align="center"
+        data-testid="mui-typography"
+        id="join-dialog-desc"
+        sx="[object Object]"
+        variant="body1"
+      >
+        T:enterGameCodeDesc
+      </p>
+      <form>
+        <input
+          data-error="false"
+          data-testid="game-code-input"
+          helpertext=""
+          maxlength="6"
+          placeholder="A1B2C3"
+          style="text-align: center; font-size: 24px; letter-spacing: 4px;"
+          value=""
+        />
+        <div
+          data-testid="mui-box"
+          sx="[object Object]"
+        >
+          <button
+            data-testid="ui-button"
+            data-variant="default"
+            disabled=""
+          >
+            T:join
+          </button>
+          <button
+            data-testid="ui-button"
+            data-variant="text"
+          >
+            T:cancel
+          </button>
+        </div>
+      </form>
+    </div>
+  </div>
+</div>
+`;

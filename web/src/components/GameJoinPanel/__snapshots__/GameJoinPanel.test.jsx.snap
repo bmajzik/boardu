@@ -1,0 +1,421 @@
+// Jest Snapshot v1, https://goo.gl/fbAQLP
+
+exports[`GameJoinPanel - @testing-library/react Snapshots snapshot: empty name → bottom section disabled due to !name.trim(): empty-name-bottom-disabled 1`] = `
+<div
+  data-sx="{"minHeight":"calc(var(--vh, 1vh) * 100)","display":"flex","flexDirection":"column","gap":2}"
+  data-testid="mui-box"
+>
+  <div
+    data-testid="mui-box"
+  >
+    <div
+      data-align="center"
+      data-sx="{"mb":4}"
+      data-testid="mui-typography"
+      data-variant="h1"
+    >
+      Join Game
+    </div>
+    <div
+      data-sx="{"mb":4}"
+      data-testid="mui-typography"
+      data-variant="h4"
+    >
+      T:inGameNameQuestion
+    </div>
+    <form>
+      <input
+        data-disabled="false"
+        data-error="false"
+        data-fullwidth="true"
+        data-label="T:inGameName"
+        data-testid="mui-textfield"
+        helpertext=""
+        value="   "
+      />
+    </form>
+  </div>
+  <div
+    data-sx="{"mt":"auto"}"
+    data-testid="mui-box"
+  >
+    <div
+      data-disabled="true"
+      data-testid="game-bottom-section"
+    >
+      <button
+        data-testid="bottom-start"
+        disabled=""
+      >
+        T:startGame
+      </button>
+      <span
+        data-testid="bottom-info"
+      >
+        T:qrCodeInfo
+      </span>
+    </div>
+  </div>
+</div>
+`;
+
+exports[`GameJoinPanel - @testing-library/react Snapshots snapshot: error boundary fallback when wrapped component throws: error-boundary-fallback 1`] = `
+<div
+  data-fallback="true"
+>
+  EB Fallback
+</div>
+`;
+
+exports[`GameJoinPanel - @testing-library/react Snapshots snapshot: happy path - no joining, no error: happy-path-no-error 1`] = `
+<div
+  data-sx="{"minHeight":"calc(var(--vh, 1vh) * 100)","display":"flex","flexDirection":"column","gap":2}"
+  data-testid="mui-box"
+>
+  <div
+    data-testid="mui-box"
+  >
+    <div
+      data-align="center"
+      data-sx="{"mb":4}"
+      data-testid="mui-typography"
+      data-variant="h1"
+    >
+      Join Game
+    </div>
+    <div
+      data-sx="{"mb":4}"
+      data-testid="mui-typography"
+      data-variant="h4"
+    >
+      T:inGameNameQuestion
+    </div>
+    <form>
+      <input
+        data-disabled="false"
+        data-error="false"
+        data-fullwidth="true"
+        data-label="T:inGameName"
+        data-testid="mui-textfield"
+        helpertext=""
+        value="Alice"
+      />
+    </form>
+  </div>
+  <div
+    data-sx="{"mt":"auto"}"
+    data-testid="mui-box"
+  >
+    <div
+      data-disabled="false"
+      data-testid="game-bottom-section"
+    >
+      <button
+        data-testid="bottom-start"
+      >
+        T:startGame
+      </button>
+      <span
+        data-testid="bottom-info"
+      >
+        T:qrCodeInfo
+      </span>
+    </div>
+  </div>
+</div>
+`;
+
+exports[`GameJoinPanel - @testing-library/react Snapshots snapshot: joining=true disables input and bottom section: joining-true 1`] = `
+<div
+  data-sx="{"minHeight":"calc(var(--vh, 1vh) * 100)","display":"flex","flexDirection":"column","gap":2}"
+  data-testid="mui-box"
+>
+  <div
+    data-testid="mui-box"
+  >
+    <div
+      data-align="center"
+      data-sx="{"mb":4}"
+      data-testid="mui-typography"
+      data-variant="h1"
+    >
+      Join Game
+    </div>
+    <div
+      data-sx="{"mb":4}"
+      data-testid="mui-typography"
+      data-variant="h4"
+    >
+      T:inGameNameQuestion
+    </div>
+    <form>
+      <input
+        data-disabled="true"
+        data-error="false"
+        data-fullwidth="true"
+        data-label="T:inGameName"
+        data-testid="mui-textfield"
+        disabled=""
+        helpertext=""
+        value="Bob"
+      />
+    </form>
+  </div>
+  <div
+    data-sx="{"mt":"auto"}"
+    data-testid="mui-box"
+  >
+    <div
+      data-disabled="true"
+      data-testid="game-bottom-section"
+    >
+      <button
+        data-testid="bottom-start"
+        disabled=""
+      >
+        T:startGame
+      </button>
+      <span
+        data-testid="bottom-info"
+      >
+        T:qrCodeInfo
+      </span>
+    </div>
+  </div>
+</div>
+`;
+
+exports[`GameJoinPanel - @testing-library/react Snapshots snapshot: prop variants matrix: prop-variant-0 1`] = `
+<div
+  data-sx="{"minHeight":"calc(var(--vh, 1vh) * 100)","display":"flex","flexDirection":"column","gap":2}"
+  data-testid="mui-box"
+>
+  <div
+    data-testid="mui-box"
+  >
+    <div
+      data-align="center"
+      data-sx="{"mb":4}"
+      data-testid="mui-typography"
+      data-variant="h1"
+    >
+      T1
+    </div>
+    <div
+      data-sx="{"mb":4}"
+      data-testid="mui-typography"
+      data-variant="h4"
+    >
+      T:inGameNameQuestion
+    </div>
+    <form>
+      <input
+        data-disabled="false"
+        data-error="false"
+        data-fullwidth="true"
+        data-label="T:inGameName"
+        data-testid="mui-textfield"
+        helpertext=""
+        value=""
+      />
+    </form>
+  </div>
+  <div
+    data-sx="{"mt":"auto"}"
+    data-testid="mui-box"
+  >
+    <div
+      data-disabled="true"
+      data-testid="game-bottom-section"
+    >
+      <button
+        data-testid="bottom-start"
+        disabled=""
+      >
+        T:startGame
+      </button>
+      <span
+        data-testid="bottom-info"
+      >
+        T:qrCodeInfo
+      </span>
+    </div>
+  </div>
+</div>
+`;
+
+exports[`GameJoinPanel - @testing-library/react Snapshots snapshot: prop variants matrix: prop-variant-1 1`] = `
+<div
+  data-sx="{"minHeight":"calc(var(--vh, 1vh) * 100)","display":"flex","flexDirection":"column","gap":2}"
+  data-testid="mui-box"
+>
+  <div
+    data-testid="mui-box"
+  >
+    <div
+      data-align="center"
+      data-sx="{"mb":4}"
+      data-testid="mui-typography"
+      data-variant="h1"
+    >
+      T2
+    </div>
+    <div
+      data-sx="{"mb":4}"
+      data-testid="mui-typography"
+      data-variant="h4"
+    >
+      T:inGameNameQuestion
+    </div>
+    <form>
+      <input
+        data-disabled="true"
+        data-error="true"
+        data-fullwidth="true"
+        data-label="T:inGameName"
+        data-testid="mui-textfield"
+        disabled=""
+        helpertext="Error!"
+        value="User"
+      />
+    </form>
+  </div>
+  <div
+    data-sx="{"mt":"auto"}"
+    data-testid="mui-box"
+  >
+    <div
+      data-disabled="true"
+      data-testid="game-bottom-section"
+    >
+      <button
+        data-testid="bottom-start"
+        disabled=""
+      >
+        T:startGame
+      </button>
+      <span
+        data-testid="bottom-info"
+      >
+        T:qrCodeInfo
+      </span>
+    </div>
+  </div>
+</div>
+`;
+
+exports[`GameJoinPanel - @testing-library/react Snapshots snapshot: prop variants matrix: prop-variant-2 1`] = `
+<div
+  data-sx="{"minHeight":"calc(var(--vh, 1vh) * 100)","display":"flex","flexDirection":"column","gap":2}"
+  data-testid="mui-box"
+>
+  <div
+    data-testid="mui-box"
+  >
+    <div
+      data-align="center"
+      data-sx="{"mb":4}"
+      data-testid="mui-typography"
+      data-variant="h1"
+    >
+      T3
+    </div>
+    <div
+      data-sx="{"mb":4}"
+      data-testid="mui-typography"
+      data-variant="h4"
+    >
+      T:inGameNameQuestion
+    </div>
+    <form>
+      <input
+        data-disabled="false"
+        data-error="false"
+        data-fullwidth="true"
+        data-label="T:inGameName"
+        data-testid="mui-textfield"
+        helpertext=""
+        value="Trim Me   "
+      />
+    </form>
+  </div>
+  <div
+    data-sx="{"mt":"auto"}"
+    data-testid="mui-box"
+  >
+    <div
+      data-disabled="false"
+      data-testid="game-bottom-section"
+    >
+      <button
+        data-testid="bottom-start"
+      >
+        T:startGame
+      </button>
+      <span
+        data-testid="bottom-info"
+      >
+        T:qrCodeInfo
+      </span>
+    </div>
+  </div>
+</div>
+`;
+
+exports[`GameJoinPanel - @testing-library/react Snapshots snapshot: with errorText visible: with-error-text 1`] = `
+<div
+  data-sx="{"minHeight":"calc(var(--vh, 1vh) * 100)","display":"flex","flexDirection":"column","gap":2}"
+  data-testid="mui-box"
+>
+  <div
+    data-testid="mui-box"
+  >
+    <div
+      data-align="center"
+      data-sx="{"mb":4}"
+      data-testid="mui-typography"
+      data-variant="h1"
+    >
+      Join Game
+    </div>
+    <div
+      data-sx="{"mb":4}"
+      data-testid="mui-typography"
+      data-variant="h4"
+    >
+      T:inGameNameQuestion
+    </div>
+    <form>
+      <input
+        data-disabled="false"
+        data-error="true"
+        data-fullwidth="true"
+        data-label="T:inGameName"
+        data-testid="mui-textfield"
+        helpertext="Name is invalid"
+        value="Charlie"
+      />
+    </form>
+  </div>
+  <div
+    data-sx="{"mt":"auto"}"
+    data-testid="mui-box"
+  >
+    <div
+      data-disabled="false"
+      data-testid="game-bottom-section"
+    >
+      <button
+        data-testid="bottom-start"
+      >
+        T:startGame
+      </button>
+      <span
+        data-testid="bottom-info"
+      >
+        T:qrCodeInfo
+      </span>
+    </div>
+  </div>
+</div>
+`;

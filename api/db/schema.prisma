@@ -1,24 +1,199 @@
-// Don't forget to tell Prisma about your edits to this file using
-// `yarn rw prisma migrate dev` or `yarn rw prisma db push`.
-// `migrate` is like committing while `push` is for prototyping.
-// Read more about both here:
-// https://www.prisma.io/docs/orm/prisma-migrate
+// Production: PostgreSQL (Vercel + Supabase)
+// Local dev: SQLite via DATABASE_URL in .env
 
 datasource db {
-  provider = "sqlite"
+  provider = "postgresql"
   url      = env("DATABASE_URL")
 }
 
 generator client {
-  provider      = "prisma-client-js"
-  binaryTargets = "native"
+  provider = "prisma-client-js"
 }
 
-// Define your own datamodels here and run `yarn redwood prisma migrate dev`
-// to create migrations for them and apply to your dev DB.
-// TODO: Please remove the following example:
-model UserExample {
-  id    Int     @id @default(autoincrement())
-  email String  @unique
-  name  String?
+// NOTE: SQLite connector does NOT support Prisma enums.
+// We represent "enums" as String columns with constrained/default values at the app layer.
+
+// Seedable dictionary (Word Pairs)
+
+model WordPair {
+  id         String  @id @default(cuid())
+  key        String? @unique // optional unique key for seeding
+  category   String?
+  difficulty Int?
+  isActive   Boolean @default(true)
+
+  createdAt DateTime @default(now())
+  updatedAt DateTime @updatedAt
+
+  translations WordPairTranslation[]
+  rounds       Round[] // Rounds that used this WordPair
+
+  @@index([category])
+  @@index([isActive])
+}
+
+model WordPairTranslation {
+  id         String @id @default(cuid())
+  wordPairId String
+  locale     String // e.g. "en", "hu", etc.
+  first      String
+  second     String
+
+  createdAt DateTime @default(now())
+  updatedAt DateTime @updatedAt
+
+  wordPair WordPair @relation(fields: [wordPairId], references: [id], onDelete: Cascade)
+
+  @@unique([wordPairId, locale])
+  @@index([locale])
+}
+
+// Game Session (lobby & whole game)
+
+model GameSession {
+  id        String @id @default(cuid())
+  gameKey   String
+  sessionId String @unique
+
+  // GameStatus enum - String
+  // Allowed values in app layer: "LOBBY" | "IN_ROUND" | "FINISHED" | "CANCELLED"
+  status String @default("LOBBY")
+
+  currentRoundIndex Int @default(0)
+
+  // Winner enum - String?
+  // Allowed values: "CREW" | "IMPOSTOR"
+  winner     String?
+  finishedAt DateTime?
+
+  createdAt DateTime @default(now())
+  updatedAt DateTime @updatedAt
+
+  players SessionPlayer[]
+  rounds  Round[]
+
+  @@index([status])
+}
+
+// Players within a Session
+
+model SessionPlayer {
+  id        String  @id @default(cuid())
+  sessionId String
+  name      String
+  isHost    Boolean @default(false)
+
+  // Authentication token for securing player actions
+  token     String  @default(cuid())
+
+  // PlayerStatus enum - String
+  // Allowed values: "LOBBY" | "IN_ROUND" | "VOTING"
+  // Tracks where the player is in the game flow
+  playerStatus String @default("LOBBY")
+
+  isEliminated Boolean   @default(false)
+  eliminatedAt DateTime?
+
+  // EliminationReason enum - String?
+  // Allowed values: "VOTED_OUT" | "LEFT" | "KICKED" | "TIMEOUT"
+  eliminationReason String?
+
+  joinedAt DateTime @default(now())
+
+  session GameSession @relation(fields: [sessionId], references: [sessionId], onDelete: Cascade)
+
+  assignments RoundAssignment[]
+  votesCast   Vote[]            @relation("VotesCast")
+  votesRecv   Vote[]            @relation("VotesRecv")
+
+  // Opposite side of the impostor relation
+  roundsAsImpostor Round[] @relation("RoundImpostor")
+
+  @@unique([sessionId, name])
+  @@index([sessionId])
+}
+
+// Round (uses a WordPair and exactly one impostor)
+
+model Round {
+  id        String @id @default(cuid())
+  sessionId String
+  index     Int
+
+  // RoundStatus enum - String
+  // Allowed values: "ASSIGNING" | "ACTIVE" | "VOTING" | "ENDED"
+  status String @default("ASSIGNING")
+
+  wordPairId       String
+  impostorPlayerId String?
+
+  // Track if last voting resulted in a tie
+  isTie Boolean @default(false)
+
+  // Track if voting results have been processed (to support idempotent processVoteResults)
+  resultProcessed Boolean @default(false)
+
+  startedAt DateTime  @default(now())
+  endedAt   DateTime?
+
+  session  GameSession @relation(fields: [sessionId], references: [sessionId], onDelete: Cascade)
+  wordPair WordPair    @relation(fields: [wordPairId], references: [id], onDelete: Restrict)
+
+  // Optional named relation since impostorPlayerId is optional
+  impostor SessionPlayer? @relation("RoundImpostor", fields: [impostorPlayerId], references: [id], onDelete: SetNull)
+
+  assignments RoundAssignment[]
+  votes       Vote[]
+
+  @@unique([sessionId, index])
+  @@index([sessionId])
+  @@index([status])
+}
+
+// Assignment (which word each player received in the round)
+
+model RoundAssignment {
+  id         String  @id @default(cuid())
+  roundId    String
+  playerId   String
+  word       String
+  isImpostor Boolean @default(false)
+
+  round  Round         @relation(fields: [roundId], references: [id], onDelete: Cascade)
+  player SessionPlayer @relation(fields: [playerId], references: [id], onDelete: Cascade)
+
+  @@unique([roundId, playerId])
+  @@index([playerId])
+}
+
+// Votes (who voted for whom in the round)
+
+model Vote {
+  id             String   @id @default(cuid())
+  roundId        String
+  voterId        String
+  targetPlayerId String
+  createdAt      DateTime @default(now())
+
+  round  Round         @relation(fields: [roundId], references: [id], onDelete: Cascade)
+  voter  SessionPlayer @relation("VotesCast", fields: [voterId], references: [id], onDelete: Cascade)
+  target SessionPlayer @relation("VotesRecv", fields: [targetPlayerId], references: [id], onDelete: Cascade)
+
+  @@unique([roundId, voterId])
+  @@index([roundId])
+  @@index([targetPlayerId])
+}
+
+// Device tracking (for app installations and welcome messages)
+
+model Device {
+  id             String    @id @default(cuid())
+  deviceId       String    @unique // Unique device identifier
+  deviceInfo     String? // JSON string with device details (platform, model, etc.)
+  hasSeenWelcome Boolean   @default(false)
+  consentGivenAt DateTime? // When user accepted privacy policy
+  firstSeenAt    DateTime  @default(now())
+  lastSeenAt     DateTime  @updatedAt
+
+  @@index([deviceId])
 }

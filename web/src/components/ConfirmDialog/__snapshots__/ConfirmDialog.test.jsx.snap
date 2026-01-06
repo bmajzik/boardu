@@ -1,0 +1,240 @@
+// Jest Snapshot v1, https://goo.gl/fbAQLP
+
+exports[`ConfirmDialog - @testing-library/react Snapshots snapshot: dialog closed (open=false): closed-dialog 1`] = `null`;
+
+exports[`ConfirmDialog - @testing-library/react Snapshots snapshot: dialog without secondary button: without-secondary-button 1`] = `
+<div
+  data-close-on-backdrop="true"
+  data-described-by="confirm-dialog-desc"
+  data-disable-escape="false"
+  data-labelled-by="confirm-dialog-title"
+  data-open="true"
+  data-testid="dialog"
+>
+  <div
+    data-align="center"
+    data-sx="{"mb":2,"fontWeight":600}"
+    data-testid="mui-typography"
+    data-variant="h4"
+    id="confirm-dialog-title"
+  >
+    Alert
+  </div>
+  <div
+    data-align="center"
+    data-testid="mui-typography"
+    data-variant="body1"
+    id="confirm-dialog-desc"
+  >
+    This is an alert
+  </div>
+  <div
+    data-sx="{"mt":3,"display":"flex","gap":2,"justifyContent":"center","flexDirection":"column","alignItems":"center"}"
+    data-testid="mui-box"
+  >
+    <button
+      data-testid="button"
+    >
+      OK
+    </button>
+  </div>
+</div>
+`;
+
+exports[`ConfirmDialog - @testing-library/react Snapshots snapshot: dialog without title: without-title 1`] = `
+<div
+  data-close-on-backdrop="true"
+  data-described-by="confirm-dialog-desc"
+  data-disable-escape="false"
+  data-labelled-by="confirm-dialog-title"
+  data-open="true"
+  data-testid="dialog"
+>
+  <div
+    data-align="center"
+    data-testid="mui-typography"
+    data-variant="body1"
+    id="confirm-dialog-desc"
+  >
+    Confirmation message without title
+  </div>
+  <div
+    data-sx="{"mt":3,"display":"flex","gap":2,"justifyContent":"center","flexDirection":"column","alignItems":"center"}"
+    data-testid="mui-box"
+  >
+    <button
+      data-testid="button"
+    >
+      OK
+    </button>
+  </div>
+</div>
+`;
+
+exports[`ConfirmDialog - @testing-library/react Snapshots snapshot: error boundary fallback when child throws: error-boundary-fallback 1`] = `
+<div
+  data-fallback="true"
+>
+  EB Fallback
+</div>
+`;
+
+exports[`ConfirmDialog - @testing-library/react Snapshots snapshot: happy path - dialog with all props: happy-path-all-props 1`] = `
+<div
+  data-close-on-backdrop="true"
+  data-described-by="confirm-dialog-desc"
+  data-disable-escape="false"
+  data-labelled-by="confirm-dialog-title"
+  data-open="true"
+  data-testid="dialog"
+>
+  <div
+    data-align="center"
+    data-sx="{"mb":2,"fontWeight":600}"
+    data-testid="mui-typography"
+    data-variant="h4"
+    id="confirm-dialog-title"
+  >
+    Delete Item
+  </div>
+  <div
+    data-align="center"
+    data-testid="mui-typography"
+    data-variant="body1"
+    id="confirm-dialog-desc"
+  >
+    Are you sure you want to delete this item?
+  </div>
+  <div
+    data-sx="{"mt":3,"display":"flex","gap":2,"justifyContent":"center","flexDirection":"column","alignItems":"center"}"
+    data-testid="mui-box"
+  >
+    <button
+      data-testid="button"
+    >
+      Delete
+    </button>
+    <button
+      data-testid="button"
+      data-variant="text"
+    >
+      Cancel
+    </button>
+  </div>
+</div>
+`;
+
+exports[`ConfirmDialog - @testing-library/react Snapshots snapshot: prop variants matrix: prop-variant-0 1`] = `
+<div
+  data-close-on-backdrop="true"
+  data-described-by="confirm-dialog-desc"
+  data-disable-escape="false"
+  data-labelled-by="confirm-dialog-title"
+  data-open="true"
+  data-testid="dialog"
+>
+  <div
+    data-align="center"
+    data-sx="{"mb":2,"fontWeight":600}"
+    data-testid="mui-typography"
+    data-variant="h4"
+    id="confirm-dialog-title"
+  >
+    Variant 1
+  </div>
+  <div
+    data-align="center"
+    data-testid="mui-typography"
+    data-variant="body1"
+    id="confirm-dialog-desc"
+  >
+    Message 1
+  </div>
+  <div
+    data-sx="{"mt":3,"display":"flex","gap":2,"justifyContent":"center","flexDirection":"column","alignItems":"center"}"
+    data-testid="mui-box"
+  >
+    <button
+      data-testid="button"
+    >
+      Primary
+    </button>
+  </div>
+</div>
+`;
+
+exports[`ConfirmDialog - @testing-library/react Snapshots snapshot: prop variants matrix: prop-variant-1 1`] = `
+<div
+  data-close-on-backdrop="false"
+  data-described-by="confirm-dialog-desc"
+  data-disable-escape="false"
+  data-labelled-by="confirm-dialog-title"
+  data-open="true"
+  data-testid="dialog"
+>
+  <div
+    data-align="center"
+    data-sx="{"mb":2,"fontWeight":600}"
+    data-testid="mui-typography"
+    data-variant="h4"
+    id="confirm-dialog-title"
+  >
+    Variant 2
+  </div>
+  <div
+    data-align="center"
+    data-testid="mui-typography"
+    data-variant="body1"
+    id="confirm-dialog-desc"
+  >
+    Message 2
+  </div>
+  <div
+    data-sx="{"mt":3,"display":"flex","gap":2,"justifyContent":"center","flexDirection":"column","alignItems":"center"}"
+    data-testid="mui-box"
+  >
+    <button
+      data-testid="button"
+    >
+      Primary
+    </button>
+    <button
+      data-testid="button"
+      data-variant="text"
+    >
+      Secondary
+    </button>
+  </div>
+</div>
+`;
+
+exports[`ConfirmDialog - @testing-library/react Snapshots snapshot: prop variants matrix: prop-variant-2 1`] = `
+<div
+  data-close-on-backdrop="true"
+  data-described-by="confirm-dialog-desc"
+  data-disable-escape="true"
+  data-labelled-by="confirm-dialog-title"
+  data-open="true"
+  data-testid="dialog"
+>
+  <div
+    data-align="center"
+    data-testid="mui-typography"
+    data-variant="body1"
+    id="confirm-dialog-desc"
+  >
+    No title variant
+  </div>
+  <div
+    data-sx="{"mt":3,"display":"flex","gap":2,"justifyContent":"center","flexDirection":"column","alignItems":"center"}"
+    data-testid="mui-box"
+  >
+    <button
+      data-testid="button"
+      disabled=""
+    >
+      OK
+    </button>
+  </div>
+</div>
+`;

@@ -1,0 +1,25 @@
+// Jest Snapshot v1, https://goo.gl/fbAQLP
+
+exports[`GameTopSection - @testing-library/react Snapshots snapshot: showInfo=false -> no info button, no dialog: showInfo-false 1`] = `
+<meta
+  data-description="Game-page"
+  data-testid="metadata"
+  data-title="NoInfo Meta"
+/>
+`;
+
+exports[`GameTopSection - @testing-library/react Snapshots snapshot: showInfo=true, but infoContent falsy -> no dialog: showInfo-true-no-content 1`] = `
+<meta
+  data-description="Game-page"
+  data-testid="metadata"
+  data-title="NoContent Meta"
+/>
+`;
+
+exports[`GameTopSection - @testing-library/react Snapshots snapshot: showInfo=true, with infoContent (with dialog option): host-info-and-dialog-available 1`] = `
+<meta
+  data-description="Game-page"
+  data-testid="metadata"
+  data-title="Lobby Meta"
+/>
+`;

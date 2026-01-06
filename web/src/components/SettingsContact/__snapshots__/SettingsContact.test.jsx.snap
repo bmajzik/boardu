@@ -1,0 +1,35 @@
+// Jest Snapshot v1, https://goo.gl/fbAQLP
+
+exports[`SettingsContact - @testing-library/react Snapshots snapshot: error boundary fallback when wrapped component throws: error-boundary-fallback 1`] = `
+<div
+  data-fallback="true"
+>
+  EB Fallback
+</div>
+`;
+
+exports[`SettingsContact - @testing-library/react Snapshots snapshot: standard render: standard-render 1`] = `
+<div
+  data-sx="{"display":"flex","flexDirection":"column","alignItems":"center","justifyContent":"center","gap":2,"py":2}"
+  data-testid="mui-box"
+>
+  <span
+    data-sx="{"fontSize":48,"color":"primary.main"}"
+    data-testid="email-icon"
+  />
+  <p
+    data-sx="{"textAlign":"center"}"
+    data-testid="mui-typography"
+    data-variant="body1"
+  >
+    If you have any questions or feedback:
+  </p>
+  <a
+    data-sx="{"color":"primary.main","textDecoration":"none","fontSize":18,"fontWeight":500,"&:hover":{"textDecoration":"underline"}}"
+    data-testid="mui-link"
+    href="mailto:majzikbence@icloud.com"
+  >
+    majzikbence@icloud.com
+  </a>
+</div>
+`;

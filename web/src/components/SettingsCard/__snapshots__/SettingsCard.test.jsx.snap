@@ -1,0 +1,343 @@
+// Jest Snapshot v1, https://goo.gl/fbAQLP
+
+exports[`SettingsCard - @testing-library/react Snapshots snapshot: error boundary fallback when wrapped component throws: error-boundary-fallback 1`] = `
+<div
+  data-fallback="true"
+>
+  EB Fallback
+</div>
+`;
+
+exports[`SettingsCard - @testing-library/react Snapshots snapshot: language view after clicking language option: language-view 1`] = `
+<div
+  aria-labelledby="settings-title"
+  data-backdrop-invisible="true"
+  data-open="true"
+  data-testid="mui-modal"
+>
+  <div
+    data-sx="{"position":"fixed","inset":0}"
+    data-testid="mui-box"
+  >
+    <div
+      data-sx="{"opacity":0}"
+      data-testid="mui-box"
+    />
+    <div
+      data-sx="{"transform":"translateY(100%)"}"
+      data-testid="mui-box"
+    >
+      <div
+        data-testid="settings-card-title"
+      >
+        <span
+          data-title="T:settingsLanguage"
+        >
+          T:settingsLanguage
+        </span>
+        <button
+          data-testid="title-back-button"
+        >
+          Back
+        </button>
+      </div>
+      <div
+        data-sx="{"width":"100%","overflow":"auto","flex":"1 1 auto"}"
+        data-testid="mui-box"
+      >
+        <div
+          data-testid="settings-language-selector"
+        >
+          <button
+            data-testid="language-close"
+          >
+            Close Language
+          </button>
+        </div>
+      </div>
+      <div
+        data-sx="{"mt":2,"width":"100%","display":"flex","justifyContent":"center","flex":"0 0 auto"}"
+        data-testid="mui-box"
+      >
+        <button
+          data-testid="ui-button"
+          data-variant="default"
+        >
+          T:close
+        </button>
+      </div>
+    </div>
+  </div>
+</div>
+`;
+
+exports[`SettingsCard - @testing-library/react Snapshots snapshot: open=false - modal not rendered: closed-modal 1`] = `null`;
+
+exports[`SettingsCard - @testing-library/react Snapshots snapshot: open=true, root view with SettingsList: open-root-view 1`] = `
+<div
+  aria-labelledby="settings-title"
+  data-backdrop-invisible="true"
+  data-open="true"
+  data-testid="mui-modal"
+>
+  <div
+    data-sx="{"position":"fixed","inset":0}"
+    data-testid="mui-box"
+  >
+    <div
+      data-sx="{"opacity":0}"
+      data-testid="mui-box"
+    />
+    <div
+      data-sx="{"transform":"translateY(100%)"}"
+      data-testid="mui-box"
+    >
+      <div
+        data-testid="settings-card-title"
+      >
+        <span
+          data-title="T:settings"
+        >
+          T:settings
+        </span>
+      </div>
+      <div
+        data-sx="{"width":"100%","overflow":"auto","flex":"1 1 auto"}"
+        data-testid="mui-box"
+      >
+        <div
+          data-testid="settings-list"
+        >
+          <button
+            data-testid="open-language"
+          >
+            T:settingsLanguage
+          </button>
+          <button
+            data-testid="open-theme"
+          >
+            T:settingsTheme
+          </button>
+          <button
+            data-testid="open-contact"
+          >
+            T:settingsContact
+          </button>
+        </div>
+      </div>
+      <div
+        data-sx="{"mt":2,"width":"100%","display":"flex","justifyContent":"center","flex":"0 0 auto"}"
+        data-testid="mui-box"
+      >
+        <button
+          data-testid="ui-button"
+          data-variant="default"
+        >
+          T:close
+        </button>
+      </div>
+    </div>
+  </div>
+</div>
+`;
+
+exports[`SettingsCard - @testing-library/react Snapshots snapshot: prop variants matrix: prop-variant-0 1`] = `null`;
+
+exports[`SettingsCard - @testing-library/react Snapshots snapshot: prop variants matrix: prop-variant-1 1`] = `
+<div
+  aria-labelledby="settings-title"
+  data-backdrop-invisible="true"
+  data-open="true"
+  data-testid="mui-modal"
+>
+  <div
+    data-sx="{"position":"fixed","inset":0}"
+    data-testid="mui-box"
+  >
+    <div
+      data-sx="{"opacity":0}"
+      data-testid="mui-box"
+    />
+    <div
+      data-sx="{"transform":"translateY(100%)"}"
+      data-testid="mui-box"
+    >
+      <div
+        data-testid="settings-card-title"
+      >
+        <span
+          data-title="T:settings"
+        >
+          T:settings
+        </span>
+      </div>
+      <div
+        data-sx="{"width":"100%","overflow":"auto","flex":"1 1 auto"}"
+        data-testid="mui-box"
+      >
+        <div
+          data-testid="settings-list"
+        >
+          <button
+            data-testid="open-language"
+          >
+            T:settingsLanguage
+          </button>
+          <button
+            data-testid="open-theme"
+          >
+            T:settingsTheme
+          </button>
+          <button
+            data-testid="open-contact"
+          >
+            T:settingsContact
+          </button>
+        </div>
+      </div>
+      <div
+        data-sx="{"mt":2,"width":"100%","display":"flex","justifyContent":"center","flex":"0 0 auto"}"
+        data-testid="mui-box"
+      >
+        <button
+          data-testid="ui-button"
+          data-variant="default"
+        >
+          T:close
+        </button>
+      </div>
+    </div>
+  </div>
+</div>
+`;
+
+exports[`SettingsCard - @testing-library/react Snapshots snapshot: prop variants matrix: prop-variant-2 1`] = `
+<div
+  aria-labelledby="settings-title"
+  data-backdrop-invisible="true"
+  data-open="true"
+  data-testid="mui-modal"
+>
+  <div
+    data-sx="{"position":"fixed","inset":0}"
+    data-testid="mui-box"
+  >
+    <div
+      data-sx="{"opacity":0}"
+      data-testid="mui-box"
+    />
+    <div
+      data-sx="{"transform":"translateY(100%)"}"
+      data-testid="mui-box"
+    >
+      <div
+        data-testid="settings-card-title"
+      >
+        <span
+          data-title="T:settings"
+        >
+          T:settings
+        </span>
+      </div>
+      <div
+        data-sx="{"width":"100%","overflow":"auto","flex":"1 1 auto"}"
+        data-testid="mui-box"
+      >
+        <div
+          data-testid="settings-list"
+        >
+          <button
+            data-testid="open-language"
+          >
+            T:settingsLanguage
+          </button>
+          <button
+            data-testid="open-theme"
+          >
+            T:settingsTheme
+          </button>
+          <button
+            data-testid="open-contact"
+          >
+            T:settingsContact
+          </button>
+        </div>
+      </div>
+      <div
+        data-sx="{"mt":2,"width":"100%","display":"flex","justifyContent":"center","flex":"0 0 auto"}"
+        data-testid="mui-box"
+      >
+        <button
+          data-testid="ui-button"
+          data-variant="default"
+        >
+          T:close
+        </button>
+      </div>
+    </div>
+  </div>
+</div>
+`;
+
+exports[`SettingsCard - @testing-library/react Snapshots snapshot: theme view after clicking theme option: theme-view 1`] = `
+<div
+  aria-labelledby="settings-title"
+  data-backdrop-invisible="true"
+  data-open="true"
+  data-testid="mui-modal"
+>
+  <div
+    data-sx="{"position":"fixed","inset":0}"
+    data-testid="mui-box"
+  >
+    <div
+      data-sx="{"opacity":0}"
+      data-testid="mui-box"
+    />
+    <div
+      data-sx="{"transform":"translateY(100%)"}"
+      data-testid="mui-box"
+    >
+      <div
+        data-testid="settings-card-title"
+      >
+        <span
+          data-title="T:settingsTheme"
+        >
+          T:settingsTheme
+        </span>
+        <button
+          data-testid="title-back-button"
+        >
+          Back
+        </button>
+      </div>
+      <div
+        data-sx="{"width":"100%","overflow":"auto","flex":"1 1 auto"}"
+        data-testid="mui-box"
+      >
+        <div
+          data-testid="settings-theme-selector"
+        >
+          <button
+            data-testid="theme-close"
+          >
+            Close Theme
+          </button>
+        </div>
+      </div>
+      <div
+        data-sx="{"mt":2,"width":"100%","display":"flex","justifyContent":"center","flex":"0 0 auto"}"
+        data-testid="mui-box"
+      >
+        <button
+          data-testid="ui-button"
+          data-variant="default"
+        >
+          T:close
+        </button>
+      </div>
+    </div>
+  </div>
+</div>
+`;

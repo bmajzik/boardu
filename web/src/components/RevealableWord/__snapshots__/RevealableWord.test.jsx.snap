@@ -1,0 +1,206 @@
+// Jest Snapshot v1, https://goo.gl/fbAQLP
+
+exports[`RevealableWord — Snapshots snapshot: different words render correctly: word-variant-0 1`] = `
+<div
+  aria-label="Érintsd meg a felfedéshez Kapott szó"
+  aria-pressed="false"
+  data-sx="{"position":"relative","width":"100%","height":"100%","display":"flex","alignItems":"center","justifyContent":"center","cursor":"pointer","userSelect":"none","&:focus":{"outline":"none"},"&:focus-visible":{"outline":"2px solid","outlineColor":"primary.main","outlineOffset":"2px"}}"
+  data-testid="mui-box"
+  role="button"
+  tabindex="0"
+>
+  <span
+    data-sx="[{"textAlign":"center","px":2,"wordBreak":"break-word","transition":"filter 0.3s ease","filter":"blur(20px)"},null]"
+    data-testid="mui-typography"
+    data-variant="h2"
+  >
+    Short
+  </span>
+  <div
+    data-sx="{"position":"absolute","inset":0,"display":"flex","alignItems":"center","justifyContent":"center","pointerEvents":"none","zIndex":10,"backdropFilter":"blur(2px)"}"
+    data-testid="mui-box"
+  >
+    <span
+      data-sx="{"textAlign":"center","fontWeight":600,"color":"text.primary"}"
+      data-testid="mui-typography"
+      data-variant="body1"
+    >
+      Érintsd meg a felfedéshez
+    </span>
+  </div>
+</div>
+`;
+
+exports[`RevealableWord — Snapshots snapshot: different words render correctly: word-variant-1 1`] = `
+<div
+  aria-label="Érintsd meg a felfedéshez Kapott szó"
+  aria-pressed="false"
+  data-sx="{"position":"relative","width":"100%","height":"100%","display":"flex","alignItems":"center","justifyContent":"center","cursor":"pointer","userSelect":"none","&:focus":{"outline":"none"},"&:focus-visible":{"outline":"2px solid","outlineColor":"primary.main","outlineOffset":"2px"}}"
+  data-testid="mui-box"
+  role="button"
+  tabindex="0"
+>
+  <span
+    data-sx="[{"textAlign":"center","px":2,"wordBreak":"break-word","transition":"filter 0.3s ease","filter":"blur(20px)"},null]"
+    data-testid="mui-typography"
+    data-variant="h2"
+  >
+    VeryLongWordThatShouldBreak
+  </span>
+  <div
+    data-sx="{"position":"absolute","inset":0,"display":"flex","alignItems":"center","justifyContent":"center","pointerEvents":"none","zIndex":10,"backdropFilter":"blur(2px)"}"
+    data-testid="mui-box"
+  >
+    <span
+      data-sx="{"textAlign":"center","fontWeight":600,"color":"text.primary"}"
+      data-testid="mui-typography"
+      data-variant="body1"
+    >
+      Érintsd meg a felfedéshez
+    </span>
+  </div>
+</div>
+`;
+
+exports[`RevealableWord — Snapshots snapshot: different words render correctly: word-variant-2 1`] = `
+<div
+  aria-label="Érintsd meg a felfedéshez Kapott szó"
+  aria-pressed="false"
+  data-sx="{"position":"relative","width":"100%","height":"100%","display":"flex","alignItems":"center","justifyContent":"center","cursor":"pointer","userSelect":"none","&:focus":{"outline":"none"},"&:focus-visible":{"outline":"2px solid","outlineColor":"primary.main","outlineOffset":"2px"}}"
+  data-testid="mui-box"
+  role="button"
+  tabindex="0"
+>
+  <span
+    data-sx="[{"textAlign":"center","px":2,"wordBreak":"break-word","transition":"filter 0.3s ease","filter":"blur(20px)"},null]"
+    data-testid="mui-typography"
+    data-variant="h2"
+  >
+    Alma
+  </span>
+  <div
+    data-sx="{"position":"absolute","inset":0,"display":"flex","alignItems":"center","justifyContent":"center","pointerEvents":"none","zIndex":10,"backdropFilter":"blur(2px)"}"
+    data-testid="mui-box"
+  >
+    <span
+      data-sx="{"textAlign":"center","fontWeight":600,"color":"text.primary"}"
+      data-testid="mui-typography"
+      data-variant="body1"
+    >
+      Érintsd meg a felfedéshez
+    </span>
+  </div>
+</div>
+`;
+
+exports[`RevealableWord — Snapshots snapshot: different words render correctly: word-variant-3 1`] = `
+<div
+  aria-label="Érintsd meg a felfedéshez Kapott szó"
+  aria-pressed="false"
+  data-sx="{"position":"relative","width":"100%","height":"100%","display":"flex","alignItems":"center","justifyContent":"center","cursor":"pointer","userSelect":"none","&:focus":{"outline":"none"},"&:focus-visible":{"outline":"2px solid","outlineColor":"primary.main","outlineOffset":"2px"}}"
+  data-testid="mui-box"
+  role="button"
+  tabindex="0"
+>
+  <span
+    data-sx="[{"textAlign":"center","px":2,"wordBreak":"break-word","transition":"filter 0.3s ease","filter":"blur(20px)"},null]"
+    data-testid="mui-typography"
+    data-variant="h2"
+  >
+    IMPOSTOR
+  </span>
+  <div
+    data-sx="{"position":"absolute","inset":0,"display":"flex","alignItems":"center","justifyContent":"center","pointerEvents":"none","zIndex":10,"backdropFilter":"blur(2px)"}"
+    data-testid="mui-box"
+  >
+    <span
+      data-sx="{"textAlign":"center","fontWeight":600,"color":"text.primary"}"
+      data-testid="mui-typography"
+      data-variant="body1"
+    >
+      Érintsd meg a felfedéshez
+    </span>
+  </div>
+</div>
+`;
+
+exports[`RevealableWord — Snapshots snapshot: happy path (initially hidden): happy-initial-hidden 1`] = `
+<div
+  aria-label="Érintsd meg a felfedéshez Kapott szó"
+  aria-pressed="false"
+  data-sx="{"position":"relative","width":"100%","height":"100%","display":"flex","alignItems":"center","justifyContent":"center","cursor":"pointer","userSelect":"none","&:focus":{"outline":"none"},"&:focus-visible":{"outline":"2px solid","outlineColor":"primary.main","outlineOffset":"2px"}}"
+  data-testid="mui-box"
+  role="button"
+  tabindex="0"
+>
+  <span
+    data-sx="[{"textAlign":"center","px":2,"wordBreak":"break-word","transition":"filter 0.3s ease","filter":"blur(20px)"},null]"
+    data-testid="mui-typography"
+    data-variant="h2"
+  >
+    IMPOSTOR
+  </span>
+  <div
+    data-sx="{"position":"absolute","inset":0,"display":"flex","alignItems":"center","justifyContent":"center","pointerEvents":"none","zIndex":10,"backdropFilter":"blur(2px)"}"
+    data-testid="mui-box"
+  >
+    <span
+      data-sx="{"textAlign":"center","fontWeight":600,"color":"text.primary"}"
+      data-testid="mui-typography"
+      data-variant="body1"
+    >
+      Érintsd meg a felfedéshez
+    </span>
+  </div>
+</div>
+`;
+
+exports[`RevealableWord — Snapshots snapshot: revealed state after click: revealed-after-click 1`] = `
+<div
+  aria-label="Kapott szó: IMPOSTOR"
+  aria-pressed="true"
+  data-sx="{"position":"relative","width":"100%","height":"100%","display":"flex","alignItems":"center","justifyContent":"center","cursor":"pointer","userSelect":"none","&:focus":{"outline":"none"},"&:focus-visible":{"outline":"2px solid","outlineColor":"primary.main","outlineOffset":"2px"}}"
+  data-testid="mui-box"
+  role="button"
+  tabindex="0"
+>
+  <span
+    data-sx="[{"textAlign":"center","px":2,"wordBreak":"break-word","transition":"filter 0.3s ease","filter":"none"},null]"
+    data-testid="mui-typography"
+    data-variant="h2"
+  >
+    IMPOSTOR
+  </span>
+</div>
+`;
+
+exports[`RevealableWord — Snapshots snapshot: with custom sx prop: custom-sx 1`] = `
+<div
+  aria-label="Érintsd meg a felfedéshez Kapott szó"
+  aria-pressed="false"
+  data-sx="{"position":"relative","width":"100%","height":"100%","display":"flex","alignItems":"center","justifyContent":"center","cursor":"pointer","userSelect":"none","&:focus":{"outline":"none"},"&:focus-visible":{"outline":"2px solid","outlineColor":"primary.main","outlineOffset":"2px"}}"
+  data-testid="mui-box"
+  role="button"
+  tabindex="0"
+>
+  <span
+    data-sx="[{"textAlign":"center","px":2,"wordBreak":"break-word","transition":"filter 0.3s ease","filter":"blur(20px)"},{"fontSize":50,"color":"red"}]"
+    data-testid="mui-typography"
+    data-variant="h2"
+  >
+    Test
+  </span>
+  <div
+    data-sx="{"position":"absolute","inset":0,"display":"flex","alignItems":"center","justifyContent":"center","pointerEvents":"none","zIndex":10,"backdropFilter":"blur(2px)"}"
+    data-testid="mui-box"
+  >
+    <span
+      data-sx="{"textAlign":"center","fontWeight":600,"color":"text.primary"}"
+      data-testid="mui-typography"
+      data-variant="body1"
+    >
+      Érintsd meg a felfedéshez
+    </span>
+  </div>
+</div>
+`;

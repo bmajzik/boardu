@@ -1,0 +1,158 @@
+// Jest Snapshot v1, https://goo.gl/fbAQLP
+
+exports[`GameSelection - @testing-library/react Snapshots snapshot: default props (unfiltered, no itemsProp - uses GAMES + card): default-unfiltered-card-from-GAMES 1`] = `
+<div
+  data-sx="{"mx":"20px","my":"36px","height":"100%"}"
+  data-testid="mui-box"
+>
+  <div
+    data-testid="game-section-card"
+  >
+    <button
+      data-testid="card-item"
+    >
+      T:game.impostor:game.impostor
+    </button>
+    <button
+      data-testid="card-item"
+    >
+      T:game.codebreaker:game.codebreaker
+    </button>
+  </div>
+</div>
+`;
+
+exports[`GameSelection - @testing-library/react Snapshots snapshot: error boundary fallback when wrapped component throws: error-boundary-fallback 1`] = `
+<div
+  data-fallback="true"
+>
+  EB Fallback
+</div>
+`;
+
+exports[`GameSelection - @testing-library/react Snapshots snapshot: filtered=true uses GameSectionList: filtered-list-from-GAMES 1`] = `
+<div
+  data-sx="{"mx":"20px","my":"36px","height":"100%"}"
+  data-testid="mui-box"
+>
+  <div
+    data-testid="game-section-list"
+  >
+    <button
+      data-testid="list-item"
+    >
+      T:game.impostor:game.impostor
+    </button>
+    <button
+      data-testid="list-item"
+    >
+      T:game.codebreaker:game.codebreaker
+    </button>
+  </div>
+</div>
+`;
+
+exports[`GameSelection - @testing-library/react Snapshots snapshot: itemsProp empty array falls back to GAMES: empty-items-fallback-GAMES-list 1`] = `
+<div
+  data-sx="{"mx":"20px","my":"36px","height":"100%"}"
+  data-testid="mui-box"
+>
+  <div
+    data-testid="game-section-list"
+  >
+    <button
+      data-testid="list-item"
+    >
+      T:game.impostor:game.impostor
+    </button>
+    <button
+      data-testid="list-item"
+    >
+      T:game.codebreaker:game.codebreaker
+    </button>
+  </div>
+</div>
+`;
+
+exports[`GameSelection - @testing-library/react Snapshots snapshot: itemsProp overrides GAMES: itemsProp-overrides-GAMES-card 1`] = `
+<div
+  data-sx="{"mx":"20px","my":"36px","height":"100%"}"
+  data-testid="mui-box"
+>
+  <div
+    data-testid="game-section-card"
+  >
+    <button
+      data-testid="card-item"
+    >
+      External Game 1
+    </button>
+    <button
+      data-testid="card-item"
+    >
+      External Game 2
+    </button>
+  </div>
+</div>
+`;
+
+exports[`GameSelection - @testing-library/react Snapshots snapshot: prop variants matrix: prop-variant-0 1`] = `
+<div
+  data-sx="{"mx":"20px","my":"36px","height":"100%"}"
+  data-testid="mui-box"
+>
+  <div
+    data-testid="game-section-card"
+  >
+    <button
+      data-testid="card-item"
+    >
+      T:game.impostor:game.impostor
+    </button>
+    <button
+      data-testid="card-item"
+    >
+      T:game.codebreaker:game.codebreaker
+    </button>
+  </div>
+</div>
+`;
+
+exports[`GameSelection - @testing-library/react Snapshots snapshot: prop variants matrix: prop-variant-1 1`] = `
+<div
+  data-sx="{"mx":"20px","my":"36px","height":"100%"}"
+  data-testid="mui-box"
+>
+  <div
+    data-testid="game-section-list"
+  >
+    <button
+      data-testid="list-item"
+    >
+      Y1
+    </button>
+  </div>
+</div>
+`;
+
+exports[`GameSelection - @testing-library/react Snapshots snapshot: prop variants matrix: prop-variant-2 1`] = `
+<div
+  data-sx="{"mx":"20px","my":"36px","height":"100%"}"
+  data-testid="mui-box"
+>
+  <div
+    data-testid="game-section-card"
+  >
+    <button
+      data-testid="card-item"
+    >
+      Y2
+    </button>
+    <button
+      data-testid="card-item"
+    >
+      Y3
+    </button>
+  </div>
+</div>
+`;

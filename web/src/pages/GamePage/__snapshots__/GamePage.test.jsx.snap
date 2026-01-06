@@ -1,0 +1,39 @@
+// Jest Snapshot v1, https://goo.gl/fbAQLP
+
+exports[`GamePage - @testing-library/react Snapshots snapshot: alap render testGame id-vel: game-page-initial 1`] = `
+<div
+  data-testid="game-top-section"
+>
+  <div
+    data-testid="meta-title"
+  >
+    T:gameTitleKey
+  </div>
+  <div
+    data-testid="info-content"
+  >
+    T:createGameInfo
+  </div>
+  <div
+    data-testid="game-top-children"
+  >
+    <h1
+      class="MuiTypography-root MuiTypography-h1 MuiTypography-alignCenter css-pckslw-MuiTypography-root"
+      style="--Typography-textAlign: center;"
+    >
+      T:gameTitleKey
+    </h1>
+    <h5
+      class="MuiTypography-root MuiTypography-h5 MuiTypography-alignLeft css-1gpmdwj-MuiTypography-root"
+      style="--Typography-textAlign: left;"
+    >
+      T:gameDescKey
+    </h5>
+    <button
+      data-testid="start-button"
+    >
+      T:createGame
+    </button>
+  </div>
+</div>
+`;

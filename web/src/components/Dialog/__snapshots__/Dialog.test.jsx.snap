@@ -1,0 +1,155 @@
+// Jest Snapshot v1, https://goo.gl/fbAQLP
+
+exports[`Dialog — Snapshots snapshot: closed (open=false) - renders null: closed 1`] = `null`;
+
+exports[`Dialog — Snapshots snapshot: error boundary fallback (child throws): error-boundary-fallback 1`] = `
+<div
+  data-fallback="true"
+>
+  EB-Fallback
+</div>
+`;
+
+exports[`Dialog — Snapshots snapshot: happy path (open=true, aria, children, slotProps): happy-path-open 1`] = `
+<div
+  data-aria-describedby="desc-id"
+  data-aria-labelledby="heading-id"
+  data-backdrop-sx="{"backgroundColor":"rgba(255,255,255,0.08)","backdropFilter":"blur(12px)","WebkitBackdropFilter":"blur(12px)"}"
+  data-close-after-transition="true"
+  data-open="true"
+  data-testid="mui-modal"
+  tabindex="0"
+>
+  <div
+    data-sx="{"position":"fixed","inset":0,"display":"grid","placeItems":"center","p":2}"
+    data-testid="mui-box"
+    role="dialog"
+    tabindex="-1"
+  >
+    <div
+      data-styled="true"
+      data-testid="mui-box"
+    >
+      <div>
+        Dialog content
+      </div>
+    </div>
+  </div>
+</div>
+`;
+
+exports[`Dialog — Snapshots snapshot: prop-matrix variants: prop-variant-0 1`] = `
+<div
+  data-aria-describedby="d-0"
+  data-aria-labelledby="l-0"
+  data-backdrop-sx="{"backgroundColor":"rgba(255,255,255,0.08)","backdropFilter":"blur(12px)","WebkitBackdropFilter":"blur(12px)"}"
+  data-close-after-transition="true"
+  data-open="true"
+  data-testid="mui-modal"
+  tabindex="0"
+>
+  <div
+    data-sx="{"position":"fixed","inset":0,"display":"grid","placeItems":"center","p":2}"
+    data-testid="mui-box"
+    role="dialog"
+    tabindex="-1"
+  >
+    <div
+      data-styled="true"
+      data-testid="mui-box"
+    >
+      <div>
+        V
+        0
+      </div>
+    </div>
+  </div>
+</div>
+`;
+
+exports[`Dialog — Snapshots snapshot: prop-matrix variants: prop-variant-1 1`] = `
+<div
+  data-aria-describedby="d-1"
+  data-aria-labelledby="l-1"
+  data-backdrop-sx="{"backgroundColor":"rgba(255,255,255,0.08)","backdropFilter":"blur(12px)","WebkitBackdropFilter":"blur(12px)"}"
+  data-close-after-transition="true"
+  data-open="true"
+  data-testid="mui-modal"
+  tabindex="0"
+>
+  <div
+    data-sx="{"position":"fixed","inset":0,"display":"grid","placeItems":"center","p":2}"
+    data-testid="mui-box"
+    role="dialog"
+    tabindex="-1"
+  >
+    <div
+      data-styled="true"
+      data-testid="mui-box"
+    >
+      <div>
+        V
+        1
+      </div>
+    </div>
+  </div>
+</div>
+`;
+
+exports[`Dialog — Snapshots snapshot: prop-matrix variants: prop-variant-2 1`] = `
+<div
+  data-aria-describedby="d-2"
+  data-aria-labelledby="l-2"
+  data-backdrop-sx="{"backgroundColor":"rgba(255,255,255,0.08)","backdropFilter":"blur(12px)","WebkitBackdropFilter":"blur(12px)"}"
+  data-close-after-transition="true"
+  data-open="true"
+  data-testid="mui-modal"
+  tabindex="0"
+>
+  <div
+    data-sx="{"position":"fixed","inset":0,"display":"grid","placeItems":"center","p":2}"
+    data-testid="mui-box"
+    role="dialog"
+    tabindex="-1"
+  >
+    <div
+      data-styled="true"
+      data-testid="mui-box"
+    >
+      <div>
+        V
+        2
+      </div>
+    </div>
+  </div>
+</div>
+`;
+
+exports[`Dialog — Snapshots snapshot: prop-matrix variants: prop-variant-3 1`] = `
+<div
+  data-aria-describedby="d-3"
+  data-aria-labelledby="l-3"
+  data-backdrop-sx="{"backgroundColor":"rgba(255,255,255,0.08)","backdropFilter":"blur(12px)","WebkitBackdropFilter":"blur(12px)"}"
+  data-close-after-transition="true"
+  data-open="true"
+  data-testid="mui-modal"
+  tabindex="0"
+>
+  <div
+    data-sx="{"position":"fixed","inset":0,"display":"grid","placeItems":"center","p":2}"
+    data-testid="mui-box"
+    role="dialog"
+    tabindex="-1"
+  >
+    <div
+      data-styled="true"
+      data-testid="mui-box"
+    >
+      <div>
+        V
+        3
+      </div>
+    </div>
+  </div>
+</div>
+`;

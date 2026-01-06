@@ -1,0 +1,287 @@
+// Jest Snapshot v1, https://goo.gl/fbAQLP
+
+exports[`SettingsThemeSelector - @testing-library/react Snapshots snapshot: dark mode default: dark-mode 1`] = `
+<div
+  data-sx="{"alignItems":"center","minHeight":56}"
+  data-testid="mui-listitem"
+>
+  <div
+    data-testid="mui-listitemtext"
+  >
+    <div
+      data-testid="mui-typography"
+      data-variant="h7"
+    >
+      t:settingsTheme
+    </div>
+  </div>
+  <div
+    data-sx="{"display":"flex","alignItems":"center","gap":1.5,"ml":1}"
+    data-testid="mui-box"
+  >
+    <span
+      aria-hidden="true"
+      data-sx="{"fontSize":22,"color":"text.disabled","transition":"color 150ms ease"}"
+      data-testid="icon-light"
+    >
+      LightMode
+    </span>
+    <label
+      data-testid="mui-switch-label"
+    >
+      <input
+        aria-label="t:settingsTheme"
+        checked=""
+        data-testid="mui-switch"
+        type="checkbox"
+      />
+    </label>
+    <span
+      aria-hidden="true"
+      data-sx="{"fontSize":22,"color":"primary.contrastText","transition":"color 150ms ease"}"
+      data-testid="icon-dark"
+    >
+      DarkMode
+    </span>
+  </div>
+</div>
+`;
+
+exports[`SettingsThemeSelector - @testing-library/react Snapshots snapshot: error boundary fallback when wrapped component throws: error-boundary-fallback 1`] = `
+<div
+  data-fallback="true"
+>
+  EB Fallback
+</div>
+`;
+
+exports[`SettingsThemeSelector - @testing-library/react Snapshots snapshot: light mode default: light-mode 1`] = `
+<div
+  data-sx="{"alignItems":"center","minHeight":56}"
+  data-testid="mui-listitem"
+>
+  <div
+    data-testid="mui-listitemtext"
+  >
+    <div
+      data-testid="mui-typography"
+      data-variant="h7"
+    >
+      t:settingsTheme
+    </div>
+  </div>
+  <div
+    data-sx="{"display":"flex","alignItems":"center","gap":1.5,"ml":1}"
+    data-testid="mui-box"
+  >
+    <span
+      aria-hidden="true"
+      data-sx="{"fontSize":22,"color":"lightThemeIcon","transition":"color 150ms ease"}"
+      data-testid="icon-light"
+    >
+      LightMode
+    </span>
+    <label
+      data-testid="mui-switch-label"
+    >
+      <input
+        aria-label="t:settingsTheme"
+        data-testid="mui-switch"
+        type="checkbox"
+      />
+    </label>
+    <span
+      aria-hidden="true"
+      data-sx="{"fontSize":22,"color":"text.disabled","transition":"color 150ms ease"}"
+      data-testid="icon-dark"
+    >
+      DarkMode
+    </span>
+  </div>
+</div>
+`;
+
+exports[`SettingsThemeSelector - @testing-library/react Snapshots snapshot: prop variants matrix via mode states: prop-variant-0 1`] = `
+<div
+  data-sx="{"alignItems":"center","minHeight":56}"
+  data-testid="mui-listitem"
+>
+  <div
+    data-testid="mui-listitemtext"
+  >
+    <div
+      data-testid="mui-typography"
+      data-variant="h7"
+    >
+      t:settingsTheme
+    </div>
+  </div>
+  <div
+    data-sx="{"display":"flex","alignItems":"center","gap":1.5,"ml":1}"
+    data-testid="mui-box"
+  >
+    <span
+      aria-hidden="true"
+      data-sx="{"fontSize":22,"color":"lightThemeIcon","transition":"color 150ms ease"}"
+      data-testid="icon-light"
+    >
+      LightMode
+    </span>
+    <label
+      data-testid="mui-switch-label"
+    >
+      <input
+        aria-label="t:settingsTheme"
+        data-testid="mui-switch"
+        type="checkbox"
+      />
+    </label>
+    <span
+      aria-hidden="true"
+      data-sx="{"fontSize":22,"color":"text.disabled","transition":"color 150ms ease"}"
+      data-testid="icon-dark"
+    >
+      DarkMode
+    </span>
+  </div>
+</div>
+`;
+
+exports[`SettingsThemeSelector - @testing-library/react Snapshots snapshot: prop variants matrix via mode states: prop-variant-1 1`] = `
+<div
+  data-sx="{"alignItems":"center","minHeight":56}"
+  data-testid="mui-listitem"
+>
+  <div
+    data-testid="mui-listitemtext"
+  >
+    <div
+      data-testid="mui-typography"
+      data-variant="h7"
+    >
+      t:settingsTheme
+    </div>
+  </div>
+  <div
+    data-sx="{"display":"flex","alignItems":"center","gap":1.5,"ml":1}"
+    data-testid="mui-box"
+  >
+    <span
+      aria-hidden="true"
+      data-sx="{"fontSize":22,"color":"text.disabled","transition":"color 150ms ease"}"
+      data-testid="icon-light"
+    >
+      LightMode
+    </span>
+    <label
+      data-testid="mui-switch-label"
+    >
+      <input
+        aria-label="t:settingsTheme"
+        checked=""
+        data-testid="mui-switch"
+        type="checkbox"
+      />
+    </label>
+    <span
+      aria-hidden="true"
+      data-sx="{"fontSize":22,"color":"primary.contrastText","transition":"color 150ms ease"}"
+      data-testid="icon-dark"
+    >
+      DarkMode
+    </span>
+  </div>
+</div>
+`;
+
+exports[`SettingsThemeSelector - @testing-library/react Snapshots snapshot: prop variants matrix via mode states: prop-variant-2 1`] = `
+<div
+  data-sx="{"alignItems":"center","minHeight":56}"
+  data-testid="mui-listitem"
+>
+  <div
+    data-testid="mui-listitemtext"
+  >
+    <div
+      data-testid="mui-typography"
+      data-variant="h7"
+    >
+      t:settingsTheme
+    </div>
+  </div>
+  <div
+    data-sx="{"display":"flex","alignItems":"center","gap":1.5,"ml":1}"
+    data-testid="mui-box"
+  >
+    <span
+      aria-hidden="true"
+      data-sx="{"fontSize":22,"color":"lightThemeIcon","transition":"color 150ms ease"}"
+      data-testid="icon-light"
+    >
+      LightMode
+    </span>
+    <label
+      data-testid="mui-switch-label"
+    >
+      <input
+        aria-label="t:settingsTheme"
+        data-testid="mui-switch"
+        type="checkbox"
+      />
+    </label>
+    <span
+      aria-hidden="true"
+      data-sx="{"fontSize":22,"color":"text.disabled","transition":"color 150ms ease"}"
+      data-testid="icon-dark"
+    >
+      DarkMode
+    </span>
+  </div>
+</div>
+`;
+
+exports[`SettingsThemeSelector - @testing-library/react Snapshots snapshot: unknown mode falls back to unchecked: unknown-mode 1`] = `
+<div
+  data-sx="{"alignItems":"center","minHeight":56}"
+  data-testid="mui-listitem"
+>
+  <div
+    data-testid="mui-listitemtext"
+  >
+    <div
+      data-testid="mui-typography"
+      data-variant="h7"
+    >
+      t:settingsTheme
+    </div>
+  </div>
+  <div
+    data-sx="{"display":"flex","alignItems":"center","gap":1.5,"ml":1}"
+    data-testid="mui-box"
+  >
+    <span
+      aria-hidden="true"
+      data-sx="{"fontSize":22,"color":"lightThemeIcon","transition":"color 150ms ease"}"
+      data-testid="icon-light"
+    >
+      LightMode
+    </span>
+    <label
+      data-testid="mui-switch-label"
+    >
+      <input
+        aria-label="t:settingsTheme"
+        data-testid="mui-switch"
+        type="checkbox"
+      />
+    </label>
+    <span
+      aria-hidden="true"
+      data-sx="{"fontSize":22,"color":"text.disabled","transition":"color 150ms ease"}"
+      data-testid="icon-dark"
+    >
+      DarkMode
+    </span>
+  </div>
+</div>
+`;

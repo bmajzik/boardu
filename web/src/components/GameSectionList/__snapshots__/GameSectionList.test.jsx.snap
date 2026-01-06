@@ -1,0 +1,80 @@
+// Jest Snapshot v1, https://goo.gl/fbAQLP
+
+exports[`GameSectionList - @testing-library/react Snapshots snapshot: default props (empty items) renders Stack with no GameCards: default-empty-items 1`] = `
+<div
+  data-spacing="4"
+  data-testid="mui-stack"
+/>
+`;
+
+exports[`GameSectionList - @testing-library/react Snapshots snapshot: error boundary fallback when wrapped component throws: error-boundary-fallback 1`] = `
+<div
+  data-fallback="true"
+>
+  EB Fallback
+</div>
+`;
+
+exports[`GameSectionList - @testing-library/react Snapshots snapshot: multiple items: multiple-items 1`] = `
+<div
+  data-spacing="4"
+  data-testid="mui-stack"
+>
+  <button
+    data-role="button"
+    data-sx="{"cursor":"pointer","animation":"fadeIn 0.25s ease-out forwards","animationDelay":"0s","opacity":0,"pointerEvents":"auto","@keyframes fadeIn":{"to":{"opacity":1}}}"
+    data-tabindex="0"
+    data-testid="game-card"
+    role="button"
+    tabindex="0"
+  >
+    <div
+      data-sx="{"ml":"27px"}"
+      data-testid="mui-typography"
+      data-variant="body1"
+    >
+      Game 1
+    </div>
+  </button>
+  <button
+    data-role="button"
+    data-sx="{"cursor":"pointer","animation":"fadeIn 0.25s ease-out forwards","animationDelay":"0.04s","opacity":0,"pointerEvents":"auto","@keyframes fadeIn":{"to":{"opacity":1}}}"
+    data-tabindex="0"
+    data-testid="game-card"
+    role="button"
+    tabindex="0"
+  >
+    <div
+      data-sx="{"ml":"27px"}"
+      data-testid="mui-typography"
+      data-variant="body1"
+    >
+      Game 2
+    </div>
+  </button>
+</div>
+`;
+
+exports[`GameSectionList - @testing-library/react Snapshots snapshot: single item: single-item 1`] = `
+<div
+  data-spacing="4"
+  data-testid="mui-stack"
+>
+  <button
+    data-role="button"
+    data-sx="{"cursor":"pointer","animation":"fadeIn 0.25s ease-out forwards","animationDelay":"0s","opacity":0,"pointerEvents":"auto","@keyframes fadeIn":{"to":{"opacity":1}}}"
+    data-tabindex="0"
+    data-testid="game-card"
+    role="button"
+    tabindex="0"
+  >
+    <div
+      data-sx="{"ml":"27px"}"
+      data-testid="mui-typography"
+      data-variant="body1"
+    >
+      Single Game
+    </div>
+  </button>
+</div>
+`;

@@ -1,0 +1,14 @@
+{
+  "buildCommand": "yarn rw build web --verbose",
+  "outputDirectory": "web/dist",
+  "installCommand": "corepack enable && yarn install",
+  "framework": null,
+  "build": {
+    "env": {
+      "ENABLE_EXPERIMENTAL_COREPACK": "1"
+    }
+  },
+  "git": {
+    "deploymentEnabled": false
+  }
+}

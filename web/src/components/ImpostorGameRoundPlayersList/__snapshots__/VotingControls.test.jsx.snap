@@ -1,0 +1,172 @@
+// Jest Snapshot v1, https://goo.gl/fbAQLP
+
+exports[`VotingButton — Snapshots snapshot: button disabled (no selection): disabled-no-selection 1`] = `
+<div
+  data-sx="{"mt":"36px","mb":"clamp(56px, 25vh, 130px)","display":"flex","flexDirection":"column","alignItems":"center"}"
+  data-testid="mui-box"
+>
+  <button
+    data-testid="ui-button"
+    disabled=""
+  >
+    [t]vote
+  </button>
+</div>
+`;
+
+exports[`VotingButton — Snapshots snapshot: error boundary fallback: error-boundary-fallback 1`] = `
+<div
+  data-sx="{"mt":"36px","mb":"clamp(56px, 25vh, 130px)","display":"flex","flexDirection":"column","alignItems":"center"}"
+  data-testid="mui-box"
+>
+  <button
+    data-testid="ui-button"
+  >
+    [t]vote
+  </button>
+</div>
+`;
+
+exports[`VotingButton — Snapshots snapshot: not submitted, button enabled: button-enabled 1`] = `
+<div
+  data-sx="{"mt":"36px","mb":"clamp(56px, 25vh, 130px)","display":"flex","flexDirection":"column","alignItems":"center"}"
+  data-testid="mui-box"
+>
+  <button
+    data-testid="ui-button"
+  >
+    [t]vote
+  </button>
+</div>
+`;
+
+exports[`VotingButton — Snapshots snapshot: not submitted, loading: loading 1`] = `
+<div
+  data-sx="{"mt":"36px","mb":"clamp(56px, 25vh, 130px)","display":"flex","flexDirection":"column","alignItems":"center"}"
+  data-testid="mui-box"
+>
+  <button
+    data-testid="ui-button"
+    disabled=""
+  >
+    <div
+      data-size="20"
+      data-testid="circular-progress"
+    />
+  </button>
+</div>
+`;
+
+exports[`VotingButton — Snapshots snapshot: submitted, waiting text: waiting 1`] = `
+<div
+  data-sx="{"mt":"36px","mb":"clamp(56px, 25vh, 130px)","display":"flex","flexDirection":"column","alignItems":"center"}"
+  data-testid="mui-box"
+>
+  <div
+    data-sx="{"textAlign":"center"}"
+    data-testid="mui-typography"
+    data-variant="body1"
+  >
+    [t]waitingForOthersToVote
+  </div>
+</div>
+`;
+
+exports[`VotingHeader — Snapshots snapshot: custom title: custom-title 1`] = `
+<div
+  data-sx="{"px":3,"pt":4}"
+  data-testid="mui-box"
+>
+  <div
+    data-align="center"
+    data-sx="{"mb":2}"
+    data-testid="mui-typography"
+    data-variant="h1"
+  >
+    Custom Title
+  </div>
+  <div
+    data-sx="{"mb":3,"mt":4,"textAlign":"center"}"
+    data-testid="mui-box"
+  >
+    <div
+      data-sx="{"mt":1}"
+      data-testid="mui-typography"
+      data-variant="h4"
+    >
+      [t]selectPlayerToVote
+    </div>
+  </div>
+</div>
+`;
+
+exports[`VotingHeader — Snapshots snapshot: error boundary fallback: error-boundary-fallback 1`] = `
+<div
+  data-fallback="true"
+>
+  EB-Fallback
+</div>
+`;
+
+exports[`VotingHeader — Snapshots snapshot: not submitted vote: not-submitted 1`] = `
+<div
+  data-sx="{"px":3,"pt":4}"
+  data-testid="mui-box"
+>
+  <div
+    data-align="center"
+    data-sx="{"mb":2}"
+    data-testid="mui-typography"
+    data-variant="h1"
+  >
+    Voting
+  </div>
+  <div
+    data-sx="{"mb":3,"mt":4,"textAlign":"center"}"
+    data-testid="mui-box"
+  >
+    <div
+      data-sx="{"mt":1}"
+      data-testid="mui-typography"
+      data-variant="h4"
+    >
+      [t]selectPlayerToVote
+    </div>
+  </div>
+</div>
+`;
+
+exports[`VotingHeader — Snapshots snapshot: submitted vote: submitted 1`] = `
+<div
+  data-sx="{"px":3,"pt":4}"
+  data-testid="mui-box"
+>
+  <div
+    data-align="center"
+    data-sx="{"mb":2}"
+    data-testid="mui-typography"
+    data-variant="h1"
+  >
+    Voting
+  </div>
+  <div
+    data-sx="{"mb":3,"mt":4,"textAlign":"center"}"
+    data-testid="mui-box"
+  >
+    <div
+      data-color="success"
+      data-sx="{"mb":1}"
+      data-testid="mui-chip"
+    >
+      <span
+        data-testid="check-circle-icon"
+      >
+        ✓
+      </span>
+      <span>
+        [t]voteSubmitted
+      </span>
+    </div>
+  </div>
+</div>
+`;

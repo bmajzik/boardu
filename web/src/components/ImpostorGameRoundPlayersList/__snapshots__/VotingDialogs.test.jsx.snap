@@ -1,0 +1,145 @@
+// Jest Snapshot v1, https://goo.gl/fbAQLP
+
+exports[`VotingDialogs — Snapshots snapshot: all dialogs closed: all-closed 1`] = `null`;
+
+exports[`VotingDialogs — Snapshots snapshot: eliminated dialog open: eliminated-dialog-open 1`] = `
+<div
+  data-close-on-backdrop="false"
+  data-disable-escape="true"
+  data-testid="confirm-dialog"
+>
+  <div
+    data-testid="dialog-title"
+  >
+    [t]youWereEliminated
+  </div>
+  <div
+    data-testid="dialog-message"
+  >
+    [t]youWereEliminatedMessage
+  </div>
+  <button
+    data-testid="dialog-primary"
+  >
+    [t]backToHome
+  </button>
+</div>
+`;
+
+exports[`VotingDialogs — Snapshots snapshot: error boundary fallback: error-boundary-fallback 1`] = `
+<div
+  data-close-on-backdrop="undefined"
+  data-disable-escape="undefined"
+  data-testid="confirm-dialog"
+>
+  <div
+    data-testid="dialog-title"
+  >
+    [t]exit
+  </div>
+  <div
+    data-testid="dialog-message"
+  >
+    [t]confirmExitQuestion
+  </div>
+  <button
+    data-testid="dialog-primary"
+  >
+    [t]exit
+  </button>
+  <button
+    data-testid="dialog-secondary"
+  >
+    [t]cancel
+  </button>
+</div>
+`;
+
+exports[`VotingDialogs — Snapshots snapshot: exit confirmation dialog open: exit-confirm-open 1`] = `
+<div
+  data-close-on-backdrop="undefined"
+  data-disable-escape="undefined"
+  data-testid="confirm-dialog"
+>
+  <div
+    data-testid="dialog-title"
+  >
+    [t]exit
+  </div>
+  <div
+    data-testid="dialog-message"
+  >
+    [t]confirmExitQuestion
+  </div>
+  <button
+    data-testid="dialog-primary"
+  >
+    [t]exit
+  </button>
+  <button
+    data-testid="dialog-secondary"
+  >
+    [t]cancel
+  </button>
+</div>
+`;
+
+exports[`VotingDialogs — Snapshots snapshot: voting result dialog open: voting-result-open 1`] = `
+<div
+  data-testid="voting-result-dialog"
+>
+  <div
+    data-testid="result-eliminated"
+  >
+    Alice
+  </div>
+  <div
+    data-testid="result-was-impostor"
+  >
+    true
+  </div>
+  <button
+    data-testid="result-close"
+  >
+    Close
+  </button>
+</div>
+`;
+
+exports[`VotingDialogs — Snapshots snapshot: winner snackbar (CREW wins): winner-crew 1`] = `
+<div
+  data-anchor-horizontal="center"
+  data-anchor-vertical="top"
+  data-sx="{"mt":8}"
+  data-testid="snackbar"
+>
+  <div
+    data-icon="false"
+    data-severity="success"
+    data-sx="{"fontSize":"1rem","fontWeight":600,"color":"#fff"}"
+    data-testid="alert"
+    data-variant="filled"
+  >
+    [t]crewWins
+  </div>
+</div>
+`;
+
+exports[`VotingDialogs — Snapshots snapshot: winner snackbar (IMPOSTOR wins): winner-impostor 1`] = `
+<div
+  data-anchor-horizontal="center"
+  data-anchor-vertical="top"
+  data-sx="{"mt":8}"
+  data-testid="snackbar"
+>
+  <div
+    data-icon="false"
+    data-severity="error"
+    data-sx="{"fontSize":"1rem","fontWeight":600,"color":"#fff"}"
+    data-testid="alert"
+    data-variant="filled"
+  >
+    [t]impostorWins
+  </div>
+</div>
+`;
