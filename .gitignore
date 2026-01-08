@@ -22,3 +22,10 @@ api/src/lib/generateGraphiQLHeader.*
 !.yarn/releases
 !.yarn/sdks
 !.yarn/versions
+
+# Test coverage reports
+coverage/
+
+# Playwright test reports
+playwright-report/
+test-results/
