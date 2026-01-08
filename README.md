@@ -239,6 +239,79 @@ yarn rw dev
 
 ---
 
+### 🔧 Common Commands
+
+#### Development
+```bash
+# Start development server (web + api)
+yarn rw dev
+
+# Start only web dev server
+yarn rw dev web
+
+# Start only api dev server
+yarn rw dev api
+
+# Open Storybook for component development
+yarn rw storybook
+```
+
+#### Testing
+```bash
+# Run unit tests with coverage report
+yarn rw test web --collect-coverage --watchAll=false
+
+# Run E2E tests with UI
+yarn test:e2e:ui
+```
+
+#### Database
+```bash
+# Create new migration
+yarn rw prisma migrate dev
+
+# Reset database and apply all migrations
+yarn rw prisma migrate reset
+
+# Seed database with initial data
+yarn rw prisma db seed
+
+# Open Prisma Studio (database GUI)
+yarn rw prisma studio
+
+# Generate Prisma client after schema changes
+yarn rw prisma generate
+```
+
+#### Mobile Development
+```bash
+# iOS Development
+./dev-ios.sh              # Start iOS dev server with live reload
+./rebuild-ios.sh          # Full rebuild and deploy to iOS simulator
+./sync-ios.sh             # Quick sync web changes to Xcode
+
+# Android Development
+./dev-android.sh          # Start Android dev server with live reload
+./rebuild-android.sh      # Full rebuild and deploy to Android emulator
+
+# Build mobile apps
+yarn rw build web         # Build web for mobile
+npx cap sync             # Sync web build to mobile projects
+npx cap open ios         # Open iOS project in Xcode
+npx cap open android     # Open Android project in Android Studio
+```
+
+#### GraphQL
+```bash
+# Generate GraphQL types
+yarn rw generate types
+
+# Open GraphQL Playground (when dev server is running)
+# Visit: http://localhost:8911/graphql
+```
+
+---
+
 ### 📖 Documentation
 
 - **[ARCHITECTURE.md](./ARCHITECTURE.md)** - Technical architecture and design decisions
